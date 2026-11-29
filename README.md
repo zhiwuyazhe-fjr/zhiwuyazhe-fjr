@@ -163,11 +163,11 @@
   <h3>⚡ Recent GitHub Activity</h3>
 
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#12095](undefined) in [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity)<br>
-2. 💬 Commented on [#2389](https://github.com/HKUDS/Vibe-Trading/issues/2389#issuecomment-7240877617) in [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)<br>
-3. 💪 Opened PR [#2406](undefined) in [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)<br>
-4. 💪 Opened PR [#5332](undefined) in [rtk-ai/rtk](https://github.com/rtk-ai/rtk)<br>
-5. 💬 Commented on [#6805](https://github.com/HKUDS/nanobot/issues/6805#issuecomment-7240840934) in [HKUDS/nanobot](https://github.com/HKUDS/nanobot)<br>
+1. 💪 Opened PR [#25879](undefined) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+2. 💪 Opened PR [#25873](undefined) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+3. 🔱 Forked [zhiwuyazhe-fjr/cherry-studio](https://github.com/zhiwuyazhe-fjr/cherry-studio) from [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+4. 💬 Commented on [#6805](https://github.com/HKUDS/nanobot/issues/6805#issuecomment-7252135718) in [HKUDS/nanobot](https://github.com/HKUDS/nanobot)<br>
+5. 💪 Opened PR [#12095](undefined) in [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
