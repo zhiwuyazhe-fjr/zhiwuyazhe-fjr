@@ -163,11 +163,11 @@
   <h3>⚡ Recent GitHub Activity</h3>
 
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#25879](undefined) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
-2. 💪 Opened PR [#25873](undefined) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
-3. 🔱 Forked [zhiwuyazhe-fjr/cherry-studio](https://github.com/zhiwuyazhe-fjr/cherry-studio) from [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
-4. 💬 Commented on [#6805](https://github.com/HKUDS/nanobot/issues/6805#issuecomment-7252135718) in [HKUDS/nanobot](https://github.com/HKUDS/nanobot)<br>
-5. 💪 Opened PR [#12095](undefined) in [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity)<br>
+1. ⭐ Starred [2110782900/cs2-review](https://github.com/2110782900/cs2-review)<br>
+2. 💪 Opened PR [#25879](undefined) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+3. 💪 Opened PR [#25873](undefined) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+4. 🔱 Forked [zhiwuyazhe-fjr/cherry-studio](https://github.com/zhiwuyazhe-fjr/cherry-studio) from [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+5. 💬 Commented on [#6805](https://github.com/HKUDS/nanobot/issues/6805#issuecomment-7252135718) in [HKUDS/nanobot](https://github.com/HKUDS/nanobot)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
