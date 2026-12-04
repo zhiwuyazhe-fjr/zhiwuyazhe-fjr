@@ -163,11 +163,11 @@
   <h3>⚡ Recent GitHub Activity</h3>
 
 <!--RECENT_ACTIVITY:start-->
-1. 💬 Commented on [#24605](https://github.com/CherryHQ/cherry-studio/issues/24605#issuecomment-7400871798) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
-2. 💪 Opened PR [#1200](undefined) in [libracoder/kiri](https://github.com/libracoder/kiri)<br>
-3. 💪 Opened PR [#1683](undefined) in [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)<br>
-4. 💬 Commented on [#6805](https://github.com/HKUDS/nanobot/issues/6805#issuecomment-7367129830) in [HKUDS/nanobot](https://github.com/HKUDS/nanobot)<br>
-5. 💬 Commented on [#5377](https://github.com/rtk-ai/rtk/pull/5377#issuecomment-7366841831) in [rtk-ai/rtk](https://github.com/rtk-ai/rtk)<br>
+1. 💬 Commented on [#785](https://github.com/HKUDS/CLI-Anything/pull/785#discussion_r4794441878) in [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)<br>
+2. 💬 Commented on [#24605](https://github.com/CherryHQ/cherry-studio/issues/24605#issuecomment-7400871798) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+3. 💪 Opened PR [#1200](undefined) in [libracoder/kiri](https://github.com/libracoder/kiri)<br>
+4. 💪 Opened PR [#1683](undefined) in [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)<br>
+5. 💬 Commented on [#6805](https://github.com/HKUDS/nanobot/issues/6805#issuecomment-7367129830) in [HKUDS/nanobot](https://github.com/HKUDS/nanobot)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
