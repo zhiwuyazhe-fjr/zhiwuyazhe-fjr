@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createProjectCard, featuredProjects } from "./project-cards.mjs";
 
 const username = "zhiwuyazhe-fjr";
@@ -67,12 +67,11 @@ function createBadge(total) {
 </svg>`;
 }
 
-const [ownedProjects, contributionProjectData] = await Promise.all([
-  getOwnedProjects(),
-  Promise.all(
-    contributionRepos.map((repo) => getJson(`https://api.github.com/repos/${repo}`)),
-  ),
-]);
+const ownedProjects = await getOwnedProjects();
+const contributionProjectData = [];
+for (const repo of contributionRepos) {
+  contributionProjectData.push(await getJson(`https://api.github.com/repos/${repo}`));
+}
 
 const ownedProjectStars = ownedProjects.reduce(
   (sum, repo) => sum + repo.stargazers_count,
@@ -97,7 +96,41 @@ for (const project of featuredProjects) {
   const repo = repoData.get(project.repo.toLowerCase());
   if (!repo) throw new Error(`Missing project data for ${project.repo}`);
   await writeFile(`assets/project-cards/${project.slug}.svg`, createProjectCard(project, repo));
+  await writeFile(`assets/project-cards/${project.slug}-light.svg`, createProjectCard(project, repo, "light"));
 }
+
+// Keep each existing section in star order whenever the cards are refreshed.
+let readme = await readFile("README.md", "utf8");
+for (const [heading, isOwned] of [
+  ["My Top Open Source Projects", true],
+  ["Top Projects I've Contributed To", false],
+]) {
+  const sectionStart = readme.indexOf(`<summary><h2>📘 ${heading}</h2></summary>`);
+  const contributionStart = readme.indexOf(`<summary><h2>📕 ${heading}</h2></summary>`);
+  const headingStart = Math.max(sectionStart, contributionStart);
+  const blockStart = readme.indexOf('  <p align="left">', headingStart);
+  const blockEnd = readme.indexOf("  </p>", blockStart);
+  if (headingStart < 0 || blockStart < 0 || blockEnd < 0 || blockStart > readme.indexOf("</details>", headingStart)) {
+    throw new Error(`Cannot locate project cards for ${heading}`);
+  }
+  const contentStart = readme.indexOf("\n", blockStart) + 1;
+  const lines = readme.slice(contentStart, blockEnd).trimEnd().split(/\r?\n/);
+  const entries = lines.map((line) => {
+    const match = line.match(/^\s*<a href="https:\/\/github\.com\/([^"/]+\/[^"/]+)"><picture>/);
+    if (!match || !repoData.has(match[1].toLowerCase())) {
+      throw new Error(`Unexpected project card in ${heading}: ${line}`);
+    }
+    return { line, repo: match[1].toLowerCase() };
+  });
+  const expected = featuredProjects.filter((project) => project.repo.toLowerCase().startsWith(`${username.toLowerCase()}/`) === isOwned);
+  if (entries.length !== expected.length || new Set(entries.map((entry) => entry.repo)).size !== expected.length || expected.some((project) => !entries.some((entry) => entry.repo === project.repo.toLowerCase()))) {
+    throw new Error(`Project cards do not match the featured project list for ${heading}`);
+  }
+  entries.sort((a, b) => repoData.get(b.repo).stargazers_count - repoData.get(a.repo).stargazers_count);
+  const newline = readme.includes("\r\n") ? "\r\n" : "\n";
+  readme = readme.slice(0, contentStart) + entries.map((entry) => entry.line).join(newline) + newline + readme.slice(blockEnd);
+}
+await writeFile("README.md", readme);
 console.log(
   `Updated featured project stars: ${ownedProjectStars} owned + ${contributionProjectStars} contributed = ${total}`,
 );

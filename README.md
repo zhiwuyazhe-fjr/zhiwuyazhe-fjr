@@ -32,11 +32,11 @@
   <summary><h2>📘 My Top Open Source Projects</h2></summary>
 
   <p align="left">
-    <a href="https://github.com/zhiwuyazhe-fjr/GZHReader"><img width="278" src="./assets/project-cards/gzhreader.svg" alt="GZHReader: Organize and read WeChat articles with ease." /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/ChatGPT-Helper"><img width="278" src="./assets/project-cards/chatgpt-helper.svg" alt="ChatGPT Helper: A lightweight browser companion for ChatGPT." /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/Flux-Matrix"><img width="278" src="./assets/project-cards/flux-matrix.svg" alt="Flux Matrix: Learn mathematics with an AI-powered problem workspace." /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/SleepBaa"><img width="278" src="./assets/project-cards/sleepbaa.svg" alt="SleepBaa: An AI sleep assistant designed for dorm life." /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/CodexUseZcode"><img width="278" src="./assets/project-cards/codex-use-zcode.svg" alt="CodexUseZcode: Connect Codex and Zcode for collaborative development." /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/GZHReader"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/gzhreader.svg" /><img width="278" src="./assets/project-cards/gzhreader-light.svg" alt="GZHReader: Organize and read WeChat articles with ease." /></picture></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/ChatGPT-Helper"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/chatgpt-helper.svg" /><img width="278" src="./assets/project-cards/chatgpt-helper-light.svg" alt="ChatGPT Helper: A lightweight browser companion for ChatGPT." /></picture></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/SleepBaa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/sleepbaa.svg" /><img width="278" src="./assets/project-cards/sleepbaa-light.svg" alt="SleepBaa: An AI sleep assistant designed for dorm life." /></picture></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/Flux-Matrix"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/flux-matrix.svg" /><img width="278" src="./assets/project-cards/flux-matrix-light.svg" alt="Flux Matrix: Learn mathematics with an AI-powered problem workspace." /></picture></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/CodexUseZcode"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/codex-use-zcode.svg" /><img width="278" src="./assets/project-cards/codex-use-zcode-light.svg" alt="CodexUseZcode: Connect Codex and Zcode for collaborative development." /></picture></a>
   </p>
 
   <a href="https://github.com/zhiwuyazhe-fjr?tab=repositories&sort=stargazers"><img alt="All repositories" title="See all repositories" src="https://custom-icon-badges.demolab.com/badge/-View%20All%20Repositories-1f2428?style=for-the-badge&logoColor=white&logo=repo&labelColor=1f2428&color=2bbc8a" /></a>
@@ -46,16 +46,16 @@
   <summary><h2>📕 Top Projects I've Contributed To</h2></summary>
 
   <p align="left">
-    <a href="https://github.com/mdiri-ai/SoduWork"><img width="278" src="./assets/project-cards/soduwork.svg" alt="SoduWork: An AI-native workspace for teams and their agents." /></a>
-    <a href="https://github.com/anefzaoui/misterdownloadmanager"><img width="278" src="./assets/project-cards/misterdownloadmanager.svg" alt="Mister Download Manager: A cross-platform download manager built in Rust." /></a>
-    <a href="https://github.com/libracoder/kiri"><img width="278" src="./assets/project-cards/kiri.svg" alt="Kiri: Fast containers and public links for sharing what you run." /></a>
-    <a href="https://github.com/farion1231/cc-switch"><img width="278" src="./assets/project-cards/cc-switch.svg" alt="CC Switch: A desktop assistant for AI coding tools." /></a>
-    <a href="https://github.com/CherryHQ/cherry-studio"><img width="278" src="./assets/project-cards/cherry-studio.svg" alt="Cherry Studio: An AI workspace for models, agents, and productivity." /></a>
-    <a href="https://github.com/HKUDS/CLI-Anything"><img width="278" src="./assets/project-cards/cli-anything.svg" alt="CLI-Anything: Command-line interfaces for agent-native software." /></a>
-    <a href="https://github.com/rtk-ai/rtk"><img width="278" src="./assets/project-cards/rtk.svg" alt="RTK: A token-saving CLI proxy for everyday developer tools." /></a>
-    <a href="https://github.com/open-city-ai/haidian"><img width="278" src="./assets/project-cards/haidian.svg" alt="OpenCity / Haidian: Open collaboration on urban design in Haidian." /></a>
-    <a href="https://github.com/HKUDS/Vibe-Trading"><img width="278" src="./assets/project-cards/vibe-trading.svg" alt="Vibe-Trading: A personal AI trading agent for market research." /></a>
-    <a href="https://github.com/super-productivity/super-productivity"><img width="278" src="./assets/project-cards/super-productivity.svg" alt="Super Productivity: Tasks, time tracking, and daily planning in one place." /></a>
+    <a href="https://github.com/farion1231/cc-switch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/cc-switch.svg" /><img width="278" src="./assets/project-cards/cc-switch-light.svg" alt="CC Switch: A desktop assistant for AI coding tools." /></picture></a>
+    <a href="https://github.com/rtk-ai/rtk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/rtk.svg" /><img width="278" src="./assets/project-cards/rtk-light.svg" alt="RTK: A token-saving CLI proxy for everyday developer tools." /></picture></a>
+    <a href="https://github.com/HKUDS/CLI-Anything"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/cli-anything.svg" /><img width="278" src="./assets/project-cards/cli-anything-light.svg" alt="CLI-Anything: Command-line interfaces for agent-native software." /></picture></a>
+    <a href="https://github.com/CherryHQ/cherry-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/cherry-studio.svg" /><img width="278" src="./assets/project-cards/cherry-studio-light.svg" alt="Cherry Studio: An AI workspace for models, agents, and productivity." /></picture></a>
+    <a href="https://github.com/HKUDS/Vibe-Trading"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/vibe-trading.svg" /><img width="278" src="./assets/project-cards/vibe-trading-light.svg" alt="Vibe-Trading: A personal AI trading agent for market research." /></picture></a>
+    <a href="https://github.com/super-productivity/super-productivity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/super-productivity.svg" /><img width="278" src="./assets/project-cards/super-productivity-light.svg" alt="Super Productivity: Tasks, time tracking, and daily planning in one place." /></picture></a>
+    <a href="https://github.com/anefzaoui/misterdownloadmanager"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/misterdownloadmanager.svg" /><img width="278" src="./assets/project-cards/misterdownloadmanager-light.svg" alt="Mister Download Manager: A cross-platform download manager built in Rust." /></picture></a>
+    <a href="https://github.com/libracoder/kiri"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/kiri.svg" /><img width="278" src="./assets/project-cards/kiri-light.svg" alt="Kiri: Fast containers and public links for sharing what you run." /></picture></a>
+    <a href="https://github.com/mdiri-ai/SoduWork"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/soduwork.svg" /><img width="278" src="./assets/project-cards/soduwork-light.svg" alt="SoduWork: An AI-native workspace for teams and their agents." /></picture></a>
+    <a href="https://github.com/open-city-ai/haidian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-cards/haidian.svg" /><img width="278" src="./assets/project-cards/haidian-light.svg" alt="OpenCity / Haidian: Open collaboration on urban design in Haidian." /></picture></a>
   </p>
 </details>
 

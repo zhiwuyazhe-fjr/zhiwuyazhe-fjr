@@ -25,14 +25,14 @@ function formatCount(count) {
   return count >= 1000 ? `${(count / 1000).toFixed(1).replace(/\.0$/, "")}k` : String(count);
 }
 
-export function createProjectCard(project, repo) {
+export function createProjectCard(project, repo, theme = "dark") {
   const title = escapeXml(project.name);
   const description = project.lines.map(escapeXml);
   const language = escapeXml(repo.language || "Open source");
   const stars = formatCount(repo.stargazers_count);
   const forks = formatCount(repo.forks_count);
   const label = escapeXml(`${project.name}: ${project.lines.join(" ")} ${repo.language || "Open source"}, ${repo.stargazers_count} stars, ${repo.forks_count} forks.`);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="${label}">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="${label}">
   <title>${label}</title>
   <rect x=".5" y=".5" width="359" height="149" rx="7" fill="#0d1117" stroke="#30363d"/>
   <path d="M20 23.5a2 2 0 0 1 2-2h12v14H22a2 2 0 0 1-2-2v-10Zm3 0v12m3-10h5" fill="none" stroke="#2bbc8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -47,4 +47,16 @@ export function createProjectCard(project, repo) {
   <path d="M291 118v6a3 3 0 0 0 3 3h2m-5-9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm7 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0-11v7m0-7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="none" stroke="#8b9b98" stroke-width="1.2"/>
   <text x="307" y="128" fill="#a9b6b2" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">${forks}</text>
 </svg>\n`;
+  if (theme === "dark") return svg;
+  if (theme !== "light") throw new Error(`Unknown project card theme: ${theme}`);
+  const lightColors = {
+    "#0d1117": "#ffffff",
+    "#30363d": "#d0d7de",
+    "#2bbc8a": "#087f5b",
+    "#c9d1d9": "#34444a",
+    "#212b30": "#e6ece9",
+    "#a9b6b2": "#53645f",
+    "#8b9b98": "#687b74",
+  };
+  return svg.replace(/#[0-9a-f]{6}/g, (color) => lightColors[color] ?? color);
 }
