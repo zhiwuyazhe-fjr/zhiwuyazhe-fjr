@@ -1,0 +1,50 @@
+// Handwritten summaries keep each card readable at GitHub's displayed size.
+export const featuredProjects = [
+  { repo: "zhiwuyazhe-fjr/GZHReader", slug: "gzhreader", name: "GZHReader", lines: ["Organize and read WeChat", "articles with ease."] },
+  { repo: "zhiwuyazhe-fjr/ChatGPT-Helper", slug: "chatgpt-helper", name: "ChatGPT Helper", lines: ["A lightweight browser companion", "for ChatGPT."] },
+  { repo: "zhiwuyazhe-fjr/Flux-Matrix", slug: "flux-matrix", name: "Flux Matrix", lines: ["Learn mathematics with an", "AI-powered problem workspace."] },
+  { repo: "zhiwuyazhe-fjr/SleepBaa", slug: "sleepbaa", name: "SleepBaa", lines: ["An AI sleep assistant designed", "for dorm life."] },
+  { repo: "zhiwuyazhe-fjr/CodexUseZcode", slug: "codex-use-zcode", name: "CodexUseZcode", lines: ["Connect Codex and Zcode for", "collaborative development."] },
+  { repo: "mdiri-ai/SoduWork", slug: "soduwork", name: "SoduWork", lines: ["An AI-native workspace for", "teams and their agents."] },
+  { repo: "anefzaoui/misterdownloadmanager", slug: "misterdownloadmanager", name: "Mister Download Manager", lines: ["A cross-platform download", "manager built in Rust."] },
+  { repo: "libracoder/kiri", slug: "kiri", name: "Kiri", lines: ["Fast containers and public links", "for sharing what you run."] },
+  { repo: "farion1231/cc-switch", slug: "cc-switch", name: "CC Switch", lines: ["A desktop assistant for", "AI coding tools."] },
+  { repo: "CherryHQ/cherry-studio", slug: "cherry-studio", name: "Cherry Studio", lines: ["An AI workspace for models,", "agents, and productivity."] },
+  { repo: "HKUDS/CLI-Anything", slug: "cli-anything", name: "CLI-Anything", lines: ["Command-line interfaces for", "agent-native software."] },
+  { repo: "rtk-ai/rtk", slug: "rtk", name: "RTK", lines: ["A token-saving CLI proxy for", "everyday developer tools."] },
+  { repo: "open-city-ai/haidian", slug: "haidian", name: "OpenCity / Haidian", lines: ["Open collaboration on urban", "design in Haidian."] },
+  { repo: "HKUDS/Vibe-Trading", slug: "vibe-trading", name: "Vibe-Trading", lines: ["A personal AI trading agent", "for market research."] },
+  { repo: "super-productivity/super-productivity", slug: "super-productivity", name: "Super Productivity", lines: ["Tasks, time tracking, and", "daily planning in one place."] },
+];
+
+const escapeXml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;",
+})[char]);
+
+function formatCount(count) {
+  return count >= 1000 ? `${(count / 1000).toFixed(1).replace(/\.0$/, "")}k` : String(count);
+}
+
+export function createProjectCard(project, repo) {
+  const title = escapeXml(project.name);
+  const description = project.lines.map(escapeXml);
+  const language = escapeXml(repo.language || "Open source");
+  const stars = formatCount(repo.stargazers_count);
+  const forks = formatCount(repo.forks_count);
+  const label = escapeXml(`${project.name}: ${project.lines.join(" ")} ${repo.language || "Open source"}, ${repo.stargazers_count} stars, ${repo.forks_count} forks.`);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="${label}">
+  <title>${label}</title>
+  <rect x=".5" y=".5" width="359" height="149" rx="7" fill="#0d1117" stroke="#30363d"/>
+  <path d="M20 23.5a2 2 0 0 1 2-2h12v14H22a2 2 0 0 1-2-2v-10Zm3 0v12m3-10h5" fill="none" stroke="#2bbc8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="45" y="33" fill="#2bbc8a" font-family="Verdana,DejaVu Sans,sans-serif" font-size="16" font-weight="700">${title}</text>
+  <text x="20" y="62" fill="#c9d1d9" font-family="Verdana,DejaVu Sans,sans-serif" font-size="13">${description[0]}</text>
+  <text x="20" y="81" fill="#c9d1d9" font-family="Verdana,DejaVu Sans,sans-serif" font-size="13">${description[1]}</text>
+  <path d="M20 101h320" stroke="#212b30"/>
+  <circle cx="25" cy="124" r="4" fill="#2bbc8a"/>
+  <text x="36" y="128" fill="#a9b6b2" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">${language}</text>
+  <path d="m215 117 2.1 4.3 4.8.7-3.5 3.4.8 4.8-4.2-2.3-4.2 2.3.8-4.8-3.5-3.4 4.8-.7z" fill="none" stroke="#8b9b98" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="228" y="128" fill="#a9b6b2" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">${stars}</text>
+  <path d="M291 118v6a3 3 0 0 0 3 3h2m-5-9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm7 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0-11v7m0-7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="none" stroke="#8b9b98" stroke-width="1.2"/>
+  <text x="307" y="128" fill="#a9b6b2" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">${forks}</text>
+</svg>\n`;
+}

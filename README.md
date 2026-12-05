@@ -32,11 +32,11 @@
   <summary><h2>📘 My Top Open Source Projects</h2></summary>
 
   <p align="left">
-    <a href="https://github.com/zhiwuyazhe-fjr/GZHReader"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=zhiwuyazhe-fjr&repo=GZHReader&show_description=false&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="GZHReader" /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/ChatGPT-Helper"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=zhiwuyazhe-fjr&repo=ChatGPT-Helper&show_description=false&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="ChatGPT Helper" /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/Flux-Matrix"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=zhiwuyazhe-fjr&repo=Flux-Matrix&show_description=false&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="Flux Matrix" /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/SleepBaa"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=zhiwuyazhe-fjr&repo=SleepBaa&show_description=false&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="SleepBaa" /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr/CodexUseZcode"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=zhiwuyazhe-fjr&repo=CodexUseZcode&show_description=false&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="CodexUseZcode" /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/GZHReader"><img width="278" src="./assets/project-cards/gzhreader.svg" alt="GZHReader: Organize and read WeChat articles with ease." /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/ChatGPT-Helper"><img width="278" src="./assets/project-cards/chatgpt-helper.svg" alt="ChatGPT Helper: A lightweight browser companion for ChatGPT." /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/Flux-Matrix"><img width="278" src="./assets/project-cards/flux-matrix.svg" alt="Flux Matrix: Learn mathematics with an AI-powered problem workspace." /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/SleepBaa"><img width="278" src="./assets/project-cards/sleepbaa.svg" alt="SleepBaa: An AI sleep assistant designed for dorm life." /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr/CodexUseZcode"><img width="278" src="./assets/project-cards/codex-use-zcode.svg" alt="CodexUseZcode: Connect Codex and Zcode for collaborative development." /></a>
   </p>
 
   <a href="https://github.com/zhiwuyazhe-fjr?tab=repositories&sort=stargazers"><img alt="All repositories" title="See all repositories" src="https://custom-icon-badges.demolab.com/badge/-View%20All%20Repositories-1f2428?style=for-the-badge&logoColor=white&logo=repo&labelColor=1f2428&color=2bbc8a" /></a>
@@ -45,28 +45,18 @@
 <details open>
   <summary><h2>📕 Top Projects I've Contributed To</h2></summary>
 
-  <table>
-    <tr>
-      <td width="33%" valign="top"><a href="https://github.com/mdiri-ai/SoduWork"><b>SoduWork</b></a><br /><sub>AI-native workspace for teams and agents</sub></td>
-      <td width="33%" valign="top"><a href="https://github.com/anefzaoui/misterdownloadmanager"><b>Mister Download Manager</b></a><br /><sub>Cross-platform download manager built in Rust</sub></td>
-      <td width="33%" valign="top"><a href="https://github.com/libracoder/kiri"><b>Kiri</b></a><br /><sub>Fast containers and public sharing links</sub></td>
-    </tr>
-    <tr>
-      <td width="33%" valign="top"><a href="https://github.com/farion1231/cc-switch"><b>CC Switch</b></a><br /><sub>Desktop assistant for AI coding tools</sub></td>
-      <td width="33%" valign="top"><a href="https://github.com/CherryHQ/cherry-studio"><b>Cherry Studio</b></a><br /><sub>AI workspace for models and agents</sub></td>
-      <td width="33%" valign="top"><a href="https://github.com/HKUDS/CLI-Anything"><b>CLI-Anything</b></a><br /><sub>Command-line interfaces for agent-native software</sub></td>
-    </tr>
-    <tr>
-      <td width="33%" valign="top"><a href="https://github.com/rtk-ai/rtk"><b>RTK</b></a><br /><sub>Token-saving CLI proxy for developer tools</sub></td>
-      <td width="33%" valign="top"><a href="https://github.com/open-city-ai/haidian"><b>OpenCity / Haidian</b></a><br /><sub>Open urban design collaboration</sub></td>
-      <td width="33%" valign="top"><a href="https://github.com/HKUDS/Vibe-Trading"><b>Vibe-Trading</b></a><br /><sub>Personal AI trading agent</sub></td>
-    </tr>
-    <tr>
-      <td width="33%" valign="top"><a href="https://github.com/super-productivity/super-productivity"><b>Super Productivity</b></a><br /><sub>Tasks, time tracking, and daily planning</sub></td>
-      <td width="33%"></td>
-      <td width="33%"></td>
-    </tr>
-  </table>
+  <p align="left">
+    <a href="https://github.com/mdiri-ai/SoduWork"><img width="278" src="./assets/project-cards/soduwork.svg" alt="SoduWork: An AI-native workspace for teams and their agents." /></a>
+    <a href="https://github.com/anefzaoui/misterdownloadmanager"><img width="278" src="./assets/project-cards/misterdownloadmanager.svg" alt="Mister Download Manager: A cross-platform download manager built in Rust." /></a>
+    <a href="https://github.com/libracoder/kiri"><img width="278" src="./assets/project-cards/kiri.svg" alt="Kiri: Fast containers and public links for sharing what you run." /></a>
+    <a href="https://github.com/farion1231/cc-switch"><img width="278" src="./assets/project-cards/cc-switch.svg" alt="CC Switch: A desktop assistant for AI coding tools." /></a>
+    <a href="https://github.com/CherryHQ/cherry-studio"><img width="278" src="./assets/project-cards/cherry-studio.svg" alt="Cherry Studio: An AI workspace for models, agents, and productivity." /></a>
+    <a href="https://github.com/HKUDS/CLI-Anything"><img width="278" src="./assets/project-cards/cli-anything.svg" alt="CLI-Anything: Command-line interfaces for agent-native software." /></a>
+    <a href="https://github.com/rtk-ai/rtk"><img width="278" src="./assets/project-cards/rtk.svg" alt="RTK: A token-saving CLI proxy for everyday developer tools." /></a>
+    <a href="https://github.com/open-city-ai/haidian"><img width="278" src="./assets/project-cards/haidian.svg" alt="OpenCity / Haidian: Open collaboration on urban design in Haidian." /></a>
+    <a href="https://github.com/HKUDS/Vibe-Trading"><img width="278" src="./assets/project-cards/vibe-trading.svg" alt="Vibe-Trading: A personal AI trading agent for market research." /></a>
+    <a href="https://github.com/super-productivity/super-productivity"><img width="278" src="./assets/project-cards/super-productivity.svg" alt="Super Productivity: Tasks, time tracking, and daily planning in one place." /></a>
+  </p>
 </details>
 
 <details open>

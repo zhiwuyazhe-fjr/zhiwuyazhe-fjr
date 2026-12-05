@@ -1,4 +1,5 @@
 import { mkdir, writeFile } from "node:fs/promises";
+import { createProjectCard, featuredProjects } from "./project-cards.mjs";
 
 const username = "zhiwuyazhe-fjr";
 const contributionRepos = [
@@ -30,9 +31,9 @@ async function getJson(url) {
   return response.json();
 }
 
-async function getOwnedProjectStars() {
+async function getOwnedProjects() {
   let page = 1;
-  let total = 0;
+  const projects = [];
 
   while (true) {
     const repos = await getJson(
@@ -41,13 +42,11 @@ async function getOwnedProjectStars() {
     if (repos.length === 0) break;
 
     // Forks inherit another project's stars, so they are intentionally excluded.
-    total += repos
-      .filter((repo) => !repo.fork)
-      .reduce((sum, repo) => sum + repo.stargazers_count, 0);
+    projects.push(...repos.filter((repo) => !repo.fork));
     page += 1;
   }
 
-  return total;
+  return projects;
 }
 
 function createBadge(total) {
@@ -68,13 +67,17 @@ function createBadge(total) {
 </svg>`;
 }
 
-const [ownedProjectStars, contributionProjectData] = await Promise.all([
-  getOwnedProjectStars(),
+const [ownedProjects, contributionProjectData] = await Promise.all([
+  getOwnedProjects(),
   Promise.all(
     contributionRepos.map((repo) => getJson(`https://api.github.com/repos/${repo}`)),
   ),
 ]);
 
+const ownedProjectStars = ownedProjects.reduce(
+  (sum, repo) => sum + repo.stargazers_count,
+  0,
+);
 const contributionProjectStars = contributionProjectData.reduce(
   (sum, repo) => sum + repo.stargazers_count,
   0,
@@ -83,6 +86,18 @@ const total = ownedProjectStars + contributionProjectStars;
 
 await mkdir("assets", { recursive: true });
 await writeFile("assets/featured-project-stars.svg", createBadge(total));
+await mkdir("assets/project-cards", { recursive: true });
+const repoData = new Map(
+  [...ownedProjects, ...contributionProjectData].map((repo) => [
+    repo.full_name.toLowerCase(),
+    repo,
+  ]),
+);
+for (const project of featuredProjects) {
+  const repo = repoData.get(project.repo.toLowerCase());
+  if (!repo) throw new Error(`Missing project data for ${project.repo}`);
+  await writeFile(`assets/project-cards/${project.slug}.svg`, createProjectCard(project, repo));
+}
 console.log(
   `Updated featured project stars: ${ownedProjectStars} owned + ${contributionProjectStars} contributed = ${total}`,
 );
