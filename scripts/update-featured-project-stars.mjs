@@ -2,6 +2,11 @@ import { mkdir, writeFile } from "node:fs/promises";
 
 const username = "zhiwuyazhe-fjr";
 const contributionRepos = [
+  "mdiri-ai/SoduWork",
+  "anefzaoui/misterdownloadmanager",
+  "libracoder/kiri",
+  "farion1231/cc-switch",
+  "CherryHQ/cherry-studio",
   "HKUDS/CLI-Anything",
   "rtk-ai/rtk",
   "open-city-ai/haidian",

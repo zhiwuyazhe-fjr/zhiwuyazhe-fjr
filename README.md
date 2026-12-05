@@ -45,13 +45,28 @@
 <details open>
   <summary><h2>📕 Top Projects I've Contributed To</h2></summary>
 
-  <p align="left">
-    <a href="https://github.com/HKUDS/CLI-Anything"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=HKUDS&repo=CLI-Anything&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="CLI-Anything" /></a>
-    <a href="https://github.com/rtk-ai/rtk"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=rtk-ai&repo=rtk&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="RTK" /></a>
-    <a href="https://github.com/open-city-ai/haidian"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=open-city-ai&repo=haidian&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="OpenCity / Haidian" /></a>
-    <a href="https://github.com/HKUDS/Vibe-Trading"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=HKUDS&repo=Vibe-Trading&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="Vibe-Trading" /></a>
-    <a href="https://github.com/super-productivity/super-productivity"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=super-productivity&repo=super-productivity&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" alt="Super Productivity" /></a>
-  </p>
+  <table>
+    <tr>
+      <td width="33%" valign="top"><a href="https://github.com/mdiri-ai/SoduWork"><b>SoduWork</b></a><br /><sub>AI-native workspace for teams and agents</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/anefzaoui/misterdownloadmanager"><b>Mister Download Manager</b></a><br /><sub>Cross-platform download manager built in Rust</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/libracoder/kiri"><b>Kiri</b></a><br /><sub>Fast containers and public sharing links</sub></td>
+    </tr>
+    <tr>
+      <td width="33%" valign="top"><a href="https://github.com/farion1231/cc-switch"><b>CC Switch</b></a><br /><sub>Desktop assistant for AI coding tools</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/CherryHQ/cherry-studio"><b>Cherry Studio</b></a><br /><sub>AI workspace for models and agents</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/HKUDS/CLI-Anything"><b>CLI-Anything</b></a><br /><sub>Command-line interfaces for agent-native software</sub></td>
+    </tr>
+    <tr>
+      <td width="33%" valign="top"><a href="https://github.com/rtk-ai/rtk"><b>RTK</b></a><br /><sub>Token-saving CLI proxy for developer tools</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/open-city-ai/haidian"><b>OpenCity / Haidian</b></a><br /><sub>Open urban design collaboration</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/HKUDS/Vibe-Trading"><b>Vibe-Trading</b></a><br /><sub>Personal AI trading agent</sub></td>
+    </tr>
+    <tr>
+      <td width="33%" valign="top"><a href="https://github.com/super-productivity/super-productivity"><b>Super Productivity</b></a><br /><sub>Tasks, time tracking, and daily planning</sub></td>
+      <td width="33%"></td>
+      <td width="33%"></td>
+    </tr>
+  </table>
 </details>
 
 <details open>
