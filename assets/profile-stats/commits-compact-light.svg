@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="311" viewBox="0 0 350 311" role="img" aria-labelledby="title desc">
+  <title id="title">Commit activity over the last 30 days</title>
+  <desc id="desc">89 commits in public repositories. 2026-11-10: 0; 2026-11-11: 3; 2026-11-12: 0; 2026-11-13: 1; 2026-11-14: 0; 2026-11-15: 0; 2026-11-16: 0; 2026-11-17: 0; 2026-11-18: 0; 2026-11-19: 2; 2026-11-20: 0; 2026-11-21: 0; 2026-11-22: 8; 2026-11-23: 0; 2026-11-24: 0; 2026-11-25: 1; 2026-11-26: 0; 2026-11-27: 1; 2026-11-28: 2; 2026-11-29: 0; 2026-11-30: 5; 2026-12-01: 0; 2026-12-02: 29; 2026-12-03: 19; 2026-12-04: 7; 2026-12-05: 4; 2026-12-06: 2; 2026-12-07: 1; 2026-12-08: 0; 2026-12-09: 4.</desc>
+  <rect x=".5" y=".5" width="349" height="310" rx="12" fill="#fcfefd" stroke="#cedbd3"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#14281f">
+    <rect x="18" y="19" width="5" height="33" rx="2.5" fill="#16825e"/>
+    <text x="33" y="35" font-size="21" font-weight="700">Commit activity</text>
+    <text x="33" y="55" fill="#435b50" font-size="12">Nov 10 – Dec 9 · public repos</text>
+    <text x="330" y="41" text-anchor="end" font-size="29" font-weight="700" fill="#086448">89</text>
+    <text x="330" y="57" text-anchor="end" font-size="11" fill="#435b50">commits in 30 days</text>
+    <path d="M18 74H332" stroke="#dde8e0"/>
+    <text x="18" y="94" font-size="11" fill="#435b50">Commits per day</text>
+    <path d="M37 171H329" stroke="#dde8e0"/><text x="28" y="175" font-size="11" text-anchor="end" fill="#435b50">0</text>
+    <path d="M37 140H329" stroke="#dde8e0" stroke-dasharray="3 4"/><text x="28" y="144" font-size="11" text-anchor="end" fill="#435b50">15</text>
+    <path d="M37 108H329" stroke="#dde8e0" stroke-dasharray="3 4"/><text x="28" y="112" font-size="11" text-anchor="end" fill="#435b50">30</text>
+    <g class="commit-mark" data-date="2026-11-10" data-count="0"><title>Nov 10: 0 commits</title><path d="M40 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-11" data-count="3">
+      <title>Nov 11: 3 commits</title>
+      <path d="M59 164.7h11v6.3h-11z" fill="#16825e"/>
+      <path d="M70 164.7l5 -5v6.3l-5 5z" fill="#0d5b43"/>
+      <path d="M59 164.7l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-11-12" data-count="0"><title>Nov 12: 0 commits</title><path d="M79 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-13" data-count="1">
+      <title>Nov 13: 1 commit</title>
+      <path d="M98 168.9h11v2.1h-11z" fill="#16825e"/>
+      <path d="M109 168.9l5 -5v2.1l-5 5z" fill="#0d5b43"/>
+      <path d="M98 168.9l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-11-14" data-count="0"><title>Nov 14: 0 commits</title><path d="M118 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-15" data-count="0"><title>Nov 15: 0 commits</title><path d="M137 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-16" data-count="0"><title>Nov 16: 0 commits</title><path d="M157 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-17" data-count="0"><title>Nov 17: 0 commits</title><path d="M176 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-18" data-count="0"><title>Nov 18: 0 commits</title><path d="M196 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-19" data-count="2">
+      <title>Nov 19: 2 commits</title>
+      <path d="M215 166.8h11v4.2h-11z" fill="#16825e"/>
+      <path d="M226 166.8l5 -5v4.2l-5 5z" fill="#0d5b43"/>
+      <path d="M215 166.8l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-11-20" data-count="0"><title>Nov 20: 0 commits</title><path d="M235 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-21" data-count="0"><title>Nov 21: 0 commits</title><path d="M254 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-22" data-count="8">
+      <title>Nov 22: 8 commits</title>
+      <path d="M274 154.2h11v16.8h-11z" fill="#16825e"/>
+      <path d="M285 154.2l5 -5v16.8l-5 5z" fill="#0d5b43"/>
+      <path d="M274 154.2l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-11-23" data-count="0"><title>Nov 23: 0 commits</title><path d="M293 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-24" data-count="0"><title>Nov 24: 0 commits</title><path d="M313 171h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <text x="45" y="190" fill="#435b50" font-size="11" text-anchor="start">Nov 10</text>
+    <text x="181" y="190" fill="#435b50" font-size="11" text-anchor="middle">Nov 17</text>
+    <text x="329" y="190" fill="#435b50" font-size="11" text-anchor="end">Nov 24</text>
+    <path d="M37 276H329" stroke="#dde8e0"/><text x="28" y="280" font-size="11" text-anchor="end" fill="#435b50">0</text>
+    <path d="M37 245H329" stroke="#dde8e0" stroke-dasharray="3 4"/><text x="28" y="249" font-size="11" text-anchor="end" fill="#435b50">15</text>
+    <path d="M37 213H329" stroke="#dde8e0" stroke-dasharray="3 4"/><text x="28" y="217" font-size="11" text-anchor="end" fill="#435b50">30</text>
+    <g class="commit-mark" data-date="2026-11-25" data-count="1">
+      <title>Nov 25: 1 commit</title>
+      <path d="M40 273.9h11v2.1h-11z" fill="#16825e"/>
+      <path d="M51 273.9l5 -5v2.1l-5 5z" fill="#0d5b43"/>
+      <path d="M40 273.9l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-11-26" data-count="0"><title>Nov 26: 0 commits</title><path d="M59 276h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-27" data-count="1">
+      <title>Nov 27: 1 commit</title>
+      <path d="M79 273.9h11v2.1h-11z" fill="#16825e"/>
+      <path d="M90 273.9l5 -5v2.1l-5 5z" fill="#0d5b43"/>
+      <path d="M79 273.9l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-11-28" data-count="2">
+      <title>Nov 28: 2 commits</title>
+      <path d="M98 271.8h11v4.2h-11z" fill="#16825e"/>
+      <path d="M109 271.8l5 -5v4.2l-5 5z" fill="#0d5b43"/>
+      <path d="M98 271.8l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-11-29" data-count="0"><title>Nov 29: 0 commits</title><path d="M118 276h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-11-30" data-count="5">
+      <title>Nov 30: 5 commits</title>
+      <path d="M137 265.5h11v10.5h-11z" fill="#16825e"/>
+      <path d="M148 265.5l5 -5v10.5l-5 5z" fill="#0d5b43"/>
+      <path d="M137 265.5l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-12-01" data-count="0"><title>Dec 1: 0 commits</title><path d="M157 276h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-12-02" data-count="29">
+      <title>Dec 2: 29 commits</title>
+      <path d="M176 215.1h11v60.9h-11z" fill="#16825e"/>
+      <path d="M187 215.1l5 -5v60.9l-5 5z" fill="#0d5b43"/>
+      <path d="M176 215.1l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-12-03" data-count="19">
+      <title>Dec 3: 19 commits</title>
+      <path d="M196 236.1h11v39.9h-11z" fill="#16825e"/>
+      <path d="M207 236.1l5 -5v39.9l-5 5z" fill="#0d5b43"/>
+      <path d="M196 236.1l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-12-04" data-count="7">
+      <title>Dec 4: 7 commits</title>
+      <path d="M215 261.3h11v14.7h-11z" fill="#16825e"/>
+      <path d="M226 261.3l5 -5v14.7l-5 5z" fill="#0d5b43"/>
+      <path d="M215 261.3l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-12-05" data-count="4">
+      <title>Dec 5: 4 commits</title>
+      <path d="M235 267.6h11v8.4h-11z" fill="#16825e"/>
+      <path d="M246 267.6l5 -5v8.4l-5 5z" fill="#0d5b43"/>
+      <path d="M235 267.6l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-12-06" data-count="2">
+      <title>Dec 6: 2 commits</title>
+      <path d="M254 271.8h11v4.2h-11z" fill="#16825e"/>
+      <path d="M265 271.8l5 -5v4.2l-5 5z" fill="#0d5b43"/>
+      <path d="M254 271.8l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-12-07" data-count="1">
+      <title>Dec 7: 1 commit</title>
+      <path d="M274 273.9h11v2.1h-11z" fill="#16825e"/>
+      <path d="M285 273.9l5 -5v2.1l-5 5z" fill="#0d5b43"/>
+      <path d="M274 273.9l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <g class="commit-mark" data-date="2026-12-08" data-count="0"><title>Dec 8: 0 commits</title><path d="M293 276h11" stroke="#cedbd3" stroke-width="2"/></g>
+    <g class="commit-mark" data-date="2026-12-09" data-count="4">
+      <title>Dec 9: 4 commits</title>
+      <path d="M313 267.6h11v8.4h-11z" fill="#16825e"/>
+      <path d="M324 267.6l5 -5v8.4l-5 5z" fill="#0d5b43"/>
+      <path d="M313 267.6l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    </g>
+    <text x="45" y="295" fill="#435b50" font-size="11" text-anchor="start">Nov 25</text>
+    <text x="181" y="295" fill="#435b50" font-size="11" text-anchor="middle">Dec 2</text>
+    <text x="329" y="295" fill="#435b50" font-size="11" text-anchor="end">Dec 9</text>
+  </g>
+</svg>

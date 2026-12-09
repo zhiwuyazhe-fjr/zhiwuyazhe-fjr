@@ -320,31 +320,26 @@
 <details>
   <summary><strong>📊 Stats and Activity</strong></summary>
 
-  <p><strong>🔥 Streak Stats</strong></p>
   <p>
-    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-      <img alt="Jiarui Fan's GitHub streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=zhiwuyazhe-fjr&theme=dark&hide_border=true&background=0D1117&ring=2BBC8A&fire=54E6B4&currStreakLabel=2BBC8A&sideLabels=C9D1D9&dates=8B949E" />
-    </a>
+    <a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-light-mode-only"><img width="710" src="./assets/profile-stats/commits-light.svg" alt="Commit activity over the last 30 days. Open the interactive chart." /></a><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-dark-mode-only"><img width="710" src="./assets/profile-stats/commits-dark.svg" alt="Commit activity over the last 30 days. Open the interactive chart." /></a><br />
+    <sub><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/">Explore the 3D chart to see the commit count for any day ↗</a></sub>
   </p>
 
-  <p><strong>💻 GitHub Profile Stats</strong></p>
   <p>
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Jiarui Fan's GitHub stats" height="192" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=zhiwuyazhe-fjr&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" /></a>
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Jiarui Fan's top languages" height="192" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs?username=zhiwuyazhe-fjr&langs_count=8&layout=compact&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d&hide=Jupyter%20Notebook" /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr#gh-light-mode-only"><img width="350" src="./assets/profile-stats/contributions-light.svg" alt="GitHub contributions and streaks over the past year" /></a><a href="https://github.com/zhiwuyazhe-fjr#gh-dark-mode-only"><img width="350" src="./assets/profile-stats/contributions-dark.svg" alt="GitHub contributions and streaks over the past year" /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr?tab=repositories#gh-light-mode-only"><img width="350" src="./assets/profile-stats/repositories-light.svg" alt="Public repository stars and primary languages by repository count" /></a><a href="https://github.com/zhiwuyazhe-fjr?tab=repositories#gh-dark-mode-only"><img width="350" src="./assets/profile-stats/repositories-dark.svg" alt="Public repository stars and primary languages by repository count" /></a>
   </p>
 
-  <p><b>Note:</b> Top languages only reflect the composition of my public repositories and do not represent my experience or skill level.</p>
-
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="Jiarui Fan's activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=zhiwuyazhe-fjr&bg_color=0d1117&color=c9d1d9&line=2bbc8a&point=54e6b4&area=true&hide_border=true" /></a>
-
-  <p><strong>⚡ Recent GitHub Activity</strong></p>
+  <p><strong>Recent activity</strong></p>
 
 <!--RECENT_ACTIVITY:start-->
-1. 💬 Commented on [#1166](https://github.com/libracoder/kiri/pull/1166#issuecomment-7538615617) in [libracoder/kiri](https://github.com/libracoder/kiri)<br>
-2. ⭐ Starred [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>
-3. 🔱 Forked [zhiwuyazhe-fjr/TJUThesisLatexTemplate](https://github.com/zhiwuyazhe-fjr/TJUThesisLatexTemplate) from [twtstudio/TJUThesisLatexTemplate](https://github.com/twtstudio/TJUThesisLatexTemplate)<br>
-4. 💬 Commented on [#785](https://github.com/HKUDS/CLI-Anything/pull/785#discussion_r4794441878) in [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)<br>
-5. 💬 Commented on [#24605](https://github.com/CherryHQ/cherry-studio/issues/24605#issuecomment-7400871798) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)<br>
+  <ul>
+    <li><sub>Dec 9 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5389#issuecomment-7539868929">Read pyproject requirements from TOML metadata</a></li>
+    <li><sub>Dec 9 · Commented · libracoder/kiri</sub><br /><a href="https://github.com/libracoder/kiri/pull/1166#issuecomment-7538615617">Daemon: reject a cgroup parent the engine cannot apply</a></li>
+    <li><sub>Dec 4 · Merged PR · super-productivity/super-productivity</sub><br /><a href="https://github.com/super-productivity/super-productivity/pull/12168">Support project backlog placement on task writes</a></li>
+    <li><sub>Dec 4 · Merged PR · super-productivity/super-productivity</sub><br /><a href="https://github.com/super-productivity/super-productivity/pull/12095">Honor the custom day start for timed deadlines</a></li>
+    <li><sub>Dec 4 · Merged PR · super-productivity/super-productivity</sub><br /><a href="https://github.com/super-productivity/super-productivity/pull/12166">Show only the real repeat instance across spring-forward</a></li>
+  </ul>
 <!--RECENT_ACTIVITY:end-->
 </details>
 

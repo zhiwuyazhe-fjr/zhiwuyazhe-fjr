@@ -1,0 +1,177 @@
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { createCommitChart, createContributionSummary, createRepositorySummary, escapeMarkup } from "./profile-stats.mjs";
+
+const username = "zhiwuyazhe-fjr";
+const timeZone = "Asia/Shanghai";
+const token = process.env.GITHUB_TOKEN;
+const headers = {
+  Accept: "application/vnd.github+json",
+  "User-Agent": `${username}-profile-readme`,
+  ...(token ? { Authorization: `Bearer ${token}` } : {}),
+};
+
+async function github(path, payload) {
+  const response = await fetch(`https://api.github.com/${path}`, {
+    headers: payload ? { ...headers, "Content-Type": "application/json" } : headers,
+    method: payload ? "POST" : "GET",
+    body: payload ? JSON.stringify(payload) : undefined,
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!response.ok) throw new Error(`GitHub returned ${response.status} for ${path}`);
+  const json = await response.json();
+  if (json.errors?.length) throw new Error(json.errors.map(({ message }) => message).join("; "));
+  return json;
+}
+
+function recentDates() {
+  const today = new Intl.DateTimeFormat("sv-SE", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format();
+  const end = Date.parse(`${today}T00:00:00Z`);
+  return Array.from({ length: 30 }, (_, index) =>
+    new Date(end - (29 - index) * 86_400_000).toISOString().slice(0, 10),
+  );
+}
+
+async function githubStats(dates) {
+  const query = `query ProfileStats($login: String!, $from: DateTime!, $to: DateTime!) {
+    user(login: $login) {
+      year: contributionsCollection {
+        contributionCalendar {
+          totalContributions
+          weeks { contributionDays { contributionCount } }
+        }
+      }
+      recent: contributionsCollection(from: $from, to: $to) {
+        totalRepositoriesWithContributedCommits
+        commitContributionsByRepository(maxRepositories: 100) {
+          repository { visibility }
+          contributions(first: 60) {
+            pageInfo { hasNextPage }
+            nodes { occurredAt commitCount }
+          }
+        }
+      }
+    }
+  }`;
+  const result = await github("graphql", {
+    query,
+    variables: { login: username, from: `${dates[0]}T00:00:00Z`, to: `${dates.at(-1)}T23:59:59Z` },
+  });
+  const { year, recent } = result.data.user;
+  const repos = recent.commitContributionsByRepository;
+  if (repos.length < recent.totalRepositoriesWithContributedCommits ||
+      repos.some(({ contributions }) => contributions.pageInfo.hasNextPage)) {
+    throw new Error("GitHub returned an incomplete commit history");
+  }
+  const perDay = new Map(dates.map((date) => [date, 0]));
+  for (const { repository, contributions } of repos) {
+    if (repository.visibility !== "PUBLIC") continue;
+    for (const { occurredAt, commitCount } of contributions.nodes) {
+      const date = occurredAt.slice(0, 10);
+      if (perDay.has(date)) perDay.set(date, perDay.get(date) + commitCount);
+    }
+  }
+
+  const calendar = year.contributionCalendar;
+  const days = calendar.weeks.flatMap((week) => week.contributionDays);
+  let running = 0;
+  let longest = 0;
+  for (const day of days) {
+    running = day.contributionCount ? running + 1 : 0;
+    longest = Math.max(longest, running);
+  }
+  // A streak can still continue today when yesterday was active.
+  let index = days.length - 1;
+  if (!days[index]?.contributionCount) index--;
+  let current = 0;
+  while (index >= 0 && days[index--].contributionCount > 0) current++;
+  return {
+    chart: [...perDay].map(([date, count]) => ({ date, count })),
+    summary: { total: calendar.totalContributions, current, longest },
+  };
+}
+
+async function ownedRepos() {
+  const repos = [];
+  for (let page = 1; ; page++) {
+    const batch = await github(`users/${username}/repos?type=owner&per_page=100&page=${page}`);
+    repos.push(...batch.filter((repo) => !repo.fork && !repo.private));
+    if (batch.length < 100) return repos;
+  }
+}
+
+function activityItem(event) {
+  const repo = event.repo.name;
+  const payload = event.payload;
+  const base = { repo, date: event.created_at };
+  const link = `https://github.com/${repo}`;
+  switch (event.type) {
+    case "IssueCommentEvent":
+      return { ...base, action: "Commented", url: payload.comment.html_url, title: payload.issue.title };
+    case "PullRequestReviewEvent":
+      if (payload.action === "dismissed") return;
+      return { ...base, action: "Reviewed", url: payload.review?.html_url, pr: payload.pull_request?.number, title: payload.pull_request?.title };
+    case "PullRequestEvent": {
+      let action;
+      if (payload.action === "merged" || (payload.action === "closed" && payload.pull_request?.merged)) action = "Merged PR";
+      if (payload.action === "opened" || payload.action === "reopened") action = "Opened PR";
+      if (!action) return;
+      const pr = payload.pull_request?.number ?? payload.number;
+      return { ...base, action, pr, url: pr ? `${link}/pull/${pr}` : undefined, title: payload.pull_request?.title };
+    }
+    case "IssuesEvent":
+      if (payload.action !== "opened" && payload.action !== "reopened") return;
+      return { ...base, action: "Opened issue", url: payload.issue.html_url, title: payload.issue.title };
+    case "ReleaseEvent":
+      if (payload.action !== "published" || payload.release?.draft) return;
+      return { ...base, action: "Released", url: payload.release?.html_url, title: payload.release?.name || payload.release?.tag_name };
+  }
+}
+
+async function recentActivity() {
+  const events = await github(`users/${username}/events/public?per_page=100`);
+  const items = events
+    .map(activityItem)
+    .filter((item) => item?.url?.startsWith("https://github.com/"))
+    .sort((a, b) => b.date.localeCompare(a.date));
+  const unique = [...new Map(items.toReversed().map((item) => [item.url, item])).values()].sort((a, b) => b.date.localeCompare(a.date));
+  return Promise.all(unique.slice(0, 5).map(async (item) => {
+    if (item.title || !item.pr) return item;
+    try {
+      const pr = await github(`repos/${item.repo}/pulls/${item.pr}`);
+      return { ...item, title: pr.title };
+    } catch {
+      return { ...item, title: `Pull request #${item.pr}` };
+    }
+  }));
+}
+
+function activityMarkup(items) {
+  const dateFormat = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone });
+  if (!items.length) return "  <p>No recent public activity to show.</p>";
+  const entries = items.map(({ action, date, repo, title, url }) => {
+    const label = (title || repo).replace(/^(?:fix|feat|docs|refactor|chore|test|perf)(?:\([^)]+\))?!?:\s+/i, "")
+      .replace(/^\p{Ll}/u, (letter) => letter.toUpperCase()).replace(/\s+/g, " ");
+    return `    <li><sub>${dateFormat.format(new Date(date))} · ${action} · ${escapeMarkup(repo)}</sub><br /><a href="${escapeMarkup(url)}">${escapeMarkup(label)}</a></li>`;
+  });
+  return ["  <ul>", ...entries, "  </ul>"].join("\n");
+}
+
+const dates = recentDates();
+const [{ chart, summary }, repos, activity] = await Promise.all([githubStats(dates), ownedRepos(), recentActivity()]);
+const readme = await readFile("README.md", "utf8");
+const start = "<!--RECENT_ACTIVITY:start-->";
+const end = "<!--RECENT_ACTIVITY:end-->";
+const region = new RegExp(`${start}[\\s\\S]*?${end}`);
+if (!region.test(readme)) throw new Error("Cannot locate the recent activity markers");
+const newline = readme.includes("\r\n") ? "\r\n" : "\n";
+const replacement = [start, activityMarkup(activity), end].join("\n").replaceAll("\n", newline);
+
+await mkdir("assets/profile-stats", { recursive: true });
+for (const theme of ["light", "dark"]) {
+  await writeFile(`assets/profile-stats/commits-${theme}.svg`, createCommitChart(chart, theme));
+  await writeFile(`assets/profile-stats/commits-compact-${theme}.svg`, createCommitChart(chart, theme, true));
+  await writeFile(`assets/profile-stats/contributions-${theme}.svg`, createContributionSummary(summary, theme));
+  await writeFile(`assets/profile-stats/repositories-${theme}.svg`, createRepositorySummary(repos, theme));
+}
+await writeFile("README.md", readme.replace(region, () => replacement));
+console.log(`Refreshed ${chart.length} dates, ${chart.reduce((sum, { count }) => sum + count, 0)} public commits, ${repos.length} repositories, and ${activity.length} activity links.`);
