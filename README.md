@@ -47,7 +47,7 @@
 </details>
 
 <details open>
-  <summary><h2>📕 Top Projects I've Contributed To</h2></summary>
+  <summary><strong>📕 Top Projects I've Contributed To</strong></summary>
 
 <!-- CONTRIBUTION_PROJECTS:start -->
 
