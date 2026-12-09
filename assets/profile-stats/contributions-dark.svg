@@ -1,18 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="350" height="155" viewBox="0 0 350 155" role="img" aria-labelledby="title desc">
-  <title id="title">Contribution summary</title>
-  <desc id="desc">2151 GitHub contributions in the past year; current streak 13 days; longest streak in that period 34 days.</desc>
-  <rect x=".5" y=".5" width="349" height="154" rx="12" fill="#101b17" stroke="#2e473b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="212" viewBox="0 0 710 212" role="img" aria-labelledby="title desc">
+  <title id="title">Lifetime GitHub contributions</title>
+  <desc id="desc">Since Jul 18, 2025: 2176 contributions on the GitHub calendar, 434 commits, 43 issues opened, and 128 pull requests opened in public repositories. Current streak 13 days, best streak 34 days.</desc>
+  <style>
+    .summary-compact { display: none; }
+    @media (max-width: 550px) {
+      .summary-wide { display: none; }
+      .summary-compact { display: inline; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="709" height="211" rx="12" fill="#101b17" stroke="#2e473b"/>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#e6f2e9">
-    <text x="17" y="27" font-size="16" font-weight="700">Contributions</text>
-    <text x="333" y="27" text-anchor="end" font-size="11" fill="#a9c4b6">PAST YEAR</text>
-    <text x="17" y="79" font-size="39" font-weight="700" fill="#8ee1b5">2,151</text>
-    <text x="18" y="99" font-size="12" fill="#a9c4b6">on the GitHub calendar</text>
-    <path d="M175 53v49" stroke="#2b4237"/>
-    <text x="189" y="72" font-size="23" font-weight="700">13<tspan font-size="13">d</tspan></text>
-    <text x="189" y="94" font-size="11" fill="#a9c4b6">Current streak</text>
-    <text x="266" y="72" font-size="23" font-weight="700">34<tspan font-size="13">d</tspan></text>
-    <text x="266" y="94" font-size="11" fill="#a9c4b6">Best streak</text>
-    <path d="M17 114h316" stroke="#2b4237"/>
-    <text x="17" y="136" font-size="11" fill="#a9c4b6">Streaks count any GitHub contribution</text>
+    <g class="summary-wide">
+      <text x="22" y="35" font-size="22" font-weight="700">Contributions</text>
+      <text x="688" y="35" text-anchor="end" font-size="13" fill="#a9c4b6">Since Jul 18, 2025</text>
+      <path d="M22 55H688 M180 77v65 M350 77v65 M520 77v65 M22 161H688" fill="none" stroke="#2b4237"/>
+      <text x="22" y="111" font-size="36" font-weight="700" fill="#8ee1b5">2,176</text>
+      <text x="22" y="137" font-size="14" fill="#a9c4b6">Calendar total</text>
+      <text x="192" y="111" font-size="36" font-weight="700" fill="#e6f2e9">434</text>
+      <text x="192" y="137" font-size="14" fill="#a9c4b6">Public commits</text>
+      <text x="362" y="111" font-size="36" font-weight="700" fill="#e6f2e9">43</text>
+      <text x="362" y="137" font-size="14" fill="#a9c4b6">Public issues opened</text>
+      <text x="532" y="111" font-size="36" font-weight="700" fill="#e6f2e9">128</text>
+      <text x="532" y="137" font-size="14" fill="#a9c4b6">Public PRs opened</text>
+      <text x="22" y="189" font-size="14" fill="#a9c4b6">Current streak <tspan font-weight="700" fill="#e6f2e9">13 days</tspan></text>
+      <text x="361" y="189" font-size="14" fill="#a9c4b6">Best streak <tspan font-weight="700" fill="#e6f2e9">34 days</tspan></text>
+    </g>
+    <g class="summary-compact">
+      <text x="24" y="37" font-size="29" font-weight="700">Contributions</text>
+      <text x="686" y="37" text-anchor="end" font-size="21" fill="#a9c4b6">Since Jul 18, 2025</text>
+      <path d="M24 51H686 M345 63v111 M24 181H686" fill="none" stroke="#2b4237"/>
+      <text x="24" y="89" font-size="32" font-weight="700" fill="#8ee1b5">2,176</text>
+      <text x="24" y="112" font-size="21" fill="#a9c4b6">Calendar total</text>
+      <text x="367" y="89" font-size="32" font-weight="700" fill="#e6f2e9">434</text>
+      <text x="367" y="112" font-size="21" fill="#a9c4b6">Public commits</text>
+      <text x="24" y="151" font-size="32" font-weight="700" fill="#e6f2e9">43</text>
+      <text x="24" y="174" font-size="21" fill="#a9c4b6">Public issues opened</text>
+      <text x="367" y="151" font-size="32" font-weight="700" fill="#e6f2e9">128</text>
+      <text x="367" y="174" font-size="21" fill="#a9c4b6">Public PRs opened</text>
+      <text x="24" y="203" font-size="20" fill="#a9c4b6">Current streak <tspan font-weight="700" fill="#e6f2e9">13d</tspan></text>
+      <text x="367" y="203" font-size="20" fill="#a9c4b6">Best streak <tspan font-weight="700" fill="#e6f2e9">34d</tspan></text>
+    </g>
   </g>
 </svg>

@@ -311,16 +311,16 @@
   </p>
 </details>
 
-<details>
+<details open>
   <summary><strong>📊 Stats and Activity</strong></summary>
 
   <p>
-    <a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=monthly#gh-light-mode-only"><img width="710" src="./assets/profile-stats/commits-light.svg?palette=monthly" alt="Commit activity over the past year. Open the interactive chart." /></a><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=monthly#gh-dark-mode-only"><img width="710" src="./assets/profile-stats/commits-dark.svg?palette=monthly" alt="Commit activity over the past year. Open the interactive chart." /></a><br />
-    <sub><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=monthly">Explore the 3D chart to see the commit count for any day ↗</a></sub>
+    <a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=gitblock#gh-light-mode-only"><img width="100%" src="./assets/profile-stats/commits-light.svg?style=gitblock" alt="Commit activity over the past year. Open the interactive chart." /></a><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=gitblock#gh-dark-mode-only"><img width="100%" src="./assets/profile-stats/commits-dark.svg?style=gitblock" alt="Commit activity over the past year. Open the interactive chart." /></a><br />
+    <sub><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=gitblock">Explore the 3D chart to see the commit count for any day ↗</a></sub>
   </p>
 
   <p>
-    <a href="https://github.com/zhiwuyazhe-fjr#gh-light-mode-only"><img width="350" src="./assets/profile-stats/contributions-light.svg" alt="GitHub contributions and streaks over the past year" /></a><a href="https://github.com/zhiwuyazhe-fjr#gh-dark-mode-only"><img width="350" src="./assets/profile-stats/contributions-dark.svg" alt="GitHub contributions and streaks over the past year" /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr#gh-light-mode-only"><img width="100%" src="./assets/profile-stats/contributions-light.svg?scope=lifetime" alt="Lifetime GitHub contributions, commits, issues, pull requests, and streaks" /></a><a href="https://github.com/zhiwuyazhe-fjr#gh-dark-mode-only"><img width="100%" src="./assets/profile-stats/contributions-dark.svg?scope=lifetime" alt="Lifetime GitHub contributions, commits, issues, pull requests, and streaks" /></a>
   </p>
 
   <p><strong>Recent activity</strong></p>

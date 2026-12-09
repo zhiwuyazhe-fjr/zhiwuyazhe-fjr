@@ -14,7 +14,6 @@
       --accent: #086448;
       --tooltip: #123629;
       --tooltip-ink: #f5fff9;
-      --backdrop: #dcece3;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -24,7 +23,6 @@
         --accent: #8ee1b5;
         --tooltip: #d6f3e3;
         --tooltip-ink: #102b21;
-        --backdrop: #203b2e;
       }
     }
     * { box-sizing: border-box; }
@@ -37,10 +35,9 @@
     .chart { position: relative; }
     .chart svg { display: block; width: 100%; height: auto; }
     .commit-mark { cursor: pointer; }
-    .commit-mark path { transition: filter 140ms ease; }
-    .commit-mark.is-active path { filter: brightness(1.25) saturate(1.12); }
+    .commit-mark rect { transition: filter 140ms ease; }
+    .commit-mark.is-active rect { filter: brightness(1.25) saturate(1.12); }
     .commit-mark.is-active .commit-cap { stroke: var(--ink); stroke-width: 1.3; }
-    .commit-mark[data-count="0"].is-active .commit-cap { fill: var(--backdrop); }
     .commit-mark:focus-visible { outline: none; }
     .tooltip {
       position: absolute;
@@ -56,7 +53,7 @@
     }
     .source { color: var(--muted); font-size: .82rem; margin: .8rem 0; }
     .status { min-height: 1.3em; color: var(--accent); margin: .55rem 0 0; font-variant-numeric: tabular-nums; }
-    @media (prefers-reduced-motion: reduce) { .commit-mark path { transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .commit-mark rect { transition: none; } }
   </style>
   <script src="./chart.js?v=__ASSET_VERSION__" defer></script>
 </head>
@@ -70,7 +67,7 @@
       <div id="tooltip" class="tooltip" aria-hidden="true" hidden></div>
     </div>
     <p id="selection" class="status" role="status"></p>
-    <p class="source">Public repository commits recorded by <a href="https://github.com/zhiwuyazhe-fjr">GitHub</a>. Layout inspired by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a>.</p>
+    <p class="source">Public repository commits recorded by <a href="https://github.com/zhiwuyazhe-fjr">GitHub</a>. GitBlock artwork by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a>.</p>
   </main>
 </body>
 </html>

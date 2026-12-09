@@ -4,6 +4,7 @@ import { createCommitChart, createContributionSummary, escapeMarkup } from "./pr
 const username = "zhiwuyazhe-fjr";
 const timeZone = "Asia/Shanghai";
 const calendarLength = 365;
+const dayMs = 86_400_000;
 const token = process.env.GITHUB_TOKEN;
 const headers = {
   Accept: "application/vnd.github+json",
@@ -28,7 +29,7 @@ function recentDates() {
   const today = new Intl.DateTimeFormat("sv-SE", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format();
   const end = Date.parse(`${today}T00:00:00Z`);
   return Array.from({ length: calendarLength }, (_, index) =>
-    new Date(end - (calendarLength - 1 - index) * 86_400_000).toISOString().slice(0, 10),
+    new Date(end - (calendarLength - 1 - index) * dayMs).toISOString().slice(0, 10),
   );
 }
 
@@ -57,12 +58,7 @@ async function githubStats(dates) {
       }`).join("\n");
   const query = `query ProfileStats($login: String!, ${argumentsByRange.join(", ")}) {
     user(login: $login) {
-      year: contributionsCollection {
-        contributionCalendar {
-          totalContributions
-          weeks { contributionDays { contributionCount } }
-        }
-      }
+      createdAt
       ${commitFields}
     }
   }`;
@@ -84,23 +80,83 @@ async function githubStats(dates) {
     }
   }
 
-  const calendar = user.year.contributionCalendar;
-  const days = calendar.weeks.flatMap((week) => week.contributionDays);
-  let running = 0;
-  let longest = 0;
-  for (const day of days) {
-    running = day.contributionCount ? running + 1 : 0;
-    longest = Math.max(longest, running);
-  }
-  // A streak can still continue today when yesterday was active.
-  let index = days.length - 1;
-  if (!days[index]?.contributionCount) index--;
-  let current = 0;
-  while (index >= 0 && days[index--].contributionCount > 0) current++;
   return {
     chart: [...perDay].map(([date, count]) => ({ date, count })),
-    summary: { total: calendar.totalContributions, current, longest },
+    joinedAt: user.createdAt,
   };
+}
+
+async function lifetimeStats(joinedAt, today) {
+  const categories = [
+    ["commits", "commitContributionsByRepository", "totalRepositoriesWithContributedCommits"],
+    ["issues", "issueContributionsByRepository", "totalRepositoriesWithContributedIssues"],
+    ["pullRequests", "pullRequestContributionsByRepository", "totalRepositoriesWithContributedPullRequests"],
+  ];
+  const windows = [];
+  const firstYear = Number(joinedAt.slice(0, 4));
+  const lastYear = Number(today.slice(0, 4));
+  for (let year = firstYear; year <= lastYear; year++) {
+    windows.push({
+      from: year === firstYear ? joinedAt : `${year}-01-01T00:00:00Z`,
+      to: year === lastYear ? `${today}T23:59:59Z` : `${year}-12-31T23:59:59Z`,
+    });
+  }
+  const fields = categories.map(([key, group, total]) => `
+    ${key}: ${group}(maxRepositories: 100) {
+      repository { visibility }
+      contributions(first: 1) { totalCount }
+    }
+    ${key}Repositories: ${total}`).join("\n");
+  const totals = Object.fromEntries(categories.map(([key]) => [key, 0]));
+  const calendarDays = new Map();
+  for (const { from, to } of windows) {
+    const query = `query LifetimeStats($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar { weeks { contributionDays { date contributionCount } } }
+          ${fields}
+        }
+      }
+    }`;
+    const { data: { user } } = await github("graphql", {
+      query, variables: { login: username, from, to },
+    });
+    const collection = user.contributionsCollection;
+    for (const [key] of categories) {
+      if (collection[key].length < collection[`${key}Repositories`]) {
+        throw new Error(`GitHub returned an incomplete ${key} history for ${from.slice(0, 4)}`);
+      }
+      for (const { repository, contributions } of collection[key]) {
+        if (repository.visibility === "PUBLIC") totals[key] += contributions.totalCount;
+      }
+    }
+    for (const { contributionDays } of collection.contributionCalendar.weeks) {
+      for (const { date, contributionCount } of contributionDays) {
+        if (contributionCount && date >= from.slice(0, 10) && date <= to.slice(0, 10)) {
+          calendarDays.set(Date.parse(`${date}T00:00:00Z`), contributionCount);
+        }
+      }
+    }
+  }
+
+  const activeDays = new Set(calendarDays.keys());
+  let running = 0;
+  let longest = 0;
+  let previous;
+  for (const day of [...activeDays].sort((a, b) => a - b)) {
+    running = day - previous === dayMs ? running + 1 : 1;
+    longest = Math.max(longest, running);
+    previous = day;
+  }
+  let day = Date.parse(`${today}T00:00:00Z`);
+  if (!activeDays.has(day)) day -= dayMs;
+  let current = 0;
+  while (activeDays.has(day)) {
+    current++;
+    day -= dayMs;
+  }
+  const total = [...calendarDays.values()].reduce((sum, count) => sum + count, 0);
+  return { ...totals, total, joinedAt, current, longest };
 }
 
 function activityItem(event) {
@@ -161,7 +217,8 @@ function activityMarkup(items) {
 }
 
 const dates = recentDates();
-const [{ chart, summary }, activity] = await Promise.all([githubStats(dates), recentActivity()]);
+const [{ chart, joinedAt }, activity] = await Promise.all([githubStats(dates), recentActivity()]);
+const summary = await lifetimeStats(joinedAt, dates.at(-1));
 const readme = await readFile("README.md", "utf8");
 const start = "<!--RECENT_ACTIVITY:start-->";
 const end = "<!--RECENT_ACTIVITY:end-->";
