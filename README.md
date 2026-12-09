@@ -321,13 +321,12 @@
   <summary><strong>📊 Stats and Activity</strong></summary>
 
   <p>
-    <a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-light-mode-only"><img width="710" src="./assets/profile-stats/commits-light.svg" alt="Commit activity over the last 30 days. Open the interactive chart." /></a><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-dark-mode-only"><img width="710" src="./assets/profile-stats/commits-dark.svg" alt="Commit activity over the last 30 days. Open the interactive chart." /></a><br />
+    <a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-light-mode-only"><img width="710" src="./assets/profile-stats/commits-light.svg" alt="Commit activity over the past year. Open the interactive chart." /></a><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-dark-mode-only"><img width="710" src="./assets/profile-stats/commits-dark.svg" alt="Commit activity over the past year. Open the interactive chart." /></a><br />
     <sub><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/">Explore the 3D chart to see the commit count for any day ↗</a></sub>
   </p>
 
   <p>
     <a href="https://github.com/zhiwuyazhe-fjr#gh-light-mode-only"><img width="350" src="./assets/profile-stats/contributions-light.svg" alt="GitHub contributions and streaks over the past year" /></a><a href="https://github.com/zhiwuyazhe-fjr#gh-dark-mode-only"><img width="350" src="./assets/profile-stats/contributions-dark.svg" alt="GitHub contributions and streaks over the past year" /></a>
-    <a href="https://github.com/zhiwuyazhe-fjr?tab=repositories#gh-light-mode-only"><img width="350" src="./assets/profile-stats/repositories-light.svg" alt="Public repository stars and primary languages by repository count" /></a><a href="https://github.com/zhiwuyazhe-fjr?tab=repositories#gh-dark-mode-only"><img width="350" src="./assets/profile-stats/repositories-dark.svg" alt="Public repository stars and primary languages by repository count" /></a>
   </p>
 
   <p><strong>Recent activity</strong></p>

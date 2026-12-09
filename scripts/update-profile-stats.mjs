@@ -1,8 +1,9 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { createCommitChart, createContributionSummary, createRepositorySummary, escapeMarkup } from "./profile-stats.mjs";
+import { createCommitChart, createContributionSummary, escapeMarkup } from "./profile-stats.mjs";
 
 const username = "zhiwuyazhe-fjr";
 const timeZone = "Asia/Shanghai";
+const calendarLength = 365;
 const token = process.env.GITHUB_TOKEN;
 const headers = {
   Accept: "application/vnd.github+json",
@@ -26,13 +27,35 @@ async function github(path, payload) {
 function recentDates() {
   const today = new Intl.DateTimeFormat("sv-SE", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format();
   const end = Date.parse(`${today}T00:00:00Z`);
-  return Array.from({ length: 30 }, (_, index) =>
-    new Date(end - (29 - index) * 86_400_000).toISOString().slice(0, 10),
+  return Array.from({ length: calendarLength }, (_, index) =>
+    new Date(end - (calendarLength - 1 - index) * 86_400_000).toISOString().slice(0, 10),
   );
 }
 
 async function githubStats(dates) {
-  const query = `query ProfileStats($login: String!, $from: DateTime!, $to: DateTime!) {
+  // Keep each range below GitHub's 100-node limit for daily commits per repository.
+  const ranges = [];
+  for (let start = 0; start < dates.length; start += 92) {
+    ranges.push(dates.slice(start, start + 92));
+  }
+  const variables = { login: username };
+  const argumentsByRange = ranges.map((range, index) => {
+    variables[`from${index}`] = `${range[0]}T00:00:00Z`;
+    variables[`to${index}`] = `${range.at(-1)}T23:59:59Z`;
+    return `$from${index}: DateTime!, $to${index}: DateTime!`;
+  });
+  const commitFields = ranges.map((_, index) => `
+      period${index}: contributionsCollection(from: $from${index}, to: $to${index}) {
+        totalRepositoriesWithContributedCommits
+        commitContributionsByRepository(maxRepositories: 100) {
+          repository { visibility }
+          contributions(first: 100) {
+            pageInfo { hasNextPage }
+            nodes { occurredAt commitCount }
+          }
+        }
+      }`).join("\n");
+  const query = `query ProfileStats($login: String!, ${argumentsByRange.join(", ")}) {
     user(login: $login) {
       year: contributionsCollection {
         contributionCalendar {
@@ -40,38 +63,28 @@ async function githubStats(dates) {
           weeks { contributionDays { contributionCount } }
         }
       }
-      recent: contributionsCollection(from: $from, to: $to) {
-        totalRepositoriesWithContributedCommits
-        commitContributionsByRepository(maxRepositories: 100) {
-          repository { visibility }
-          contributions(first: 60) {
-            pageInfo { hasNextPage }
-            nodes { occurredAt commitCount }
-          }
-        }
-      }
+      ${commitFields}
     }
   }`;
-  const result = await github("graphql", {
-    query,
-    variables: { login: username, from: `${dates[0]}T00:00:00Z`, to: `${dates.at(-1)}T23:59:59Z` },
-  });
-  const { year, recent } = result.data.user;
-  const repos = recent.commitContributionsByRepository;
-  if (repos.length < recent.totalRepositoriesWithContributedCommits ||
-      repos.some(({ contributions }) => contributions.pageInfo.hasNextPage)) {
-    throw new Error("GitHub returned an incomplete commit history");
-  }
+  const { data: { user } } = await github("graphql", { query, variables });
   const perDay = new Map(dates.map((date) => [date, 0]));
-  for (const { repository, contributions } of repos) {
-    if (repository.visibility !== "PUBLIC") continue;
-    for (const { occurredAt, commitCount } of contributions.nodes) {
-      const date = occurredAt.slice(0, 10);
-      if (perDay.has(date)) perDay.set(date, perDay.get(date) + commitCount);
+  for (const [index, range] of ranges.entries()) {
+    const period = user[`period${index}`];
+    const repos = period.commitContributionsByRepository;
+    if (repos.length < period.totalRepositoriesWithContributedCommits ||
+        repos.some(({ contributions }) => contributions.pageInfo.hasNextPage)) {
+      throw new Error("GitHub returned an incomplete commit history");
+    }
+    for (const { repository, contributions } of repos) {
+      if (repository.visibility !== "PUBLIC") continue;
+      for (const { occurredAt, commitCount } of contributions.nodes) {
+        const date = occurredAt.slice(0, 10);
+        if (date >= range[0] && date <= range.at(-1)) perDay.set(date, perDay.get(date) + commitCount);
+      }
     }
   }
 
-  const calendar = year.contributionCalendar;
+  const calendar = user.year.contributionCalendar;
   const days = calendar.weeks.flatMap((week) => week.contributionDays);
   let running = 0;
   let longest = 0;
@@ -88,15 +101,6 @@ async function githubStats(dates) {
     chart: [...perDay].map(([date, count]) => ({ date, count })),
     summary: { total: calendar.totalContributions, current, longest },
   };
-}
-
-async function ownedRepos() {
-  const repos = [];
-  for (let page = 1; ; page++) {
-    const batch = await github(`users/${username}/repos?type=owner&per_page=100&page=${page}`);
-    repos.push(...batch.filter((repo) => !repo.fork && !repo.private));
-    if (batch.length < 100) return repos;
-  }
 }
 
 function activityItem(event) {
@@ -157,7 +161,7 @@ function activityMarkup(items) {
 }
 
 const dates = recentDates();
-const [{ chart, summary }, repos, activity] = await Promise.all([githubStats(dates), ownedRepos(), recentActivity()]);
+const [{ chart, summary }, activity] = await Promise.all([githubStats(dates), recentActivity()]);
 const readme = await readFile("README.md", "utf8");
 const start = "<!--RECENT_ACTIVITY:start-->";
 const end = "<!--RECENT_ACTIVITY:end-->";
@@ -171,7 +175,6 @@ for (const theme of ["light", "dark"]) {
   await writeFile(`assets/profile-stats/commits-${theme}.svg`, createCommitChart(chart, theme));
   await writeFile(`assets/profile-stats/commits-compact-${theme}.svg`, createCommitChart(chart, theme, true));
   await writeFile(`assets/profile-stats/contributions-${theme}.svg`, createContributionSummary(summary, theme));
-  await writeFile(`assets/profile-stats/repositories-${theme}.svg`, createRepositorySummary(repos, theme));
 }
 await writeFile("README.md", readme.replace(region, () => replacement));
-console.log(`Refreshed ${chart.length} dates, ${chart.reduce((sum, { count }) => sum + count, 0)} public commits, ${repos.length} repositories, and ${activity.length} activity links.`);
+console.log(`Refreshed ${chart.length} dates, ${chart.reduce((sum, { count }) => sum + count, 0)} public commits, and ${activity.length} activity links.`);

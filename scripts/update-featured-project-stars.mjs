@@ -1,6 +1,5 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import {
-  createContributionCard,
   createProjectCard,
   featuredProjects,
   renderOwnedProject,
@@ -163,9 +162,7 @@ for (const project of featuredProjects) {
   const prs = pullRequests.get(project.repo.toLowerCase());
   for (const theme of ["dark", "light"]) {
     const suffix = theme === "dark" ? "" : "-light";
-    const card = prs
-      ? createContributionCard(project, repo, prs.length, theme)
-      : createProjectCard(project, repo, theme);
+    const card = createProjectCard(project, repo, theme, prs?.length);
     await writeFile(`assets/project-cards/${project.slug}${suffix}.svg`, card);
   }
 }

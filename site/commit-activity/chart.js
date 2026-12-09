@@ -3,7 +3,7 @@ const tooltip = document.getElementById("tooltip");
 const selection = document.getElementById("selection");
 const dark = matchMedia("(prefers-color-scheme: dark)");
 const compact = matchMedia("(max-width: 600px)");
-const dateFormat = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", timeZone: "UTC" });
+const dateFormat = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 let selectedDate;
 let active;
 let requestNumber = 0;
@@ -21,7 +21,7 @@ function highlight(mark) {
 
   mark.classList.add("is-active");
   tooltip.textContent = describe(mark);
-  const column = mark.querySelector("path").getBoundingClientRect();
+  const column = mark.querySelector(".commit-cap").getBoundingClientRect();
   const chart = plot.getBoundingClientRect();
   const left = column.left + column.width / 2 - chart.left - tooltip.offsetWidth / 2;
   tooltip.style.left = `${Math.max(6, Math.min(left, chart.width - tooltip.offsetWidth - 6))}px`;
@@ -41,25 +41,14 @@ async function render() {
     svg.setAttribute("role", "group");
     plot.replaceChildren(svg);
     plot.setAttribute("aria-busy", "false");
-    const marks = [...svg.querySelectorAll(".commit-mark")];
+    const marks = [...svg.querySelectorAll(".commit-mark")].sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
     if (!marks.length) throw new Error("No commit dates found");
     let selected = marks.find((mark) => mark.dataset.date === selectedDate);
     const displayed = () => selected;
     const focusable = selected || marks.find((mark) => Number(mark.dataset.count) > 0) || marks[0];
-    const columnWidth = compact.matches ? 18 : 20;
 
     marks.forEach((mark, index) => {
-      const bounds = mark.getBBox();
-      const base = bounds.y + bounds.height;
       mark.querySelector("title")?.remove();
-      const hit = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-      hit.setAttribute("class", "hit-area");
-      hit.setAttribute("x", bounds.x - 2);
-      hit.setAttribute("y", base - (compact.matches ? 64 : 104));
-      hit.setAttribute("width", columnWidth);
-      hit.setAttribute("height", compact.matches ? 68 : 108);
-      hit.setAttribute("rx", 3);
-      mark.prepend(hit);
       mark.setAttribute("role", "button");
       mark.setAttribute("aria-label", describe(mark));
       mark.setAttribute("aria-pressed", String(mark === selected));
