@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="350" height="311" viewBox="0 0 350 311" role="img" aria-labelledby="title desc">
   <title id="title">Commit activity over the last 30 days</title>
-  <desc id="desc">89 commits in public repositories. 2026-11-10: 0; 2026-11-11: 3; 2026-11-12: 0; 2026-11-13: 1; 2026-11-14: 0; 2026-11-15: 0; 2026-11-16: 0; 2026-11-17: 0; 2026-11-18: 0; 2026-11-19: 2; 2026-11-20: 0; 2026-11-21: 0; 2026-11-22: 8; 2026-11-23: 0; 2026-11-24: 0; 2026-11-25: 1; 2026-11-26: 0; 2026-11-27: 1; 2026-11-28: 2; 2026-11-29: 0; 2026-11-30: 5; 2026-12-01: 0; 2026-12-02: 29; 2026-12-03: 19; 2026-12-04: 7; 2026-12-05: 4; 2026-12-06: 2; 2026-12-07: 1; 2026-12-08: 0; 2026-12-09: 4.</desc>
+  <desc id="desc">90 commits in public repositories. 2026-11-10: 0; 2026-11-11: 3; 2026-11-12: 0; 2026-11-13: 1; 2026-11-14: 0; 2026-11-15: 0; 2026-11-16: 0; 2026-11-17: 0; 2026-11-18: 0; 2026-11-19: 2; 2026-11-20: 0; 2026-11-21: 0; 2026-11-22: 8; 2026-11-23: 0; 2026-11-24: 0; 2026-11-25: 1; 2026-11-26: 0; 2026-11-27: 1; 2026-11-28: 2; 2026-11-29: 0; 2026-11-30: 5; 2026-12-01: 0; 2026-12-02: 29; 2026-12-03: 19; 2026-12-04: 7; 2026-12-05: 4; 2026-12-06: 2; 2026-12-07: 1; 2026-12-08: 0; 2026-12-09: 5.</desc>
   <rect x=".5" y=".5" width="349" height="310" rx="12" fill="#fcfefd" stroke="#cedbd3"/>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#14281f">
     <rect x="18" y="19" width="5" height="33" rx="2.5" fill="#16825e"/>
     <text x="33" y="35" font-size="21" font-weight="700">Commit activity</text>
     <text x="33" y="55" fill="#435b50" font-size="12">Nov 10 – Dec 9 · public repos</text>
-    <text x="330" y="41" text-anchor="end" font-size="29" font-weight="700" fill="#086448">89</text>
+    <text x="330" y="41" text-anchor="end" font-size="29" font-weight="700" fill="#086448">90</text>
     <text x="330" y="57" text-anchor="end" font-size="11" fill="#435b50">commits in 30 days</text>
     <path d="M18 74H332" stroke="#dde8e0"/>
     <text x="18" y="94" font-size="11" fill="#435b50">Commits per day</text>
@@ -118,11 +118,11 @@
       <path d="M274 273.9l5 -5h11l-5 5z" fill="#6dc5a1"/>
     </g>
     <g class="commit-mark" data-date="2026-12-08" data-count="0"><title>Dec 8: 0 commits</title><path d="M293 276h11" stroke="#cedbd3" stroke-width="2"/></g>
-    <g class="commit-mark" data-date="2026-12-09" data-count="4">
-      <title>Dec 9: 4 commits</title>
-      <path d="M313 267.6h11v8.4h-11z" fill="#16825e"/>
-      <path d="M324 267.6l5 -5v8.4l-5 5z" fill="#0d5b43"/>
-      <path d="M313 267.6l5 -5h11l-5 5z" fill="#6dc5a1"/>
+    <g class="commit-mark" data-date="2026-12-09" data-count="5">
+      <title>Dec 9: 5 commits</title>
+      <path d="M313 265.5h11v10.5h-11z" fill="#16825e"/>
+      <path d="M324 265.5l5 -5v10.5l-5 5z" fill="#0d5b43"/>
+      <path d="M313 265.5l5 -5h11l-5 5z" fill="#6dc5a1"/>
     </g>
     <text x="45" y="295" fill="#435b50" font-size="11" text-anchor="start">Nov 25</text>
     <text x="181" y="295" fill="#435b50" font-size="11" text-anchor="middle">Dec 2</text>
