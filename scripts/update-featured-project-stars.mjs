@@ -4,8 +4,8 @@ import {
   featuredProjects,
   renderContributionCard,
   renderOwnedProject,
-  renderProjectDetails,
 } from "./project-cards.mjs";
+import { formatContribution } from "./contribution-records.mjs";
 
 const username = "zhiwuyazhe-fjr";
 const contributionRepos = [
@@ -55,28 +55,30 @@ async function getOwnedProjects() {
   return projects;
 }
 
-async function getMergedPullRequests() {
+async function getProjectContributions(pullRequests) {
+  const kind = pullRequests ? "is:pr is:merged" : "is:issue";
   const repositories = contributionRepos.map((repo) => `repo:${repo}`).join(" ");
-  const query = encodeURIComponent(`is:pr is:merged is:public author:${username} ${repositories}`);
+  const query = encodeURIComponent(`${kind} is:public author:${username} ${repositories}`);
   const byRepo = new Map(contributionRepos.map((repo) => [repo.toLowerCase(), []]));
   let fetched = 0;
   for (let page = 1; ; page++) {
     const result = await getJson(`https://api.github.com/search/issues?q=${query}&sort=created&order=desc&per_page=100&page=${page}`);
     if (result.incomplete_results || result.total_count > 1000) {
-      throw new Error("GitHub could not return the complete merged PR history");
+      throw new Error(`GitHub could not return the complete contribution history: ${kind}`);
     }
-    for (const pr of result.items) {
-      const repo = pr.repository_url.split("/").slice(-2).join("/").toLowerCase();
-      if (pr.pull_request?.merged_at && pr.user?.login?.toLowerCase() === username) {
-        byRepo.get(repo)?.push(pr);
+    for (const item of result.items) {
+      const repo = item.repository_url.split("/").slice(-2).join("/").toLowerCase();
+      const correctType = pullRequests ? item.pull_request?.merged_at : !item.pull_request;
+      if (correctType && item.user?.login?.toLowerCase() === username) {
+        byRepo.get(repo)?.push(formatContribution(item, pullRequests));
       }
     }
     fetched += result.items.length;
     if (fetched >= result.total_count) break;
-    if (result.items.length === 0) throw new Error("GitHub returned an empty PR search page");
+    if (result.items.length === 0) throw new Error("GitHub returned an empty contribution search page");
   }
-  for (const prs of byRepo.values()) {
-    prs.sort((a, b) => b.pull_request.merged_at.localeCompare(a.pull_request.merged_at) || b.number - a.number);
+  for (const items of byRepo.values()) {
+    items.sort((a, b) => b.date.localeCompare(a.date) || b.number - a.number);
   }
   return byRepo;
 }
@@ -125,7 +127,8 @@ for (const project of featuredProjects) {
   if (!repoData.has(project.repo.toLowerCase())) throw new Error(`Missing project data for ${project.repo}`);
 }
 
-const pullRequests = await getMergedPullRequests();
+const pullRequests = await getProjectContributions(true);
+const issues = await getProjectContributions(false);
 let readme = await readFile("README.md", "utf8");
 const newline = readme.includes("\r\n") ? "\r\n" : "\n";
 const owned = (project) => project.repo.toLowerCase().startsWith(`${username}/`);
@@ -149,18 +152,19 @@ replaceProjectSection("OWNED_PROJECTS", ['  <p align="left">', ...ownedCards, " 
 const contributions = featuredProjects.filter((project) => !owned(project)).sort(byStars)
   .map((project) => ({ project, prs: pullRequests.get(project.repo.toLowerCase()) }));
 const contributionCards = contributions.map(({ project, prs }) => renderContributionCard(project, prs.length));
-const contributionDetails = contributions.map(({ project, prs }) => renderProjectDetails(project, prs));
 replaceProjectSection("CONTRIBUTION_PROJECTS", [
   '<p align="left">',
   ...contributionCards,
   "</p>",
-  "",
-  "<details>",
-  "  <summary><sub>Merged pull requests</sub></summary>",
-  "",
-  contributionDetails.join("\n\n"),
-  "</details>",
 ].join("\n"));
+const contributionDetails = contributions.map(({ project, prs }) => ({
+  slug: project.slug,
+  name: project.name,
+  repo: project.repo,
+  description: project.lines.join(" "),
+  pullRequests: prs,
+  issues: issues.get(project.repo.toLowerCase()),
+}));
 
 await mkdir("assets/project-cards", { recursive: true });
 for (const project of featuredProjects) {
@@ -173,6 +177,8 @@ for (const project of featuredProjects) {
   }
 }
 await writeFile("assets/featured-project-stars.svg", createBadge(total));
+await mkdir("site/contributions", { recursive: true });
+await writeFile("site/contributions/activity.json", `${JSON.stringify(contributionDetails, null, 2)}\n`);
 await writeFile("README.md", readme);
 console.log(
   `Updated featured project stars: ${ownedProjectStars} owned + ${contributionProjectStars} contributed = ${total}`,

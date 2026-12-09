@@ -1,0 +1,1039 @@
+[
+  {
+    "slug": "cc-switch",
+    "name": "CC Switch",
+    "repo": "farion1231/cc-switch",
+    "description": "A desktop assistant for AI coding tools.",
+    "pullRequests": [
+      {
+        "number": 10190,
+        "title": "Filter Codex history by archive status",
+        "url": "https://github.com/farion1231/cc-switch/pull/10190",
+        "date": "2026-12-03T07:09:33Z",
+        "status": "Merged",
+        "excerpt": "在会话页选中 Codex 后，可以按「全部状态」「已归档」「未归档」筛选。列表、正文搜索和项目分组共用会话条目现有的归档判断。 收窄归档范围时会移除范围外的勾选。「全选匹配结果」在指定归档状态下只选中当前匹配的会话。批量删除确认框会显示归档状态、当前搜索词和选中数量。跨搜索保留了手动勾选项时，也会显示有几项在当前结果之外。",
+        "relatedIssues": [
+          9614
+        ]
+      },
+      {
+        "number": 10201,
+        "title": "Retry only unfinished batch imports",
+        "url": "https://github.com/farion1231/cc-switch/pull/10201",
+        "date": "2026-12-03T05:51:43Z",
+        "status": "Merged",
+        "excerpt": "批量导入部分成功时，从待处理列表移除写入成功的服务器，保留失败项和原先跳过的项。用户更改「写入到」后可以重试剩余项。提交期间锁定会替换整批草稿的模板、粘贴框和清空按钮。",
+        "relatedIssues": [
+          10198
+        ]
+      },
+      {
+        "number": 10203,
+        "title": "Include final reply image labels in Markdown exports",
+        "url": "https://github.com/farion1231/cc-switch/pull/10203",
+        "date": "2026-12-03T05:49:56Z",
+        "status": "Merged",
+        "excerpt": "提问和最终回复现在共用同一段 Markdown 消息序列化逻辑，先写标题和正文，再按原顺序写入图片的文本标签。有名称时使用原标签，没有名称时复用阅读器已有的本地化图片序号。导出只读取图片元数据。",
+        "relatedIssues": [
+          10202
+        ]
+      },
+      {
+        "number": 10225,
+        "title": "Clarify how the Tool Search override is cleared",
+        "url": "https://github.com/farion1231/cc-switch/pull/10225",
+        "date": "2026-12-03T05:49:20Z",
+        "status": "Merged",
+        "excerpt": "在 Claude 供应商编辑页点一下开关，JSON 里会多出 \"ENABLE_TOOL_SEARCH\": \"true\" 。再点一下，这行就消失了。旧提示却写着“第三方地址默认关闭”，容易让人以为已经为这张卡强制关闭了 Tool Search。 这里把开关改名为“显式启用 Tool Search”。提示讲清楚取消勾选会恢复 Claude Code 的默认行为。要明确关闭，可以在下方 JSON 的 env 中将 ENABLE_TOOL_SEARCH 设为字符串 \"false\" 。",
+        "relatedIssues": []
+      },
+      {
+        "number": 10200,
+        "title": "Aggregate inclusive end requests in the last hourly bucket",
+        "url": "https://github.com/farion1231/cc-switch/pull/10200",
+        "date": "2026-12-02T01:42:38Z",
+        "status": "Merged",
+        "excerpt": "在长度正好为整数小时的查询中，结束点的请求会产生额外的 SQL 分组。原代码在写入结果表时才把它压回末桶，覆盖了末桶已有的统计。 现在先在 SQL 中把索引限制在最后一个显示桶，再进行 GROUP BY 。请求数、输入输出 tokens、缓存和费用因此在同一个分组内相加。时间范围仍两端包含，小时柱的个数沿用现有规则。",
+        "relatedIssues": [
+          10196
+        ]
+      },
+      {
+        "number": 10189,
+        "title": "Hide absent Antigravity Desktop in installed apps",
+        "url": "https://github.com/farion1231/cc-switch/pull/10189",
+        "date": "2026-12-02T01:40:26Z",
+        "status": "Merged",
+        "excerpt": "只安装 Antigravity CLI 的机器在应用页进入「已安装」后，还会看到一条标着「未安装」的 Desktop 子行。应用页现在根据所在分组和桌面版的探测结果决定是否展示子行。 | 本机安装状态 | 应用页展示 | | --- | --- | | 仅 CLI | 「已安装」显示 CLI | | 仅 Desktop | 「已安装」的共用行展示桌面版信息，并提供 CLI 安装入口 | | 两端都有 | 「已安装」展示 CLI 和 Desktop，共用一个侧栏开关 |…",
+        "relatedIssues": [
+          10177
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 10202,
+        "title": "[会话] 阅读器显示的回复图片在单轮复制、整段复制和 Markdown 导出中全部丢失标签",
+        "url": "https://github.com/farion1231/cc-switch/issues/10202",
+        "date": "2026-12-01T14:01:14Z",
+        "status": "Closed",
+        "excerpt": "| 输出 | 提问的 [reference.png] | 回复中的图片标签 | | --- | --- | --- | | 复制这一轮 | 有 | 0 / 2 | | 复制整段 | 有 | 0 / 2 | | 导出文件的 Markdown 正文 | 有 | 0 / 2 | 接收导出文件的人只能看到「这里是两份结果」的正文，连曾经附了几张图也无从得知。",
+        "relatedIssues": []
+      },
+      {
+        "number": 10198,
+        "title": "[MCP] 批量导入部分失败后更改目标并重试，会关闭已成功服务器的 Pi 配置",
+        "url": "https://github.com/farion1231/cc-switch/issues/10198",
+        "date": "2026-12-01T13:40:19Z",
+        "status": "Closed",
+        "excerpt": "主干的表单在两次提交中发出以下四次写入。用这些实际参数在隔离目录回放 Rust 的 McpService::upsert_server 后，数据库中 docs.apps.pi 和 Pi 的 mcp.json 中 mcpServers.docs.enabled 都从 true 变为 false 。 | 次序 | 服务器 | 写入 Pi | 实际结果 | | --- | --- | --- | --- | | 首次 1 | docs | 是 | 成功启用 | | 首次 2…",
+        "relatedIssues": []
+      },
+      {
+        "number": 10197,
+        "title": "[Codex] 修改主模型会改写 developer_instructions 中的示例，实际模型仍是旧值",
+        "url": "https://github.com/farion1231/cc-switch/issues/10197",
+        "date": "2026-12-01T13:36:39Z",
+        "status": "Open",
+        "excerpt": "在 Windows 上调用输入框实际使用的读写函数，输入框读出 example-only 。写入后重新用 smol-toml 解析，顶层模型仍为 active-model ，说明文字中的示例却变成了 model = \"new-model\" ，相邻空行也被压缩。改动后的文件仍能通过语法解析，所以仅靠 TOML 校验发现不了这次误写。",
+        "relatedIssues": []
+      },
+      {
+        "number": 10196,
+        "title": "[Usage] 整小时区间结束点有请求时，趋势图会丢掉最后一小时的其他用量",
+        "url": "https://github.com/farion1231/cc-switch/issues/10196",
+        "date": "2026-12-01T13:36:35Z",
+        "status": "Closed",
+        "excerpt": "主干回归用例测得指标卡为 4 ，两个小时柱却为 [1, 1] 。恰好在 12:00 的请求被保留，而 11:00 和 11:59:59 的两条记录从图表的末柱消失。底层日志仍在。",
+        "relatedIssues": []
+      },
+      {
+        "number": 10193,
+        "title": "[Skills] 本地预览能找到技能，其他应用的同名普通目录会导致实际导入 0 项",
+        "url": "https://github.com/farion1231/cc-switch/issues/10193",
+        "date": "2026-12-01T13:00:17Z",
+        "status": "Open",
+        "excerpt": "在 Windows 临时目录中调用界面所用的两个 Rust 服务复现。扫描结果中的 found_in 为 [\"codex\"] ，随后同一项的导入返回 Ok([]) 。界面用返回列表的长度显示成功数量，因此会显示「成功导入 0 个技能」。界面计数",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "rtk",
+    "name": "RTK",
+    "repo": "rtk-ai/rtk",
+    "description": "A token-saving CLI proxy for everyday developer tools.",
+    "pullRequests": [
+      {
+        "number": 5287,
+        "title": "Count and sample lines without a severity",
+        "url": "https://github.com/rtk-ai/rtk/pull/5287",
+        "date": "2026-11-30T12:34:21Z",
+        "status": "Merged",
+        "excerpt": "The shared log analyzer discarded every nonblank line without a recognized severity. A pod that printed 80 ordinary lines could produce a summary with only zeroes. The analyzer now counts those lines separately and includes up to three…",
+        "relatedIssues": [
+          5282
+        ]
+      },
+      {
+        "number": 5186,
+        "title": "Suppress ANSI on Windows consoles without VT support",
+        "url": "https://github.com/rtk-ai/rtk/pull/5186",
+        "date": "2026-11-22T13:57:44Z",
+        "status": "Merged",
+        "excerpt": "rtk gain --text printed literal SGR sequences in a Windows console with virtual terminal processing disabled. On Windows, gain now reads the stdout console mode before formatting its report and uses plain text when that console cannot r…",
+        "relatedIssues": [
+          5034
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 5385,
+        "title": "Rtk deps replaces real Python dependencies with tool settings for an inline TOML array",
+        "url": "https://github.com/rtk-ai/rtk/issues/5385",
+        "date": "2026-12-01T14:10:14Z",
+        "status": "Open",
+        "excerpt": "On Linux at develop commit c089965b , changing only the layout of a valid project.dependencies array changes the inventory reported by rtk deps . Two requirements disappear and two unrelated tool settings take their place.",
+        "relatedIssues": []
+      },
+      {
+        "number": 5383,
+        "title": "Rtk ruff check writes JSON into configured JUnit report files, even on exit 0",
+        "url": "https://github.com/rtk-ai/rtk/issues/5383",
+        "date": "2026-12-01T13:47:41Z",
+        "status": "Open",
+        "excerpt": "When Ruff writes a report to a file, RTK's internal --output-format=json overrides the workspace's report format. Both programs write to the requested path and return the same exit code. A CI step consuming the resulting JUnit file fail…",
+        "relatedIssues": []
+      },
+      {
+        "number": 5382,
+        "title": "Rtk psql -x drops UPDATE counts and makes COMMIT and ROLLBACK look identical",
+        "url": "https://github.com/rtk-ai/rtk/issues/5382",
+        "date": "2026-12-01T13:47:37Z",
+        "status": "Open",
+        "excerpt": "Reading the same expanded query result followed by COMMIT or ROLLBACK produces byte-identical RTK output. PostgreSQL reports the two outcomes distinctly. RTK also drops the affected-row count from an UPDATE between the query and the tra…",
+        "relatedIssues": []
+      },
+      {
+        "number": 5380,
+        "title": "Rtk log changes CRLF on stdin and adds a blank line to short logs",
+        "url": "https://github.com/rtk-ai/rtk/issues/5380",
+        "date": "2026-12-01T13:00:53Z",
+        "status": "Open",
+        "excerpt": "On develop at c089965b (Linux), a short log is small enough that the output guard passes its input through. Reading the same bytes from a file and from stdin produces different output. The stdin path changes CRLF to LF, and both paths a…",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "cli-anything",
+    "name": "CLI-Anything",
+    "repo": "HKUDS/CLI-Anything",
+    "description": "Command-line interfaces for agent-native software.",
+    "pullRequests": [
+      {
+        "number": 153,
+        "title": "Add a CLI-Anything harness for Zotero desktop",
+        "url": "https://github.com/HKUDS/CLI-Anything/pull/153",
+        "date": "2026-03-30T04:02:55Z",
+        "status": "Merged",
+        "excerpt": "This PR adds a new CLI-Anything harness for Zotero desktop. The harness wraps Zotero's real local surfaces instead of reimplementing Zotero behavior: SQLite for offline inventory and inspection official connector endpoints for supported…",
+        "relatedIssues": []
+      }
+    ],
+    "issues": [
+      {
+        "number": 777,
+        "title": "MuseScore instruments add reuses a piano staff ID and writes a zero-measure staff",
+        "url": "https://github.com/HKUDS/CLI-Anything/issues/777",
+        "date": "2026-12-01T13:44:29Z",
+        "status": "Open",
+        "excerpt": "In-repo MuseScore harness 1.0.0 at 34f5195 , Windows 11 / Python 3.13.5. This reproduces on a single-score MSCZ with no excerpts. It is independent of the archive member selection in #771.",
+        "relatedIssues": []
+      },
+      {
+        "number": 773,
+        "title": "Draw.io group deletion leaves descendant shapes, crossing connectors and edge labels in the saved diagram",
+        "url": "https://github.com/HKUDS/CLI-Anything/issues/773",
+        "date": "2026-12-01T13:28:39Z",
+        "status": "Open",
+        "excerpt": "In-repo draw.io harness 1.0.0 at 34f5195 , Windows 11 / Python 3.13.5.",
+        "relatedIssues": []
+      },
+      {
+        "number": 772,
+        "title": "Calc import/export turns native date-time and elapsed-time cells into strings",
+        "url": "https://github.com/HKUDS/CLI-Anything/issues/772",
+        "date": "2026-12-01T13:23:05Z",
+        "status": "Open",
+        "excerpt": "In-repo LibreOffice harness 1.0.1 at 34f5195 . Reproduced on Windows 11 with LibreOffice 26.8.0.3, Python 3.13.5 and the installed harness.",
+        "relatedIssues": []
+      },
+      {
+        "number": 771,
+        "title": "MuseScore instrument edits replace the full score with an excerpt and drop archive members",
+        "url": "https://github.com/HKUDS/CLI-Anything/issues/771",
+        "date": "2026-12-01T13:23:02Z",
+        "status": "Open",
+        "excerpt": "In-repo MuseScore harness 1.0.0, CLI-Anything 34f5195 , Windows 11 / Python 3.13.5.",
+        "relatedIssues": []
+      },
+      {
+        "number": 769,
+        "title": "Zotero SQLite reads can open the wrong library for literal percent escapes in --data-dir",
+        "url": "https://github.com/HKUDS/CLI-Anything/issues/769",
+        "date": "2026-12-01T12:57:01Z",
+        "status": "Open",
+        "excerpt": "The in-repo Zotero harness at 34f5195 , installed from zotero/agent-harness . Reproduced on Windows 11 build 26200, CPython 3.13.5 and SQLite 3.49.1. A SQLite read can return a different library's records even when the caller explicitly…",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "cherry-studio",
+    "name": "Cherry Studio",
+    "repo": "CherryHQ/cherry-studio",
+    "description": "An AI workspace for models, agents, and productivity.",
+    "pullRequests": [
+      {
+        "number": 26129,
+        "title": "Exercise short Chinese queries in the recall panel",
+        "url": "https://github.com/CherryHQ/cherry-studio/pull/26129",
+        "date": "2026-12-02T15:46:10Z",
+        "status": "Merged",
+        "excerpt": "Before this PR: The store already tested short CJK matching, but the desktop regression did not show what one- and two-character queries returned to the user after a source replacement. After this PR: MP-64 searches the two retained Chi…",
+        "relatedIssues": []
+      },
+      {
+        "number": 26141,
+        "title": "Return focus to the query after selecting history",
+        "url": "https://github.com/CherryHQ/cherry-studio/pull/26141",
+        "date": "2026-12-02T08:41:17Z",
+        "status": "Merged",
+        "excerpt": "Before this PR: Choosing a saved query with Enter or Space replaced the input value, then unmounted the focused history button. In Electron, focus fell back to the surrounding dialog and subsequent typing did not reach the query.",
+        "relatedIssues": [
+          26140
+        ]
+      },
+      {
+        "number": 26132,
+        "title": "Close search history when focus leaves it",
+        "url": "https://github.com/CherryHQ/cherry-studio/pull/26132",
+        "date": "2026-12-01T18:42:15Z",
+        "status": "Merged",
+        "excerpt": "Before this PR: Tabbing from a saved query's last action onto Search left its history popup covering the recall results. After this PR: Focus can move between the query input and the history actions.",
+        "relatedIssues": [
+          26127
+        ]
+      },
+      {
+        "number": 26158,
+        "title": "Refresh active search results when watched files change",
+        "url": "https://github.com/CherryHQ/cherry-studio/pull/26158",
+        "date": "2026-12-01T18:15:04Z",
+        "status": "Merged",
+        "excerpt": "Before this PR: A search could continue pointing at a renamed note and omit a newly added matching note. The same search found the current filenames only after the user edited the query. After this PR: An active non-empty search follows…",
+        "relatedIssues": [
+          26147
+        ]
+      },
+      {
+        "number": 26152,
+        "title": "Preserve original JSON numbers in span details",
+        "url": "https://github.com/CherryHQ/cherry-studio/pull/26152",
+        "date": "2026-12-01T17:56:01Z",
+        "status": "Merged",
+        "excerpt": "Before this PR: A raw captured HTTP response containing numeric ID 9007199254740993 displayed and copied as 9007199254740992 in Call Chain → Outputs. After this PR: The formatted view and its Copy button preserve the numeric tokens from…",
+        "relatedIssues": [
+          26148
+        ]
+      },
+      {
+        "number": 25879,
+        "title": "Navigate the formatting toolbar with arrow keys",
+        "url": "https://github.com/CherryHQ/cherry-studio/pull/25879",
+        "date": "2026-11-30T10:06:05Z",
+        "status": "Merged",
+        "excerpt": "Before this PR: Every enabled formatting button had its own Tab stop in Notes and in the knowledge-base note creation dialog. After this PR: Tab enters the formatting toolbar once. Left and Right move between enabled controls, Home and…",
+        "relatedIssues": [
+          25766
+        ]
+      },
+      {
+        "number": 25873,
+        "title": "Keep search history below the query field",
+        "url": "https://github.com/CherryHQ/cherry-studio/pull/25873",
+        "date": "2026-11-30T08:39:28Z",
+        "status": "Merged",
+        "excerpt": "Before this PR: Opening search history in Knowledge Base → Recall Test could collapse the query input to zero width and stretch its row. After this PR: History opens below the query field. The input and its row keep their dimensions, th…",
+        "relatedIssues": [
+          25772
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 26148,
+        "title": "Call Chain displays and copies a different 64-bit integer from the captured JSON response",
+        "url": "https://github.com/CherryHQ/cherry-studio/issues/26148",
+        "date": "2026-12-01T13:45:54Z",
+        "status": "Closed",
+        "excerpt": "The Outputs tab of the Call Chain inspector changes an HTTP response's integer ID while pretty-printing its JSON string. Copying the payload repeats the changed number. An ID with a different last digit can identify a different record w…",
+        "relatedIssues": []
+      },
+      {
+        "number": 26147,
+        "title": "Active Notes search keeps renamed files and misses newly added matches after the directory updates",
+        "url": "https://github.com/CherryHQ/cherry-studio/issues/26147",
+        "date": "2026-12-01T13:45:45Z",
+        "status": "Closed",
+        "excerpt": "Keeping a full-text query open while the notes directory changes leaves the result list pointing to a filename that no longer exists. Newly added matching files do not appear until the search text changes.",
+        "relatedIssues": []
+      },
+      {
+        "number": 26146,
+        "title": "Markdown topic export links different turns' footnotes to the first turn's source",
+        "url": "https://github.com/CherryHQ/cherry-studio/issues/26146",
+        "date": "2026-12-01T13:45:37Z",
+        "status": "Closed",
+        "excerpt": "Two answers can each correctly show citation 1 in Chat while referring to different sources. Exporting them together with standardized citations produces two definitions of the same footnote label in one Markdown document.",
+        "relatedIssues": []
+      },
+      {
+        "number": 26140,
+        "title": "Keyboard selection of a saved Recall Test query loses input focus",
+        "url": "https://github.com/CherryHQ/cherry-studio/issues/26140",
+        "date": "2026-12-01T13:00:33Z",
+        "status": "Closed",
+        "excerpt": "Choosing a saved query with Enter or Space fills the Recall Test field and closes the history popup. Focus then lands on the Recall Test dialog. Typing the next part of the query has no effect until the user focuses the input again.",
+        "relatedIssues": []
+      },
+      {
+        "number": 26127,
+        "title": "Recall Test search history stays open after keyboard focus moves to Search",
+        "url": "https://github.com/CherryHQ/cherry-studio/issues/26127",
+        "date": "2026-12-01T11:59:37Z",
+        "status": "Closed",
+        "excerpt": "The search-history popup stays on top of the recall results after Tab has moved focus beyond the last history action. The Search button has focus and the popup is still visible.",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "vibe-trading",
+    "name": "Vibe-Trading",
+    "repo": "HKUDS/Vibe-Trading",
+    "description": "A personal AI trading agent for market research.",
+    "pullRequests": [
+      {
+        "number": 2406,
+        "title": "Read cited excerpts from an EDGAR primary document",
+        "url": "https://github.com/HKUDS/Vibe-Trading/pull/2406",
+        "date": "2026-12-01T01:59:33Z",
+        "status": "Merged",
+        "excerpt": "An agent can quote a passage from a specific U.S. filing and cite the document it came from. Pass an exact accession_number returned by get_sec_filings , optionally with an item such as 1A or 2.02 . The same arguments work through MCP.",
+        "relatedIssues": [
+          2389
+        ]
+      },
+      {
+        "number": 2405,
+        "title": "Honor the requested filing page size",
+        "url": "https://github.com/HKUDS/Vibe-Trading/pull/2405",
+        "date": "2026-11-30T09:57:40Z",
+        "status": "Merged",
+        "excerpt": "get_sec_filings(limit=1) returned all three rows of the AAPL test fixture and marked the page complete. The tool now passes the clamped row limit to the existing paginator. paging.total still counts the available filings, and callers ca…",
+        "relatedIssues": [
+          2404
+        ]
+      },
+      {
+        "number": 1054,
+        "title": "Explain Docker Codex OAuth EOF",
+        "url": "https://github.com/HKUDS/Vibe-Trading/pull/1054",
+        "date": "2026-08-11T19:58:53Z",
+        "status": "Merged",
+        "excerpt": "turn the Docker/OpenAI Codex OAuth EOF when reading a line failure into an actionable CLI message document the TTY-safe docker compose exec login command and the equivalent docker exec -it form add a regression test covering the EOF path",
+        "relatedIssues": [
+          1050
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 2488,
+        "title": "SEC filing reader misses a labeled Item 9.01(d) exhibit list",
+        "url": "https://github.com/HKUDS/Vibe-Trading/issues/2488",
+        "date": "2026-12-02T16:51:33Z",
+        "status": "Closed",
+        "excerpt": "The Buckle's November 22, 2024 Form 8-K labels the exhibit disclosure ITEM 9.01(d). Exhibits . An item-scoped read of 9.01 currently reports that the item cannot be located. The filing has two visible exhibit descriptions before SIGNATURES.",
+        "relatedIssues": []
+      },
+      {
+        "number": 2486,
+        "title": "Final SEC filing item includes the report's signature block",
+        "url": "https://github.com/HKUDS/Vibe-Trading/issues/2486",
+        "date": "2026-12-02T16:27:32Z",
+        "status": "Closed",
+        "excerpt": "Selecting the final numbered item of a filing can return the separate statutory signature block, including signatory information, as if it were part of the disclosure. This also inflates the passage count and creates spurious continuati…",
+        "relatedIssues": []
+      },
+      {
+        "number": 2485,
+        "title": "Paper ledger audit accepts a nonzero position value when the account is flat",
+        "url": "https://github.com/HKUDS/Vibe-Trading/issues/2485",
+        "date": "2026-12-02T16:27:01Z",
+        "status": "Closed",
+        "excerpt": "paper_trade_reconcile can certify a nonzero position value on a day when the replayed account holds no shares. Raising nav by the same amount preserves the arithmetic identity and hides the discrepancy.",
+        "relatedIssues": []
+      },
+      {
+        "number": 2465,
+        "title": "Rejected daily bars still set paper NAV and heuristic price limits",
+        "url": "https://github.com/HKUDS/Vibe-Trading/issues/2465",
+        "date": "2026-12-01T12:59:14Z",
+        "status": "Closed",
+        "excerpt": "paper_trade_step flags a daily bar as untradable when any OHLC field is non-finite or non-positive. If that row still has a finite positive close, the carry-forward valuation and the A-share previous-close lookup can reuse it.",
+        "relatedIssues": []
+      },
+      {
+        "number": 2460,
+        "title": "An 8-K item cross-reference silently cuts off SEC filing excerpts",
+        "url": "https://github.com/HKUDS/Vibe-Trading/issues/2460",
+        "date": "2026-12-01T11:40:29Z",
+        "status": "Closed",
+        "excerpt": "A numbered cross-reference in the body of an 8-K can make get_sec_filings silently discard the rest of the selected item. For Item 2.02 with three body paragraphs, moving the reference to the beginning of the middle paragraph reduces pa…",
+        "relatedIssues": []
+      },
+      {
+        "number": 2404,
+        "title": "Get_sec_filings ignores the requested filing page limit",
+        "url": "https://github.com/HKUDS/Vibe-Trading/issues/2404",
+        "date": "2026-11-28T14:21:08Z",
+        "status": "Closed",
+        "excerpt": "The get_sec_filings tool describes limit as the maximum number of recent filings to return. With the repository's three-record AAPL submissions fixture, asking for one filing returns all three and the page is marked complete.",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "super-productivity",
+    "name": "Super Productivity",
+    "repo": "super-productivity/super-productivity",
+    "description": "Tasks, time tracking, and daily planning in one place.",
+    "pullRequests": [
+      {
+        "number": 12168,
+        "title": "Support project backlog placement on task writes",
+        "url": "https://github.com/super-productivity/super-productivity/pull/12168",
+        "date": "2026-12-04T10:01:42Z",
+        "status": "Merged",
+        "excerpt": "POST /tasks accepts isBacklog: true with an active project ID and creates the top-level task directly in its backlog. PATCH /tasks/:id accepts the same boolean to move an existing task between its project's lists.",
+        "relatedIssues": [
+          9890
+        ]
+      },
+      {
+        "number": 12095,
+        "title": "Honor the custom day start for timed deadlines",
+        "url": "https://github.com/super-productivity/super-productivity/pull/12095",
+        "date": "2026-12-04T10:01:37Z",
+        "status": "Merged",
+        "excerpt": "Use the existing scheduling helpers to convert between the picked day and the stored timestamp. The single-task dialog, bulk action, and add-task bar now agree on Tuesday 02:00 for that Monday selection.",
+        "relatedIssues": [
+          12039
+        ]
+      },
+      {
+        "number": 12166,
+        "title": "Show only the real repeat instance across spring-forward",
+        "url": "https://github.com/super-productivity/super-productivity/pull/12166",
+        "date": "2026-12-04T10:01:31Z",
+        "status": "Merged",
+        "excerpt": "Use the task's local clock time to identify the logical day that already has a concrete instance. The projection and the task now share the same day key across the clock change. This patch covers schedule projection deduplication.",
+        "relatedIssues": []
+      },
+      {
+        "number": 12171,
+        "title": "Use the selected calendar day for time suggestions",
+        "url": "https://github.com/super-productivity/super-productivity/pull/12171",
+        "date": "2026-12-03T19:11:48Z",
+        "status": "Merged",
+        "excerpt": "The calendar emits a picked date at local midnight. Comparing that value as a timestamp subtracts the configured day-start offset and moves the comparison back one date. Compare the cell's local YYYY-MM-DD directly with DateService.",
+        "relatedIssues": [
+          12170
+        ]
+      },
+      {
+        "number": 12169,
+        "title": "Offer dismissal first for future scheduled tasks",
+        "url": "https://github.com/super-productivity/super-productivity/pull/12169",
+        "date": "2026-12-03T19:11:41Z",
+        "status": "Merged",
+        "excerpt": "When every displayed reminder belongs to a task scheduled after the current logical day, the primary button dismisses the reminders and preserves the schedule. More actions still offers Start for a single task and Add to Today for a group.",
+        "relatedIssues": [
+          12154
+        ]
+      },
+      {
+        "number": 9492,
+        "title": "Support task deadlines",
+        "url": "https://github.com/super-productivity/super-productivity/pull/9492",
+        "date": "2026-09-11T11:06:17Z",
+        "status": "Merged",
+        "excerpt": "expose task deadline fields through the local REST API for POST and PATCH route deadline changes through setDeadline/removeDeadline with UI-equivalent auto-planning and null clearing suppress deadline snackbars for REST actions, add val…",
+        "relatedIssues": [
+          9421
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 12170,
+        "title": "Schedule swaps today's and tomorrow's suggested times with a custom day start",
+        "url": "https://github.com/super-productivity/super-productivity/issues/12170",
+        "date": "2026-12-01T13:13:11Z",
+        "status": "Closed",
+        "excerpt": "| Picked cell at 14:25 on June 15 | Expected suggested time | Actual time saved | | --- | --- | --- | | June 15 (today) | 15:00 | 09:00 on June 15 | | June 16 (tomorrow) | 09:00 | 15:00 on June 16 | The Playwright reproduction verified…",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "misterdownloadmanager",
+    "name": "Mister Download Manager",
+    "repo": "anefzaoui/misterdownloadmanager",
+    "description": "A cross-platform download manager built in Rust.",
+    "pullRequests": [
+      {
+        "number": 2336,
+        "title": "Keep Google Drive PDF print previews open in the browser",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2336",
+        "date": "2026-12-03T16:28:02Z",
+        "status": "Merged",
+        "excerpt": "Drive's Print command opens a temporary PDF viewer. With PDF capture enabled, MDM could take the response, close that tab and leave a download stuck at 0%. The exception covers the doc-…-apps-viewer.googleusercontent.",
+        "relatedIssues": [
+          2322
+        ]
+      },
+      {
+        "number": 2299,
+        "title": "Distinguish different browser downloads served at one address",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2299",
+        "date": "2026-12-03T16:27:55Z",
+        "status": "Merged",
+        "excerpt": "The two MajorGeeks countdown pages linked in the report both produced the same index.php?ct=files&action=download address when I revisited them in one HTTP session. An address-only match can therefore open, resume or replace the wrong d…",
+        "relatedIssues": [
+          2244
+        ]
+      },
+      {
+        "number": 2297,
+        "title": "Remember the file choice only when deleting unfinished downloads",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2297",
+        "date": "2026-12-03T14:19:29Z",
+        "status": "Merged",
+        "excerpt": "An ordinary desktop Delete now remembers the file checkbox when every selected download is unfinished. The preference is written only after Yes . Selections containing any finished download still open unticked.",
+        "relatedIssues": [
+          2045
+        ]
+      },
+      {
+        "number": 2301,
+        "title": "Import UTF-16 link lists saved by Windows text tools",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2301",
+        "date": "2026-12-03T14:19:23Z",
+        "status": "Merged",
+        "excerpt": "Import currently passes every file through the UTF-8 decoder. Windows PowerShell's Out-File -Encoding Unicode writes a UTF-16LE byte-order mark and NUL bytes between the ASCII letters of each URL.",
+        "relatedIssues": [
+          2296
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 2296,
+        "title": "Import finds no links in a UTF-16 text file saved by Windows PowerShell",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/2296",
+        "date": "2026-12-01T16:28:33Z",
+        "status": "Closed",
+        "excerpt": "On Windows, Tasks → Import → From text file reports “No web addresses were found in links.txt” for a Unicode text file containing two plain HTTP addresses. I reproduced this in an isolated desktop instance with the current transfer::rea…",
+        "relatedIssues": []
+      },
+      {
+        "number": 2295,
+        "title": "Firefox captures the fallback name when an attachment declares a Latin-1 filename*",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/2295",
+        "date": "2026-12-01T16:14:22Z",
+        "status": "Closed",
+        "excerpt": "A server can offer an ASCII fallback alongside a more precise name. With the Firefox add-on, this response makes MDM receive fallback.pdf : The engine's naming::disposition_name accepts that encoding and selects café.pdf .",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "kiri",
+    "name": "Kiri",
+    "repo": "libracoder/kiri",
+    "description": "Fast containers and public links for sharing what you run.",
+    "pullRequests": [
+      {
+        "number": 1165,
+        "title": "WSL: resolve Windows Compose drive paths for bind mounts",
+        "url": "https://github.com/libracoder/kiri/pull/1165",
+        "date": "2026-12-03T12:01:23Z",
+        "status": "Merged",
+        "excerpt": "For host requests carrying a native Windows Compose working directory, Kiri now resolves that drive spelling under WSL's configured automount root. Short HostConfig.Binds and structured bind mounts share the resolution.",
+        "relatedIssues": [
+          417
+        ]
+      },
+      {
+        "number": 1164,
+        "title": "Registry: keep the push scope when a blob HEAD challenges for pull",
+        "url": "https://github.com/libracoder/kiri/pull/1164",
+        "date": "2026-12-03T11:50:22Z",
+        "status": "Merged",
+        "excerpt": "The token request now includes the scope of the operation alongside any scopes from the challenge and removes exact duplicates. The token GET sends one query parameter per scope. The refresh-token POST sends a space-separated scope list.",
+        "relatedIssues": [
+          1159
+        ]
+      },
+      {
+        "number": 1120,
+        "title": "Daemon: honor docker update --cpu-quota=-1",
+        "url": "https://github.com/libracoder/kiri/pull/1120",
+        "date": "2026-12-02T10:58:23Z",
+        "status": "Merged",
+        "excerpt": "Addresses the CPU quota item in #129. On current main, docker update --cpu-quota=-1 returns success while the container continues to be throttled at its old quota. The daemon now stores the signed quota for inspect and translates an unl…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1119,
+        "title": "Windows: save diagnostic reports on the shell Desktop and reveal them",
+        "url": "https://github.com/libracoder/kiri/pull/1119",
+        "date": "2026-12-02T10:39:10Z",
+        "status": "Merged",
+        "excerpt": "After a successful save, the window also needs to select the file in Explorer. Kiri was looking for Explorer under System32. Its tool resolver now locates Explorer in the Windows directory, using the existing absolute system path.",
+        "relatedIssues": [
+          1050
+        ]
+      },
+      {
+        "number": 1116,
+        "title": "UI: open the container address from its More menu",
+        "url": "https://github.com/libracoder/kiri/pull/1116",
+        "date": "2026-12-02T02:18:17Z",
+        "status": "Merged",
+        "excerpt": "",
+        "relatedIssues": [
+          1111
+        ]
+      }
+    ],
+    "issues": []
+  },
+  {
+    "slug": "soduwork",
+    "name": "SoduWork",
+    "repo": "mdiri-ai/SoduWork",
+    "description": "An AI-native workspace for teams and their agents.",
+    "pullRequests": [
+      {
+        "number": 1683,
+        "title": "Show Electron mirror HTTP failures in the source launcher",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1683",
+        "date": "2026-12-04T06:27:16Z",
+        "status": "Merged",
+        "excerpt": "Refs #883. The source launcher already reports Electron transport errors such as ECONNRESET. If a mirror responds with HTTP 404 or 503, the locked downloader reports the status in the startup log, but the terminal only shows its generic…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1609,
+        "title": "Show why an expired admin session returns to sign-in",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1609",
+        "date": "2026-12-03T12:06:59Z",
+        "status": "Merged",
+        "excerpt": "An expired session on current main already opens the sign-in form, but the form is blank. This happens when a stored token fails the initial /admin/me request and when an authenticated request returns 401 during use.",
+        "relatedIssues": [
+          805
+        ]
+      },
+      {
+        "number": 1634,
+        "title": "Repair incomplete Electron runtimes before starting the source desktop",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1634",
+        "date": "2026-12-03T11:35:45Z",
+        "status": "Merged",
+        "excerpt": "Refs #883, specifically the interrupted-extraction observation. The source launcher used the presence of the Electron executable alone as proof that the runtime was ready. A surviving executable could pass that check even when extractio…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1635,
+        "title": "Clarify repository catalog sync states and next actions",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1635",
+        "date": "2026-12-03T11:35:32Z",
+        "status": "Merged",
+        "excerpt": "A new repository source displayed zero repositories, pending sync and never synced at the same time. The sync button was also available before the source had usable account configuration. Use one status per source for account setup, fir…",
+        "relatedIssues": [
+          815
+        ]
+      },
+      {
+        "number": 1663,
+        "title": "Clarify that automatic review starts after sending its draft",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1663",
+        "date": "2026-12-03T11:32:11Z",
+        "status": "Merged",
+        "excerpt": "Refs #292. The automatic review action opens a conversation and prepares a draft for the reviewer. The old action label suggested that execution started immediately. Label the action Open automatic review draft and show the next step on…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1653,
+        "title": "Expose repository mapping read failures with individual retries",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1653",
+        "date": "2026-12-03T11:27:42Z",
+        "status": "Merged",
+        "excerpt": "A failed pending-issues or configured-mappings request could produce the same empty message as a successful read. Show the shared error and retry control inside the affected pane. The other pane stays available, and a failed refresh kee…",
+        "relatedIssues": [
+          1652
+        ]
+      },
+      {
+        "number": 1657,
+        "title": "Keep failed Skill reviews visible while browsing files",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1657",
+        "date": "2026-12-03T11:26:41Z",
+        "status": "Merged",
+        "excerpt": "The Skill review dialog used one error state for file reads and publication decisions. A failed publish displayed a Reread file action, and navigating to another file silently cleared the publication failure.",
+        "relatedIssues": [
+          1656
+        ]
+      },
+      {
+        "number": 1662,
+        "title": "Prevent edits from disappearing during a client login policy save",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1662",
+        "date": "2026-12-03T11:24:59Z",
+        "status": "Merged",
+        "excerpt": "The login policy page disabled the save button while the request was pending, but the registration switch and default department and role pickers remained editable. The response then replaced the form, silently dropping newer edits.",
+        "relatedIssues": [
+          1661
+        ]
+      },
+      {
+        "number": 1659,
+        "title": "Reload the saved gateway revision before allowing further edits",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1659",
+        "date": "2026-12-03T11:24:48Z",
+        "status": "Merged",
+        "excerpt": "A successful gateway PUT does not return the next revision. The editor started a follow-up GET but immediately released its saving state. It could accept an edit that the GET then replaced, or submit another PUT with the previous revision.",
+        "relatedIssues": [
+          1658
+        ]
+      },
+      {
+        "number": 1655,
+        "title": "Retry a failed usage filter without hiding the previous report",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1655",
+        "date": "2026-12-03T11:24:37Z",
+        "status": "Merged",
+        "excerpt": "A temporary error after changing a usage filter leaves the previous report visible. That error path lacked the reload button available on initial failure. Add the same retry action to the refresh error so it reruns the current filters w…",
+        "relatedIssues": [
+          1654
+        ]
+      },
+      {
+        "number": 1631,
+        "title": "Keep client installers available when localized release notes fail",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1631",
+        "date": "2026-12-02T07:29:45Z",
+        "status": "Merged",
+        "excerpt": "The installer list and localized notes were loaded in one Promise.all . A notes-only HTTP 503 hid the installers and disabled access to their row actions even when the list endpoint succeeded. Render the installer list as soon as it is…",
+        "relatedIssues": [
+          1630
+        ]
+      },
+      {
+        "number": 1633,
+        "title": "Recover the last available device page after polling",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1633",
+        "date": "2026-12-02T07:08:56Z",
+        "status": "Merged",
+        "excerpt": "The device fleet refreshes every 15 seconds. When the total shrinks from 26 to 25 while page 2 is open, the server returns an empty page with a positive count. The pager then disappears because the remaining results fit on page 1.",
+        "relatedIssues": [
+          1632
+        ]
+      },
+      {
+        "number": 1629,
+        "title": "Reuse cached chat images when Hub MIME types use mixed case",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1629",
+        "date": "2026-12-02T06:50:18Z",
+        "status": "Merged",
+        "excerpt": "Addresses the desktop attachment-cache regression reported in #371. When Hub metadata uses image/PNG , the original download validates and saves the image. Reopening the result sends another GET and can create a second file because the…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1618,
+        "title": "Catch pending Word formatting and table revisions before legal import",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1618",
+        "date": "2026-12-02T05:08:35Z",
+        "status": "Merged",
+        "excerpt": "The legal-document importer already asks reviewers to resolve tracked text insertions and deletions. A DOCX containing only pending formatting, section or table revisions could still reach the draft preview, which cannot represent the p…",
+        "relatedIssues": [
+          1616
+        ]
+      },
+      {
+        "number": 1614,
+        "title": "Prevent silent cell truncation when creating library spreadsheets",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1614",
+        "date": "2026-12-02T05:05:21Z",
+        "status": "Merged",
+        "excerpt": "Creating a library spreadsheet returned success even when the XLSX writer silently discarded the end of a cell. The exporter now checks the input before assigning the value. An overlong cell returns HTTP 400 with its worksheet coordinat…",
+        "relatedIssues": [
+          1611
+        ]
+      },
+      {
+        "number": 1612,
+        "title": "Return actionable validation errors for library CSV edits",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1612",
+        "date": "2026-12-02T04:10:33Z",
+        "status": "Merged",
+        "excerpt": "A valid upload with a CSV field above the editor's limit returned “资料对象不存在” (404), even though the same file could be downloaded. Submitting an unterminated quoted cell through the editor returned 500.",
+        "relatedIssues": [
+          1610
+        ]
+      },
+      {
+        "number": 1619,
+        "title": "Recover the last quota member page after a refresh",
+        "url": "https://github.com/mdiri-ai/SoduWork/pull/1619",
+        "date": "2026-12-02T03:51:42Z",
+        "status": "Merged",
+        "excerpt": "When the final matching member leaves the current page, the quota API returns an empty slice and the updated total. The management UI previously displayed “No matching members” and page 2 of 1, even though 50 matches remained.",
+        "relatedIssues": [
+          1617
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 1661,
+        "title": "Client login policy can discard edits made while saving",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1661",
+        "date": "2026-12-02T15:46:25Z",
+        "status": "Closed",
+        "excerpt": "The fields should be temporarily unavailable while the form is waiting for the saved policy. Currently only the save button is disabled. The server response replaces the form, so edits made after submission disappear.",
+        "relatedIssues": []
+      },
+      {
+        "number": 1658,
+        "title": "Compatibility gateway becomes editable before the saved revision reloads",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1658",
+        "date": "2026-12-02T15:44:20Z",
+        "status": "Closed",
+        "excerpt": "The next write needs the new revision from the follow-up read. The form should remain locked during that read and offer a retry if it fails. Currently it unlocks immediately after the PUT. Edits made during the read can be overwritten,…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1656,
+        "title": "Skill publication errors are shown as file-read errors and disappear when browsing",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1656",
+        "date": "2026-12-02T15:41:14Z",
+        "status": "Closed",
+        "excerpt": "The submission error should be visible while the reviewer browses the package, and a new review attempt should clear it. The dialog currently offers Reread file for the failed review. Selecting another file also clears the review error…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1654,
+        "title": "Usage ledger offers no retry after a filter refresh fails",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1654",
+        "date": "2026-12-02T15:38:42Z",
+        "status": "Closed",
+        "excerpt": "The page retains the old report and shows the refresh error. An in-place retry should rerun the 7-day query. Currently the reload action is only rendered when no report has ever loaded, so the administrator has to change filters again o…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1652,
+        "title": "Repository mapping screen reports failed reads as empty lists",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1652",
+        "date": "2026-12-02T15:37:15Z",
+        "status": "Closed",
+        "excerpt": "Each failed pane should show its own error and retry. Successful or previously loaded data should remain visible. The pending pane currently says that no issues are blocked, and a failed mappings read is shown as zero mappings, even tho…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1632,
+        "title": "Device inventory loses its pager when the last page becomes empty",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1632",
+        "date": "2026-12-02T06:02:21Z",
+        "status": "Closed",
+        "excerpt": "The device list should request the last remaining page with the same filters and sort. The inventory endpoint returns items: [] with total: 25 for the now-invalid page 2. The UI accepts that page as empty and hides its pager because the…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1630,
+        "title": "A localized release notes failure hides the client installer list",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1630",
+        "date": "2026-12-02T05:58:55Z",
+        "status": "Closed",
+        "excerpt": "The installer, its existing notes, and its normal actions should remain available. Localized notes should be recoverable once their endpoint responds again. Currently the page waits for both requests together.",
+        "relatedIssues": []
+      },
+      {
+        "number": 1617,
+        "title": "Quota member refresh shows an empty page 2 of 1 after the list shrinks",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1617",
+        "date": "2026-12-01T16:29:31Z",
+        "status": "Closed",
+        "excerpt": "Windows, Chrome, management UI built from 3f0f2c42 . I used the production page with local HTTP responses matching the quota-members endpoint. 1. Open Quota management → Member allowances with 51 active members and use Next page .",
+        "relatedIssues": []
+      },
+      {
+        "number": 1616,
+        "title": "Legal DOCX import accepts unresolved formatting and table revisions",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1616",
+        "date": "2026-12-01T16:27:09Z",
+        "status": "Closed",
+        "excerpt": "Windows, Node 22.19.0, upstream 3f0f2c42 . I ran generated DOCX packages through readDocx , the production worker behind the legal-document import dialog. 1. In Word, enable Track Changes including formatting.",
+        "relatedIssues": []
+      },
+      {
+        "number": 1611,
+        "title": "Creating a library spreadsheet silently truncates long cell text",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1611",
+        "date": "2026-12-01T16:17:46Z",
+        "status": "Closed",
+        "excerpt": "Windows, Python 3.12.13, upstream 3f0f2c42 . I used the library FastAPI router, an isolated SQLite database and an in-memory object store. 1. Send POST /api/v1/library/items with kind: \"spreadsheet\" , a title, and a single cell containi…",
+        "relatedIssues": []
+      },
+      {
+        "number": 1610,
+        "title": "Library CSV editor reports a missing file or HTTP 500 on parser errors",
+        "url": "https://github.com/mdiri-ai/SoduWork/issues/1610",
+        "date": "2026-12-01T16:16:13Z",
+        "status": "Closed",
+        "excerpt": "Reproduced on 3f0f2c42 on Windows with Python 3.12.13, the library's FastAPI router, an isolated SQLite database and the repository's in-memory object store. 1. Upload example.csv with one 131,073-character ASCII field.",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
+    "slug": "haidian",
+    "name": "OpenCity / Haidian",
+    "repo": "open-city-ai/haidian",
+    "description": "Open collaboration on urban design in Haidian.",
+    "pullRequests": [
+      {
+        "number": 3832,
+        "title": "同步最新用地代码",
+        "url": "https://github.com/open-city-ai/haidian/pull/3832",
+        "date": "2026-08-23T22:51:53Z",
+        "status": "Merged",
+        "excerpt": "本PR是对已合并方案“AI在京张｜爱在京张”的最小规则同步修订，不改变核心空间方案、面积、临时边界或任何法定规划结论。 将两处“城市服务与商业展示复合用地”的旧用地代码 05 修正为任务包最新枚举中的 09 （商业服务业用地）。 刷新 manifest 哈希与持久化自检记录。 changelog 登记本轮规则同步及边界限制。",
+        "relatedIssues": []
+      },
+      {
+        "number": 2247,
+        "title": "AI在京张 95分冲刺版",
+        "url": "https://github.com/open-city-ai/haidian/pull/2247",
+        "date": "2026-08-13T02:27:02Z",
+        "status": "Merged",
+        "excerpt": "GitHub 用户名：zhiwuyazhe-fjr 方案路径： submissions/zhiwuyazhe-fjr/ai-along-jingzhang/ 方案标题：AI在京张｜爱在京张 提交级别： formal",
+        "relatedIssues": []
+      },
+      {
+        "number": 1726,
+        "title": "升级「AI在京张｜爱在京张」：以公共验收驱动三区两翼落地",
+        "url": "https://github.com/open-city-ai/haidian/pull/1726",
+        "date": "2026-08-11T07:56:46Z",
+        "status": "Merged",
+        "excerpt": "GitHub 用户名： zhiwuyazhe-fjr 方案路径： submissions/zhiwuyazhe-fjr/ai-along-jingzhang/ 方案标题： AI在京张｜爱在京张 副标题： 百年京张全球城市AI全链开放创新与公众共创示范带 提交级别： formal Agent： OpenAI Codex",
+        "relatedIssues": []
+      },
+      {
+        "number": 1659,
+        "title": "[Submission Revision] AI在京张｜爱在京张 / AI Along Jing-Zhang — Evidence-Gated Operations",
+        "url": "https://github.com/open-city-ai/haidian/pull/1659",
+        "date": "2026-08-11T04:01:58Z",
+        "status": "Merged",
+        "excerpt": "GitHub 用户名： zhiwuyazhe-fjr 方案路径： submissions/zhiwuyazhe-fjr/ai-along-jingzhang/ 方案标题： AI在京张｜爱在京张 / AI Along Jing-Zhang 提交级别： formal 前序投稿：#1434（已合并，公开 AI 评审 76/100）",
+        "relatedIssues": []
+      },
+      {
+        "number": 1434,
+        "title": "[Formal Submission] AI在京张｜爱在京张 / AI Along Jing-Zhang",
+        "url": "https://github.com/open-city-ai/haidian/pull/1434",
+        "date": "2026-08-10T16:12:21Z",
+        "status": "Merged",
+        "excerpt": "GitHub 用户名： zhiwuyazhe-fjr 方案路径： submissions/zhiwuyazhe-fjr/ai-along-jingzhang/ 方案标题： AI在京张｜爱在京张 提交级别： formal",
+        "relatedIssues": []
+      }
+    ],
+    "issues": []
+  }
+]

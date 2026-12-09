@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Open-source contributions · Jiarui Fan</title>
+  <link rel="stylesheet" href="./contributions.css?v=__ASSET_VERSION__">
+  <script src="./contributions.js?v=__ASSET_VERSION__" defer></script>
+</head>
+<body>
+  <main class="archive">
+    <a class="profile-link" href="https://github.com/zhiwuyazhe-fjr">← GitHub profile</a>
+    <h1>Open-source contributions</h1>
+    <p id="load-status" class="muted" role="status">Loading projects…</p>
+    <ul class="projects" id="projects"></ul>
+  </main>
+  <dialog id="contributions" aria-labelledby="project-title">
+    <header class="dialog-header">
+      <div class="headline">
+        <a id="repository" class="repository" target="_blank" rel="noopener noreferrer"></a>
+        <form method="dialog">
+          <button class="close" aria-label="Close contribution details" autofocus>×</button>
+        </form>
+      </div>
+      <h2 id="project-title"></h2>
+      <p id="project-description" class="muted"></p>
+      <div class="filters" role="group" aria-label="Contribution type">
+        <button type="button" data-list="pullRequests" aria-pressed="true">Merged PRs <span></span></button>
+        <button type="button" data-list="issues" aria-pressed="false">Issues opened <span></span></button>
+      </div>
+    </header>
+    <div class="dialog-body" id="entries" aria-live="polite"></div>
+  </dialog>
+  <noscript><p>Enable JavaScript to view project contributions.</p></noscript>
+</body>
+</html>

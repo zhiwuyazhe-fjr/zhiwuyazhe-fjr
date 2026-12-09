@@ -29,35 +29,9 @@ export function renderOwnedProject(project) {
 
 export function renderContributionCard(project, count) {
   const path = `./assets/project-cards/${project.slug}`;
-  const target = `#user-content-${project.slug}-merged-prs`;
-  const description = escapeXml(`${project.name}: view ${mergedCountLabel(count)}`);
+  const target = `https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/contributions/?project=${project.slug}`;
+  const description = escapeXml(`${project.name}: view contribution details, including ${mergedCountLabel(count)}`);
   return `    <a href="${target}#gh-light-mode-only"><img width="278" src="${path}-light.svg" alt="${description}" /></a><a href="${target}#gh-dark-mode-only"><img width="278" src="${path}.svg" alt="${description}" /></a>`;
-}
-
-export function renderProjectDetails(project, pullRequests) {
-  const repositoryUrl = `https://github.com/${project.repo}`;
-  const target = `${project.slug}-merged-prs`;
-  const [recent, earlier] = [pullRequests.slice(0, 3), pullRequests.slice(3)];
-  const renderList = (prs) => [
-    "  <ul>",
-    ...prs.map(({ number, title }) => {
-      const summary = title.replace(/^(?:feat|fix|test|docs|chore|refactor|perf)(?:\([^)]+\))?!?:\s+/i, "").replace(/^\p{Ll}/u, (letter) => letter.toUpperCase());
-      return `    <li><a href="${repositoryUrl}/pull/${number}">${escapeXml(summary)}</a> <sub>#${number}</sub></li>`;
-    }),
-    "  </ul>",
-  ].join("\n");
-  const list = recent.length > 0 ? renderList(recent) : "  <p>No public merged pull requests yet.</p>";
-  const archive = earlier.length
-    ? `\n  <details><summary><sub>${earlier.length} earlier ${earlier.length === 1 ? "PR" : "PRs"}</sub></summary>\n${renderList(earlier)}\n  </details>`
-    : "";
-  // GitHub applies its theme to the link suffix and prefixes rendered IDs with user-content-.
-  const lightTarget = `${target}#gh-light-mode-only`;
-  const darkTarget = `${target}#gh-dark-mode-only`;
-  return `<details>
-  <summary><strong>${escapeXml(project.name)}</strong> <sub>· ${mergedCountLabel(pullRequests.length)}</sub></summary>
-  <p><span id="${lightTarget}"></span><span id="${darkTarget}"></span><sub><a href="${repositoryUrl}">${project.repo}</a></sub></p>
-${list}${archive}
-</details>`;
 }
 
 function mergedCountLabel(count) {
