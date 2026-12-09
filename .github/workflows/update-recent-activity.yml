@@ -31,7 +31,9 @@ jobs:
             git push
           fi
       - name: Assemble interactive chart
-        run: cp assets/profile-stats/commits-*.svg site/commit-activity/
+        run: |
+          cp assets/profile-stats/commits-*.svg site/commit-activity/
+          sed -i "s/__ASSET_VERSION__/$(git rev-parse --short HEAD)/g" site/commit-activity/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

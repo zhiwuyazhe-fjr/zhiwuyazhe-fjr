@@ -315,8 +315,8 @@
   <summary><strong>📊 Stats and Activity</strong></summary>
 
   <p>
-    <a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-light-mode-only"><img width="710" src="./assets/profile-stats/commits-light.svg" alt="Commit activity over the past year. Open the interactive chart." /></a><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/#gh-dark-mode-only"><img width="710" src="./assets/profile-stats/commits-dark.svg" alt="Commit activity over the past year. Open the interactive chart." /></a><br />
-    <sub><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/">Explore the 3D chart to see the commit count for any day ↗</a></sub>
+    <a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=monthly#gh-light-mode-only"><img width="710" src="./assets/profile-stats/commits-light.svg?palette=monthly" alt="Commit activity over the past year. Open the interactive chart." /></a><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=monthly#gh-dark-mode-only"><img width="710" src="./assets/profile-stats/commits-dark.svg?palette=monthly" alt="Commit activity over the past year. Open the interactive chart." /></a><br />
+    <sub><a href="https://zhiwuyazhe-fjr.github.io/zhiwuyazhe-fjr/commit-activity/?view=monthly">Explore the 3D chart to see the commit count for any day ↗</a></sub>
   </p>
 
   <p>

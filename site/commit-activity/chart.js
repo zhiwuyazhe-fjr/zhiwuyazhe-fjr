@@ -3,6 +3,7 @@ const tooltip = document.getElementById("tooltip");
 const selection = document.getElementById("selection");
 const dark = matchMedia("(prefers-color-scheme: dark)");
 const compact = matchMedia("(max-width: 600px)");
+const assetVersion = new URL(document.currentScript.src).search;
 const dateFormat = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 let selectedDate;
 let active;
@@ -32,7 +33,7 @@ async function render() {
   const request = ++requestNumber;
   const file = `commits-${compact.matches ? "compact-" : ""}${dark.matches ? "dark" : "light"}.svg`;
   try {
-    const response = await fetch(file);
+    const response = await fetch(file + assetVersion);
     if (!response.ok) throw new Error("Chart could not be loaded");
     const markup = await response.text();
     if (request !== requestNumber) return;
