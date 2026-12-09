@@ -320,7 +320,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/zhiwuyazhe-fjr#gh-light-mode-only"><img width="100%" src="./assets/profile-stats/contributions-light.svg?scope=lifetime" alt="Lifetime GitHub contributions, commits, issues, pull requests, and streaks" /></a><a href="https://github.com/zhiwuyazhe-fjr#gh-dark-mode-only"><img width="100%" src="./assets/profile-stats/contributions-dark.svg?scope=lifetime" alt="Lifetime GitHub contributions, commits, issues, pull requests, and streaks" /></a>
+    <a href="https://github.com/zhiwuyazhe-fjr#gh-light-mode-only"><img width="100%" src="./assets/profile-stats/lifetime-contributions-light.svg" alt="Lifetime GitHub contributions, commits, issues, pull requests, and streaks" /></a><a href="https://github.com/zhiwuyazhe-fjr#gh-dark-mode-only"><img width="100%" src="./assets/profile-stats/lifetime-contributions-dark.svg" alt="Lifetime GitHub contributions, commits, issues, pull requests, and streaks" /></a>
   </p>
 
   <p><strong>Recent activity</strong></p>

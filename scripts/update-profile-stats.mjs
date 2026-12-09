@@ -231,7 +231,7 @@ await mkdir("assets/profile-stats", { recursive: true });
 for (const theme of ["light", "dark"]) {
   await writeFile(`assets/profile-stats/commits-${theme}.svg`, createCommitChart(chart, theme));
   await writeFile(`assets/profile-stats/commits-compact-${theme}.svg`, createCommitChart(chart, theme, true));
-  await writeFile(`assets/profile-stats/contributions-${theme}.svg`, createContributionSummary(summary, theme));
+  await writeFile(`assets/profile-stats/lifetime-contributions-${theme}.svg`, createContributionSummary(summary, theme));
 }
 await writeFile("README.md", readme.replace(region, () => replacement));
 console.log(`Refreshed ${chart.length} dates, ${chart.reduce((sum, { count }) => sum + count, 0)} public commits, and ${activity.length} activity links.`);
