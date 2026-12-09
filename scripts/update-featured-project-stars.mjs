@@ -1,5 +1,11 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { createProjectCard, featuredProjects, renderProjectDetails } from "./project-cards.mjs";
+import {
+  createContributionCard,
+  createProjectCard,
+  featuredProjects,
+  renderOwnedProject,
+  renderProjectDetails,
+} from "./project-cards.mjs";
 
 const username = "zhiwuyazhe-fjr";
 const contributionRepos = [
@@ -50,8 +56,9 @@ async function getOwnedProjects() {
 }
 
 async function getMergedPullRequests() {
-  const query = encodeURIComponent(`is:pr is:merged is:public author:${username}`);
-  const byRepo = new Map(featuredProjects.map(({ repo }) => [repo.toLowerCase(), []]));
+  const repositories = contributionRepos.map((repo) => `repo:${repo}`).join(" ");
+  const query = encodeURIComponent(`is:pr is:merged is:public author:${username} ${repositories}`);
+  const byRepo = new Map(contributionRepos.map((repo) => [repo.toLowerCase(), []]));
   let fetched = 0;
   for (let page = 1; ; page++) {
     const result = await getJson(`https://api.github.com/search/issues?q=${query}&sort=created&order=desc&per_page=100&page=${page}`);
@@ -123,29 +130,44 @@ let readme = await readFile("README.md", "utf8");
 const newline = readme.includes("\r\n") ? "\r\n" : "\n";
 const owned = (project) => project.repo.toLowerCase().startsWith(`${username}/`);
 const stars = (project) => repoData.get(project.repo.toLowerCase()).stargazers_count;
-for (const [section, isOwned] of [
-  ["OWNED_PROJECTS", true],
-  ["CONTRIBUTION_PROJECTS", false],
-]) {
+const byStars = (a, b) => stars(b) - stars(a) || a.name.localeCompare(b.name, "en");
+
+function replaceProjectSection(section, content) {
   const start = `<!-- ${section}:start -->`;
   const end = `<!-- ${section}:end -->`;
   const region = new RegExp(`${start}[\\s\\S]*?${end}`);
   if (!region.test(readme)) {
     throw new Error(`Cannot locate the ${section} markers in README.md`);
   }
-  const cards = featuredProjects
-    .filter((project) => owned(project) === isOwned)
-    .sort((a, b) => stars(b) - stars(a) || a.name.localeCompare(b.name, "en"))
-    .map((project) => renderProjectDetails(project, pullRequests.get(project.repo.toLowerCase())));
-  const replacement = [start, ...cards, end].join("\n\n").replaceAll("\n", newline);
+  const replacement = [start, content, end].join("\n\n").replaceAll("\n", newline);
   readme = readme.replace(region, () => replacement);
 }
+
+const ownedCards = featuredProjects.filter(owned).sort(byStars).map(renderOwnedProject);
+replaceProjectSection("OWNED_PROJECTS", ['  <p align="left">', ...ownedCards, "  </p>"].join("\n"));
+
+const contributionCards = featuredProjects.filter((project) => !owned(project)).sort(byStars)
+  .map((project) => renderProjectDetails(project, pullRequests.get(project.repo.toLowerCase())));
+const rows = [];
+for (let index = 0; index < contributionCards.length; index += 2) {
+  const cells = contributionCards.slice(index, index + 2)
+    .map((card) => `<td width="50%" valign="top">\n${card}\n</td>`);
+  if (cells.length === 1) cells.push('<td width="50%"></td>');
+  rows.push(`<tr>\n${cells.join("\n")}\n</tr>`);
+}
+replaceProjectSection("CONTRIBUTION_PROJECTS", ['<table role="presentation">', ...rows, "</table>"].join("\n"));
 
 await mkdir("assets/project-cards", { recursive: true });
 for (const project of featuredProjects) {
   const repo = repoData.get(project.repo.toLowerCase());
-  await writeFile(`assets/project-cards/${project.slug}.svg`, createProjectCard(project, repo));
-  await writeFile(`assets/project-cards/${project.slug}-light.svg`, createProjectCard(project, repo, "light"));
+  const prs = pullRequests.get(project.repo.toLowerCase());
+  for (const theme of ["dark", "light"]) {
+    const suffix = theme === "dark" ? "" : "-light";
+    const card = prs
+      ? createContributionCard(project, repo, prs.length, theme)
+      : createProjectCard(project, repo, theme);
+    await writeFile(`assets/project-cards/${project.slug}${suffix}.svg`, card);
+  }
 }
 await writeFile("assets/featured-project-stars.svg", createBadge(total));
 await writeFile("README.md", readme);

@@ -21,46 +21,88 @@ const escapeXml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;",
 })[char]);
 
-// Clarify vague PR titles using the changes described in those PRs.
-const pullRequestSummaries = {
-  "sleepbaa": {
-    27: "Integrate backend updates with the profile and dorm pages",
-    28: "Speed up sleep mode transitions and restore roommates’ badges",
-    31: "Add sleep notifications and track time across sleep sessions",
-    39: "Complete the initial AI sleep assistant logic",
-    55: "Add bedtime audio, improve chat history, and deduplicate dream summaries",
-    58: "Update the README and document the assistant, APIs, and backend setup",
-  },
-};
+export function renderOwnedProject(project) {
+  const path = `./assets/project-cards/${project.slug}`;
+  const description = escapeXml(`${project.name}: ${project.lines.join(" ")}`);
+  return `    <a href="https://github.com/${project.repo}"><picture><source media="(prefers-color-scheme: dark)" srcset="${path}.svg" /><img width="278" src="${path}-light.svg" alt="${description}" /></picture></a>`;
+}
 
 export function renderProjectDetails(project, pullRequests) {
   const repositoryUrl = `https://github.com/${project.repo}`;
   const target = `${project.slug}-merged-prs`;
-  const description = escapeXml(`${project.name}: ${project.lines.join(" ")}`);
-  const count = pullRequests.length;
-  const disclosure = count === 0 ? "Project details" : `${count} merged PR${count === 1 ? "" : "s"}`;
-  const list = count === 0
-    ? "  <p>No public merged pull requests by me yet.</p>"
-    : [
-        "  <ul>",
-        ...pullRequests.map(({ number, title }) => {
-          const summary = pullRequestSummaries[project.slug]?.[number] ?? title;
-          return `    <li><a href="${repositoryUrl}/pull/${number}">#${number}</a> ${escapeXml(summary)}</li>`;
-        }),
-        "  </ul>",
-      ].join("\n");
+  const description = escapeXml(`${project.name}: view ${mergedCountLabel(pullRequests.length)}`);
+  const [recent, earlier] = [pullRequests.slice(0, 3), pullRequests.slice(3)];
+  const renderList = (prs) => [
+    "  <ul>",
+    ...prs.map(({ number, title }) => {
+      const summary = title.replace(/^(?:feat|fix|test|docs|chore|refactor|perf)(?:\([^)]+\))?!?:\s+/i, "").replace(/^\p{Ll}/u, (letter) => letter.toUpperCase());
+      return `    <li><a href="${repositoryUrl}/pull/${number}">${escapeXml(summary)}</a> <sub>#${number}</sub></li>`;
+    }),
+    "  </ul>",
+  ].join("\n");
+  const list = recent.length > 0 ? renderList(recent) : "  <p>No public merged pull requests yet.</p>";
+  const archive = earlier.length
+    ? `\n  <details><summary><sub>${earlier.length} earlier ${earlier.length === 1 ? "PR" : "PRs"}</sub></summary>\n${renderList(earlier)}\n  </details>`
+    : "";
   // GitHub applies its theme to the link suffix and prefixes rendered IDs with user-content-.
   const lightTarget = `${target}#gh-light-mode-only`;
   const darkTarget = `${target}#gh-dark-mode-only`;
   return `<details>
-  <summary><a href="#user-content-${lightTarget}"><img width="278" src="./assets/project-cards/${project.slug}-light.svg" alt="${description}" /></a><a href="#user-content-${darkTarget}"><img width="278" src="./assets/project-cards/${project.slug}.svg" alt="${description}" /></a> <strong>${disclosure}</strong></summary>
-  <p><span id="${lightTarget}"></span><span id="${darkTarget}"></span><a href="${repositoryUrl}">View repository</a></p>
-${list}
+  <summary><a href="#user-content-${lightTarget}"><img width="88%" align="middle" src="./assets/project-cards/${project.slug}-light.svg" alt="${description}" /></a><a href="#user-content-${darkTarget}"><img width="88%" align="middle" src="./assets/project-cards/${project.slug}.svg" alt="${description}" /></a></summary>
+  <p><span id="${lightTarget}"></span><span id="${darkTarget}"></span><sub><a href="${repositoryUrl}">${project.repo}</a></sub></p>
+${list}${archive}
 </details>`;
+}
+
+function mergedCountLabel(count) {
+  return `${count} merged PR${count === 1 ? "" : "s"}`;
 }
 
 function formatCount(count) {
   return count >= 1000 ? `${(count / 1000).toFixed(1).replace(/\.0$/, "")}k` : String(count);
+}
+
+export function createContributionCard(project, repo, count, theme) {
+  const colors = theme === "light"
+    ? { bg: "#ffffff", border: "#cdd8d1", title: "#172b22", text: "#41574d", accent: "#08704e", rule: "#e4ebe6" }
+    : { bg: "#0d1714", border: "#2d4439", title: "#e5f1e9", text: "#aebfb5", accent: "#64d9ad", rule: "#273b32" };
+  const title = escapeXml(project.name);
+  const lines = project.lines.map(escapeXml);
+  const stars = formatCount(repo.stargazers_count);
+  const language = escapeXml(repo.language || "Open source");
+  const label = mergedCountLabel(count);
+  const alt = escapeXml(`${project.name}. ${project.lines.join(" ")} ${repo.stargazers_count} stars. ${label}.`);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="360" height="118" viewBox="0 0 360 118" role="img" aria-label="${alt}">
+  <title>${alt}</title>
+  <style>
+    .compact { display: none; }
+    @media (max-width: 230px) {
+      .standard { display: none; }
+      .compact { display: inline; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="359" height="117" rx="8" fill="${colors.bg}" stroke="${colors.border}"/>
+  <g class="standard" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <path d="M17 17h12v13H17zM20 17v13m3-9h3" fill="none" stroke="${colors.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="38" y="29" fill="${colors.title}" font-size="17" font-weight="700">${title}</text>
+    <text x="17" y="53" fill="${colors.text}" font-size="13">${lines[0]}</text>
+    <text x="17" y="71" fill="${colors.text}" font-size="13">${lines[1]}</text>
+    <path d="M17 83h326" stroke="${colors.rule}"/>
+    <text x="17" y="104" fill="${colors.text}" font-size="12">${language}</text>
+    <path d="m111 93 1.8 3.7 4.1.6-3 2.9.7 4.1-3.6-2-3.6 2 .7-4.1-3-2.9 4.1-.6z" fill="none" stroke="${colors.text}" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="122" y="104" fill="${colors.text}" font-size="12">${stars}</text>
+    <text x="327" y="104" fill="${colors.accent}" font-size="12" font-weight="700" text-anchor="end">${label}</text>
+    <path d="m334 97 4 4 4-4" fill="none" stroke="${colors.accent}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="compact" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <text x="17" y="46" fill="${colors.title}" font-size="26" font-weight="700">${title}</text>
+    <path d="M17 62h326" stroke="${colors.rule}"/>
+    <path d="m26 76 2.8 5.7 6.3.9-4.5 4.4 1.1 6.3-5.7-3-5.7 3 1.1-6.3-4.5-4.4 6.3-.9z" fill="none" stroke="${colors.text}" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="44" y="95" fill="${colors.text}" font-size="23">${stars}</text>
+    <text x="307" y="95" fill="${colors.accent}" font-size="23" font-weight="700" text-anchor="end">${label}</text>
+    <path d="m320 84 7 7 7-7" fill="none" stroke="${colors.accent}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>\n`;
 }
 
 export function createProjectCard(project, repo, theme = "dark") {
