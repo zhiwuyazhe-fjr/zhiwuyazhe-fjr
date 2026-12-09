@@ -1,5 +1,5 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { createProjectCard, featuredProjects } from "./project-cards.mjs";
+import { createProjectCard, featuredProjects, renderProjectDetails } from "./project-cards.mjs";
 
 const username = "zhiwuyazhe-fjr";
 const contributionRepos = [
@@ -49,6 +49,31 @@ async function getOwnedProjects() {
   return projects;
 }
 
+async function getMergedPullRequests() {
+  const query = encodeURIComponent(`is:pr is:merged is:public author:${username}`);
+  const byRepo = new Map(featuredProjects.map(({ repo }) => [repo.toLowerCase(), []]));
+  let fetched = 0;
+  for (let page = 1; ; page++) {
+    const result = await getJson(`https://api.github.com/search/issues?q=${query}&sort=created&order=desc&per_page=100&page=${page}`);
+    if (result.incomplete_results || result.total_count > 1000) {
+      throw new Error("GitHub could not return the complete merged PR history");
+    }
+    for (const pr of result.items) {
+      const repo = pr.repository_url.split("/").slice(-2).join("/").toLowerCase();
+      if (pr.pull_request?.merged_at && pr.user?.login?.toLowerCase() === username) {
+        byRepo.get(repo)?.push(pr);
+      }
+    }
+    fetched += result.items.length;
+    if (fetched >= result.total_count) break;
+    if (result.items.length === 0) throw new Error("GitHub returned an empty PR search page");
+  }
+  for (const prs of byRepo.values()) {
+    prs.sort((a, b) => b.pull_request.merged_at.localeCompare(a.pull_request.merged_at) || b.number - a.number);
+  }
+  return byRepo;
+}
+
 function createBadge(total) {
   const label = "PROJECT STARS";
   const value = String(total);
@@ -83,9 +108,6 @@ const contributionProjectStars = contributionProjectData.reduce(
 );
 const total = ownedProjectStars + contributionProjectStars;
 
-await mkdir("assets", { recursive: true });
-await writeFile("assets/featured-project-stars.svg", createBadge(total));
-await mkdir("assets/project-cards", { recursive: true });
 const repoData = new Map(
   [...ownedProjects, ...contributionProjectData].map((repo) => [
     repo.full_name.toLowerCase(),
@@ -93,43 +115,39 @@ const repoData = new Map(
   ]),
 );
 for (const project of featuredProjects) {
+  if (!repoData.has(project.repo.toLowerCase())) throw new Error(`Missing project data for ${project.repo}`);
+}
+
+const pullRequests = await getMergedPullRequests();
+let readme = await readFile("README.md", "utf8");
+const newline = readme.includes("\r\n") ? "\r\n" : "\n";
+const owned = (project) => project.repo.toLowerCase().startsWith(`${username}/`);
+const stars = (project) => repoData.get(project.repo.toLowerCase()).stargazers_count;
+for (const [section, isOwned] of [
+  ["OWNED_PROJECTS", true],
+  ["CONTRIBUTION_PROJECTS", false],
+]) {
+  const start = `<!-- ${section}:start -->`;
+  const end = `<!-- ${section}:end -->`;
+  const region = new RegExp(`${start}[\\s\\S]*?${end}`);
+  if (!region.test(readme)) {
+    throw new Error(`Cannot locate the ${section} markers in README.md`);
+  }
+  const cards = featuredProjects
+    .filter((project) => owned(project) === isOwned)
+    .sort((a, b) => stars(b) - stars(a) || a.name.localeCompare(b.name, "en"))
+    .map((project) => renderProjectDetails(project, pullRequests.get(project.repo.toLowerCase())));
+  const replacement = [start, ...cards, end].join("\n\n").replaceAll("\n", newline);
+  readme = readme.replace(region, () => replacement);
+}
+
+await mkdir("assets/project-cards", { recursive: true });
+for (const project of featuredProjects) {
   const repo = repoData.get(project.repo.toLowerCase());
-  if (!repo) throw new Error(`Missing project data for ${project.repo}`);
   await writeFile(`assets/project-cards/${project.slug}.svg`, createProjectCard(project, repo));
   await writeFile(`assets/project-cards/${project.slug}-light.svg`, createProjectCard(project, repo, "light"));
 }
-
-// Keep each existing section in star order whenever the cards are refreshed.
-let readme = await readFile("README.md", "utf8");
-for (const [heading, isOwned] of [
-  ["My Top Open Source Projects", true],
-  ["Top Projects I've Contributed To", false],
-]) {
-  const sectionStart = readme.indexOf(`<summary><h2>📘 ${heading}</h2></summary>`);
-  const contributionStart = readme.indexOf(`<summary><h2>📕 ${heading}</h2></summary>`);
-  const headingStart = Math.max(sectionStart, contributionStart);
-  const blockStart = readme.indexOf('  <p align="left">', headingStart);
-  const blockEnd = readme.indexOf("  </p>", blockStart);
-  if (headingStart < 0 || blockStart < 0 || blockEnd < 0 || blockStart > readme.indexOf("</details>", headingStart)) {
-    throw new Error(`Cannot locate project cards for ${heading}`);
-  }
-  const contentStart = readme.indexOf("\n", blockStart) + 1;
-  const lines = readme.slice(contentStart, blockEnd).trimEnd().split(/\r?\n/);
-  const entries = lines.map((line) => {
-    const match = line.match(/^\s*<a href="https:\/\/github\.com\/([^"/]+\/[^"/]+)"><picture>/);
-    if (!match || !repoData.has(match[1].toLowerCase())) {
-      throw new Error(`Unexpected project card in ${heading}: ${line}`);
-    }
-    return { line, repo: match[1].toLowerCase() };
-  });
-  const expected = featuredProjects.filter((project) => project.repo.toLowerCase().startsWith(`${username.toLowerCase()}/`) === isOwned);
-  if (entries.length !== expected.length || new Set(entries.map((entry) => entry.repo)).size !== expected.length || expected.some((project) => !entries.some((entry) => entry.repo === project.repo.toLowerCase()))) {
-    throw new Error(`Project cards do not match the featured project list for ${heading}`);
-  }
-  entries.sort((a, b) => repoData.get(b.repo).stargazers_count - repoData.get(a.repo).stargazers_count);
-  const newline = readme.includes("\r\n") ? "\r\n" : "\n";
-  readme = readme.slice(0, contentStart) + entries.map((entry) => entry.line).join(newline) + newline + readme.slice(blockEnd);
-}
+await writeFile("assets/featured-project-stars.svg", createBadge(total));
 await writeFile("README.md", readme);
 console.log(
   `Updated featured project stars: ${ownedProjectStars} owned + ${contributionProjectStars} contributed = ${total}`,

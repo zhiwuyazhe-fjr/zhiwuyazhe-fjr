@@ -21,6 +21,44 @@ const escapeXml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;",
 })[char]);
 
+// Clarify vague PR titles using the changes described in those PRs.
+const pullRequestSummaries = {
+  "sleepbaa": {
+    27: "Integrate backend updates with the profile and dorm pages",
+    28: "Speed up sleep mode transitions and restore roommates’ badges",
+    31: "Add sleep notifications and track time across sleep sessions",
+    39: "Complete the initial AI sleep assistant logic",
+    55: "Add bedtime audio, improve chat history, and deduplicate dream summaries",
+    58: "Update the README and document the assistant, APIs, and backend setup",
+  },
+};
+
+export function renderProjectDetails(project, pullRequests) {
+  const repositoryUrl = `https://github.com/${project.repo}`;
+  const target = `${project.slug}-merged-prs`;
+  const description = escapeXml(`${project.name}: ${project.lines.join(" ")}`);
+  const count = pullRequests.length;
+  const disclosure = count === 0 ? "Project details" : `${count} merged PR${count === 1 ? "" : "s"}`;
+  const list = count === 0
+    ? "  <p>No public merged pull requests by me yet.</p>"
+    : [
+        "  <ul>",
+        ...pullRequests.map(({ number, title }) => {
+          const summary = pullRequestSummaries[project.slug]?.[number] ?? title;
+          return `    <li><a href="${repositoryUrl}/pull/${number}">#${number}</a> ${escapeXml(summary)}</li>`;
+        }),
+        "  </ul>",
+      ].join("\n");
+  // GitHub applies its theme to the link suffix and prefixes rendered IDs with user-content-.
+  const lightTarget = `${target}#gh-light-mode-only`;
+  const darkTarget = `${target}#gh-dark-mode-only`;
+  return `<details>
+  <summary><a href="#user-content-${lightTarget}"><img width="278" src="./assets/project-cards/${project.slug}-light.svg" alt="${description}" /></a><a href="#user-content-${darkTarget}"><img width="278" src="./assets/project-cards/${project.slug}.svg" alt="${description}" /></a> <strong>${disclosure}</strong></summary>
+  <p><span id="${lightTarget}"></span><span id="${darkTarget}"></span><a href="${repositoryUrl}">View repository</a></p>
+${list}
+</details>`;
+}
+
 function formatCount(count) {
   return count >= 1000 ? `${(count / 1000).toFixed(1).replace(/\.0$/, "")}k` : String(count);
 }
