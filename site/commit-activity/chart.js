@@ -11,7 +11,7 @@ let requestNumber = 0;
 
 function describe(mark) {
   const { date, count } = mark.dataset;
-  return `${dateFormat.format(new Date(`${date}T00:00:00Z`))} · ${count} ${count === "1" ? "commit" : "commits"}`;
+  return `${dateFormat.format(new Date(`${date}T00:00:00Z`))} · ${count} ${count === "1" ? "contribution" : "contributions"}`;
 }
 
 function highlight(mark) {
@@ -22,7 +22,7 @@ function highlight(mark) {
 
   mark.classList.add("is-active");
   tooltip.textContent = describe(mark);
-  const column = mark.querySelector(".commit-cap").getBoundingClientRect();
+  const column = mark.querySelector(".block-top").getBoundingClientRect();
   const chart = plot.getBoundingClientRect();
   const left = column.left + column.width / 2 - chart.left - tooltip.offsetWidth / 2;
   tooltip.style.left = `${Math.max(6, Math.min(left, chart.width - tooltip.offsetWidth - 6))}px`;
@@ -31,7 +31,7 @@ function highlight(mark) {
 
 async function render() {
   const request = ++requestNumber;
-  const file = `commits-${compact.matches ? "compact-" : ""}${dark.matches ? "dark" : "light"}.svg`;
+  const file = `calendar-${compact.matches ? "compact-" : ""}${dark.matches ? "dark" : "light"}.svg`;
   try {
     const response = await fetch(file + assetVersion);
     if (!response.ok) throw new Error("Chart could not be loaded");
@@ -42,8 +42,8 @@ async function render() {
     svg.setAttribute("role", "group");
     plot.replaceChildren(svg);
     plot.setAttribute("aria-busy", "false");
-    const marks = [...svg.querySelectorAll(".commit-mark")].sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
-    if (!marks.length) throw new Error("No commit dates found");
+    const marks = [...svg.querySelectorAll(".contribution-day")].sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
+    if (!marks.length) throw new Error("No contribution dates found");
     let selected = marks.find((mark) => mark.dataset.date === selectedDate);
     const displayed = () => selected;
     const focusable = selected || marks.find((mark) => Number(mark.dataset.count) > 0) || marks[0];
@@ -91,7 +91,7 @@ async function render() {
   } catch {
     if (request !== requestNumber) return;
     plot.setAttribute("aria-busy", "false");
-    plot.textContent = "The commit history could not be loaded. Try refreshing the page.";
+    plot.textContent = "The contribution history could not be loaded. Try refreshing the page.";
     highlight();
   }
 }

@@ -62,14 +62,14 @@ function blockPatterns() {
 }
 
 function prism(x, y, tileWidth, tileDepth, height, count, date, level) {
-  const title = `<title>${shortDate(date)}: ${count} ${count === 1 ? "commit" : "commits"}</title>`;
-  const mark = `class="commit-mark" data-date="${date}" data-count="${count}" transform="translate(${fixed(x)} ${fixed(y - height)})"`;
+  const title = `<title>${shortDate(date)}: ${count} ${count === 1 ? "contribution" : "contributions"}</title>`;
+  const mark = `class="contribution-day" data-date="${date}" data-count="${count}" data-level="${level}" transform="translate(${fixed(x)} ${fixed(y - height)})"`;
   const { top, left, right } = gitBlock.contribPatterns[level];
   const leftScale = Math.hypot(tileWidth, tileDepth) / left.width;
   const rightScale = Math.hypot(tileWidth, tileDepth) / right.width;
   return `    <g ${mark}>
       ${title}
-      <rect class="commit-cap" width="${top.width}" height="${top.width}" transform="skewY(-30) skewX(${fixed(projectSkew)}) scale(${fixed(tileWidth / top.width)} ${fixed(2 * tileDepth / top.width)})" fill="url(#gitblock-${level}-top)"/>
+      <rect class="block-top" width="${top.width}" height="${top.width}" transform="skewY(-30) skewX(${fixed(projectSkew)}) scale(${fixed(tileWidth / top.width)} ${fixed(2 * tileDepth / top.width)})" fill="url(#gitblock-${level}-top)"/>
       <rect width="${left.width}" height="${fixed(height / leftScale)}" transform="skewY(30) scale(${fixed(tileWidth / left.width)} ${fixed(leftScale)})" fill="url(#gitblock-${level}-left)"/>
       <rect width="${right.width}" height="${fixed(height / rightScale)}" transform="translate(${fixed(tileWidth)} ${fixed(tileDepth)}) skewY(-30) scale(${fixed(tileWidth / right.width)} ${fixed(rightScale)})" fill="url(#gitblock-${level}-right)"/>
     </g>`;
@@ -106,18 +106,15 @@ function calendarPanel(days, width, top, scale, colors) {
   return { svg: marks.join("\n"), bottom: y(lastWeek, 6) + rise + 25 };
 }
 
-export function createCommitChart(days, theme, compact = false) {
+export function createContributionCalendar(days, theme, compact = false) {
   const colors = palettes[theme];
   const width = compact ? 350 : 710;
   const total = days.reduce((sum, day) => sum + day.count, 0);
-  const levels = [...new Set(days.map(({ count }) => count).filter((count) => count > 0))].sort((a, b) => a - b);
-  const peak = levels.at(-1) ?? 1;
-  const cutoffs = [.25, .50, .75].map((fraction) => levels[Math.ceil(levels.length * fraction) - 1]);
+  const peak = Math.max(1, ...days.map(({ count }) => count));
   const scale = (compact ? 59 : 83) / peak;
   const weekday = new Date(`${days[0].date}T00:00:00Z`).getUTCDay();
   const calendar = days.map((day, index) => ({
     ...day, week: Math.floor((index + weekday) / 7), weekday: (index + weekday) % 7,
-    level: day.count ? 1 + cutoffs.filter((cutoff) => day.count > cutoff).length : 0,
   }));
   const rows = [];
   const weeksPerPanel = compact ? 14 : calendar.at(-1).week + 1;
@@ -129,13 +126,13 @@ export function createCommitChart(days, theme, compact = false) {
     top = bottom + 7;
   }
   const subtitle = `${shortDate(days[0].date)}, ${days[0].date.slice(0, 4)} – ${shortDate(days.at(-1).date)}, ${days.at(-1).date.slice(0, 4)}`;
-  return frame(width, Math.ceil(top), colors, "Commit activity over the past year",
-    `${total} commits in public repositories from ${subtitle}. Each block represents a day and its height shows the number of commits.`,
+  return frame(width, Math.ceil(top), colors, "GitHub contributions over the past year",
+    `${total} contributions on the GitHub profile calendar from ${subtitle}. Each block shows the contribution count and level for a day.`,
     `    <rect x="18" y="19" width="5" height="33" rx="2.5" fill="${colors.front}"/>
-    <text x="33" y="35" font-size="21" font-weight="700">Commit activity</text>
+    <text x="33" y="35" font-size="21" font-weight="700">Contribution activity</text>
     <text x="33" y="55" fill="${colors.muted}" font-size="12">${subtitle}</text>
     <text x="${width - 20}" y="41" text-anchor="end" font-size="29" font-weight="700" fill="${colors.accent}">${formatter.format(total)}</text>
-    <text x="${width - 20}" y="57" text-anchor="end" font-size="11" fill="${colors.muted}">public commits</text>
+    <text x="${width - 20}" y="57" text-anchor="end" font-size="11" fill="${colors.muted}">contributions</text>
     <path d="M18 74H${width - 18}" stroke="${colors.rule}"/>
 ${rows.join("\n")}`, blockPatterns());
 }

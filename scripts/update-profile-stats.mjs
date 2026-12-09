@@ -1,9 +1,8 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { createCommitChart, createContributionSummary, escapeMarkup } from "./profile-stats.mjs";
+import { createContributionCalendar, createContributionSummary, escapeMarkup } from "./profile-stats.mjs";
 
 const username = "zhiwuyazhe-fjr";
 const timeZone = "Asia/Shanghai";
-const calendarLength = 365;
 const dayMs = 86_400_000;
 const token = process.env.GITHUB_TOKEN;
 const headers = {
@@ -25,65 +24,43 @@ async function github(path, payload) {
   return json;
 }
 
-function recentDates() {
-  const today = new Intl.DateTimeFormat("sv-SE", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format();
-  const end = Date.parse(`${today}T00:00:00Z`);
-  return Array.from({ length: calendarLength }, (_, index) =>
-    new Date(end - (calendarLength - 1 - index) * dayMs).toISOString().slice(0, 10),
-  );
-}
-
-async function githubStats(dates) {
-  // Keep each range below GitHub's 100-node limit for daily commits per repository.
-  const ranges = [];
-  for (let start = 0; start < dates.length; start += 92) {
-    ranges.push(dates.slice(start, start + 92));
-  }
-  const variables = { login: username };
-  const argumentsByRange = ranges.map((range, index) => {
-    variables[`from${index}`] = `${range[0]}T00:00:00Z`;
-    variables[`to${index}`] = `${range.at(-1)}T23:59:59Z`;
-    return `$from${index}: DateTime!, $to${index}: DateTime!`;
+async function publishedContributionCalendar() {
+  // This is the public calendar fragment rendered on the GitHub profile.
+  // Its displayed counts can differ from the authenticated GraphQL collection.
+  const response = await fetch(`https://github.com/users/${username}/contributions`, {
+    headers: { Accept: "text/html", "Accept-Language": "en-US", "User-Agent": headers["User-Agent"] },
+    signal: AbortSignal.timeout(20000),
   });
-  const commitFields = ranges.map((_, index) => `
-      period${index}: contributionsCollection(from: $from${index}, to: $to${index}) {
-        totalRepositoriesWithContributedCommits
-        commitContributionsByRepository(maxRepositories: 100) {
-          repository { visibility }
-          contributions(first: 100) {
-            pageInfo { hasNextPage }
-            nodes { occurredAt commitCount }
-          }
-        }
-      }`).join("\n");
-  const query = `query ProfileStats($login: String!, ${argumentsByRange.join(", ")}) {
-    user(login: $login) {
-      createdAt
-      ${commitFields}
-    }
-  }`;
-  const { data: { user } } = await github("graphql", { query, variables });
-  const perDay = new Map(dates.map((date) => [date, 0]));
-  for (const [index, range] of ranges.entries()) {
-    const period = user[`period${index}`];
-    const repos = period.commitContributionsByRepository;
-    if (repos.length < period.totalRepositoriesWithContributedCommits ||
-        repos.some(({ contributions }) => contributions.pageInfo.hasNextPage)) {
-      throw new Error("GitHub returned an incomplete commit history");
-    }
-    for (const { repository, contributions } of repos) {
-      if (repository.visibility !== "PUBLIC") continue;
-      for (const { occurredAt, commitCount } of contributions.nodes) {
-        const date = occurredAt.slice(0, 10);
-        if (date >= range[0] && date <= range.at(-1)) perDay.set(date, perDay.get(date) + commitCount);
-      }
-    }
+  if (!response.ok) throw new Error(`GitHub returned ${response.status} for the public calendar`);
+  const html = await response.text();
+  const attributes = (tag) => Object.fromEntries(
+    [...tag.matchAll(/\s([\w-]+)="([^"]*)"/g)].map(([, key, value]) => [key, value]),
+  );
+  const counts = new Map();
+  for (const [, tag, label] of html.matchAll(/(<tool-tip\b[^>]*>)([\s\S]*?)<\/tool-tip>/g)) {
+    const reference = attributes(tag).for;
+    const count = label.trim().match(/^(No|[\d,]+) contributions? on /i)?.[1];
+    if (reference && count) counts.set(reference, count.toLowerCase() === "no" ? 0 : Number(count.replaceAll(",", "")));
   }
-
-  return {
-    chart: [...perDay].map(([date, count]) => ({ date, count })),
-    joinedAt: user.createdAt,
-  };
+  const days = [];
+  for (const [tag] of html.matchAll(/<td\b[^>]*\bdata-date="[^"]+"[^>]*>/g)) {
+    const cell = attributes(tag);
+    if (!cell.class?.split(/\s+/).includes("ContributionCalendar-day")) continue;
+    const date = cell["data-date"];
+    const count = counts.get(cell.id);
+    const level = Number(cell["data-level"]);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isInteger(count) ||
+        !Number.isInteger(level) || level < 0 || level > 4 || (count === 0) !== (level === 0)) {
+      throw new Error(`Could not read the published contribution count or level for ${date}`);
+    }
+    days.push({ date, count, level });
+  }
+  days.sort((a, b) => a.date.localeCompare(b.date));
+  if (days.length < 365 || days.length > 373 ||
+      days.some(({ date }, index) => index > 0 && Date.parse(date) - Date.parse(days[index - 1].date) !== dayMs)) {
+    throw new Error("GitHub's published calendar did not return a full year of consecutive dates");
+  }
+  return days;
 }
 
 async function lifetimeStats(joinedAt, today) {
@@ -216,9 +193,12 @@ function activityMarkup(items) {
   return ["  <ul>", ...entries, "  </ul>"].join("\n");
 }
 
-const dates = recentDates();
-const [{ chart, joinedAt }, activity] = await Promise.all([githubStats(dates), recentActivity()]);
-const summary = await lifetimeStats(joinedAt, dates.at(-1));
+const [chart, user, activity] = await Promise.all([
+  publishedContributionCalendar(),
+  github(`users/${username}`),
+  recentActivity(),
+]);
+const summary = await lifetimeStats(user.created_at, chart.at(-1).date);
 const readme = await readFile("README.md", "utf8");
 const start = "<!--RECENT_ACTIVITY:start-->";
 const end = "<!--RECENT_ACTIVITY:end-->";
@@ -229,9 +209,9 @@ const replacement = [start, activityMarkup(activity), end].join("\n").replaceAll
 
 await mkdir("assets/profile-stats", { recursive: true });
 for (const theme of ["light", "dark"]) {
-  await writeFile(`assets/profile-stats/commits-${theme}.svg`, createCommitChart(chart, theme));
-  await writeFile(`assets/profile-stats/commits-compact-${theme}.svg`, createCommitChart(chart, theme, true));
+  await writeFile(`assets/profile-stats/calendar-${theme}.svg`, createContributionCalendar(chart, theme));
+  await writeFile(`assets/profile-stats/calendar-compact-${theme}.svg`, createContributionCalendar(chart, theme, true));
   await writeFile(`assets/profile-stats/lifetime-contributions-${theme}.svg`, createContributionSummary(summary, theme));
 }
 await writeFile("README.md", readme.replace(region, () => replacement));
-console.log(`Refreshed ${chart.length} dates, ${chart.reduce((sum, { count }) => sum + count, 0)} public commits, and ${activity.length} activity links.`);
+console.log(`Synced ${chart.length} dates and ${chart.reduce((sum, { count }) => sum + count, 0)} contributions from the public GitHub calendar, plus ${activity.length} activity links.`);
