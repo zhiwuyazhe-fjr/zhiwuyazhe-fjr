@@ -22,14 +22,14 @@
 
 <!-- Social proof badges -->
 <p align="center">
-  <a href="#-my-top-open-source-projects"><img height="28" alt="Featured project stars" title="Stars across your public projects and listed contribution projects" src="./assets/featured-project-stars.svg" /></a>
+  <a href="#user-content--my-top-open-source-projects"><img height="28" alt="Featured project stars" title="Stars across your public projects and listed contribution projects" src="./assets/featured-project-stars.svg" /></a>
   <a href="https://github.com/zhiwuyazhe-fjr?tab=followers"><img alt="GitHub followers" title="Follow me on GitHub" src="https://custom-icon-badges.demolab.com/github/followers/zhiwuyazhe-fjr?color=239a70&labelColor=1d7658&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" /></a>
 </p>
 
 <br />
 
 <details open>
-  <summary><h2>📘 My Top Open Source Projects</h2></summary>
+  <summary id="-my-top-open-source-projects"><strong>📘 My Top Open Source Projects</strong></summary>
 
 <!-- OWNED_PROJECTS:start -->
 
@@ -232,7 +232,7 @@
 </details>
 
 <details open>
-  <summary><h2>📕 Latest Xiaohongshu Notes</h2></summary>
+  <summary><strong>📕 Latest Xiaohongshu Notes</strong></summary>
 
   <table>
     <tr>
@@ -258,9 +258,9 @@
 </details>
 
 <details open>
-  <summary><h2>🛠️ My Favorite Tools</h2></summary>
+  <summary><strong>🛠️ My Favorite Tools</strong></summary>
 
-  <h3>👨‍💻 Programming and Markup Languages</h3>
+  <p><strong>👨‍💻 Programming and Markup Languages</strong></p>
   <p>
     <img alt="Python" src="https://img.shields.io/badge/Python-2bbc8a.svg?logo=python&logoColor=white" />
     <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2bbc8a.svg?logo=typescript&logoColor=white" />
@@ -272,7 +272,7 @@
     <img alt="Shell" src="https://img.shields.io/badge/Shell-2bbc8a.svg?logo=gnubash&logoColor=white" />
   </p>
 
-  <h3>🧰 Frameworks, Libraries, and AI</h3>
+  <p><strong>🧰 Frameworks, Libraries, and AI</strong></p>
   <p>
     <img alt="React" src="https://img.shields.io/badge/React-2bbc8a.svg?logo=react&logoColor=white" />
     <img alt="Preact" src="https://img.shields.io/badge/Preact-2bbc8a.svg?logo=preact&logoColor=white" />
@@ -294,7 +294,7 @@
     <img alt="Prompt Engineering" src="https://img.shields.io/badge/Prompt%20Engineering-2bbc8a.svg?logo=openai&logoColor=white" />
   </p>
 
-  <h3>🗄️ Databases, Platforms, and Runtime</h3>
+  <p><strong>🗄️ Databases, Platforms, and Runtime</strong></p>
   <p>
     <img alt="SQLite" src="https://img.shields.io/badge/SQLite-2bbc8a.svg?logo=sqlite&logoColor=white" />
     <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2bbc8a.svg?logo=postgresql&logoColor=white" />
@@ -304,7 +304,7 @@
     <img alt="Linux" src="https://img.shields.io/badge/Linux-2bbc8a.svg?logo=linux&logoColor=white" />
   </p>
 
-  <h3>💻 Developer Tools</h3>
+  <p><strong>💻 Developer Tools</strong></p>
   <p>
     <img alt="Git" src="https://img.shields.io/badge/Git-2bbc8a.svg?logo=git&logoColor=white" />
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-2bbc8a.svg?logo=github&logoColor=white" />
@@ -318,16 +318,16 @@
 </details>
 
 <details>
-  <summary><h2>📊 Stats and Activity</h2></summary>
+  <summary><strong>📊 Stats and Activity</strong></summary>
 
-  <h3>🔥 Streak Stats</h3>
+  <p><strong>🔥 Streak Stats</strong></p>
   <p>
     <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
       <img alt="Jiarui Fan's GitHub streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=zhiwuyazhe-fjr&theme=dark&hide_border=true&background=0D1117&ring=2BBC8A&fire=54E6B4&currStreakLabel=2BBC8A&sideLabels=C9D1D9&dates=8B949E" />
     </a>
   </p>
 
-  <h3>💻 GitHub Profile Stats</h3>
+  <p><strong>💻 GitHub Profile Stats</strong></p>
   <p>
     <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Jiarui Fan's GitHub stats" height="192" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=zhiwuyazhe-fjr&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d" /></a>
     <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Jiarui Fan's top languages" height="192" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs?username=zhiwuyazhe-fjr&langs_count=8&layout=compact&bg_color=0d1117&title_color=2bbc8a&text_color=c9d1d9&icon_color=2bbc8a&border_color=30363d&hide=Jupyter%20Notebook" /></a>
@@ -337,7 +337,7 @@
 
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="Jiarui Fan's activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=zhiwuyazhe-fjr&bg_color=0d1117&color=c9d1d9&line=2bbc8a&point=54e6b4&area=true&hide_border=true" /></a>
 
-  <h3>⚡ Recent GitHub Activity</h3>
+  <p><strong>⚡ Recent GitHub Activity</strong></p>
 
 <!--RECENT_ACTIVITY:start-->
 1. 💬 Commented on [#1166](https://github.com/libracoder/kiri/pull/1166#issuecomment-7538615617) in [libracoder/kiri](https://github.com/libracoder/kiri)<br>
