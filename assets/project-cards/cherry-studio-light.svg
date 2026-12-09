@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="125" viewBox="0 0 360 150" role="img" aria-label="Cherry Studio: An AI workspace for models, agents, and productivity. TypeScript, 54254 stars, 5348 forks. 7 merged PRs. Click to view details.">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Cherry Studio: An AI workspace for models, agents, and productivity. TypeScript, 54254 stars, 5348 forks. 7 merged PRs. Click to view details.">
   <title>Cherry Studio: An AI workspace for models, agents, and productivity. TypeScript, 54254 stars, 5348 forks. 7 merged PRs. Click to view details.</title>
-  <style>
-    .compact { display: none; }
-    @media (max-width: 230px) {
-      .standard { display: none; }
-      .compact { display: inline; }
-    }
-  </style>
   <rect x=".5" y=".5" width="359" height="149" rx="7" fill="#ffffff" stroke="#d0d7de"/>
-  <g class="standard">
   <path d="M20 23.5a2 2 0 0 1 2-2h12v14H22a2 2 0 0 1-2-2v-10Zm3 0v12m3-10h5" fill="none" stroke="#087f5b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="45" y="33" fill="#087f5b" font-family="Verdana,DejaVu Sans,sans-serif" font-size="16" font-weight="700">Cherry Studio</text>
   <text x="20" y="62" fill="#34444a" font-family="Verdana,DejaVu Sans,sans-serif" font-size="13">An AI workspace for models,</text>
@@ -21,13 +13,4 @@
   <text x="228" y="128" fill="#53645f" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">54.3k</text>
   <path d="M291 118v6a3 3 0 0 0 3 3h2m-5-9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm7 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0-11v7m0-7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="none" stroke="#687b74" stroke-width="1.2"/>
   <text x="307" y="128" fill="#53645f" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">5.3k</text>
-  </g>
-  <g class="compact" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-    <text x="20" y="55" fill="#087f5b" font-size="27" font-weight="700">Cherry Studio</text>
-    <path d="M20 76h320" stroke="#e6ece9"/>
-    <path d="m27 94 2.8 5.7 6.3.9-4.5 4.4 1.1 6.3-5.7-3-5.7 3 1.1-6.3-4.5-4.4 6.3-.9z" fill="none" stroke="#687b74" stroke-width="1.8" stroke-linejoin="round"/>
-    <text x="45" y="112" fill="#53645f" font-size="24">54.3k</text>
-    <text x="315" y="112" fill="#087f5b" font-size="24" font-weight="700" text-anchor="end">7 PRs</text>
-    <path d="m324 101 7 7 7-7" fill="none" stroke="#087f5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
 </svg>

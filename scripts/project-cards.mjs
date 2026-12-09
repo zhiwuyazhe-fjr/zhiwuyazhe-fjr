@@ -27,10 +27,16 @@ export function renderOwnedProject(project) {
   return `    <a href="https://github.com/${project.repo}"><picture><source media="(prefers-color-scheme: dark)" srcset="${path}.svg" /><img width="278" src="${path}-light.svg" alt="${description}" /></picture></a>`;
 }
 
+export function renderContributionCard(project, count) {
+  const path = `./assets/project-cards/${project.slug}`;
+  const target = `#user-content-${project.slug}-merged-prs`;
+  const description = escapeXml(`${project.name}: view ${mergedCountLabel(count)}`);
+  return `    <a href="${target}#gh-light-mode-only"><img width="278" src="${path}-light.svg" alt="${description}" /></a><a href="${target}#gh-dark-mode-only"><img width="278" src="${path}.svg" alt="${description}" /></a>`;
+}
+
 export function renderProjectDetails(project, pullRequests) {
   const repositoryUrl = `https://github.com/${project.repo}`;
   const target = `${project.slug}-merged-prs`;
-  const description = escapeXml(`${project.name}: view ${mergedCountLabel(pullRequests.length)}`);
   const [recent, earlier] = [pullRequests.slice(0, 3), pullRequests.slice(3)];
   const renderList = (prs) => [
     "  <ul>",
@@ -48,7 +54,7 @@ export function renderProjectDetails(project, pullRequests) {
   const lightTarget = `${target}#gh-light-mode-only`;
   const darkTarget = `${target}#gh-dark-mode-only`;
   return `<details>
-  <summary><a href="#user-content-${lightTarget}"><img width="88%" align="middle" src="./assets/project-cards/${project.slug}-light.svg" alt="${description}" /></a><a href="#user-content-${darkTarget}"><img width="88%" align="middle" src="./assets/project-cards/${project.slug}.svg" alt="${description}" /></a></summary>
+  <summary><strong>${escapeXml(project.name)}</strong> <sub>· ${mergedCountLabel(pullRequests.length)}</sub></summary>
   <p><span id="${lightTarget}"></span><span id="${darkTarget}"></span><sub><a href="${repositoryUrl}">${project.repo}</a></sub></p>
 ${list}${archive}
 </details>`;
@@ -85,29 +91,10 @@ export function createProjectCard(project, repo, theme = "dark", mergedCount) {
   <text x="228" y="128" fill="#a9b6b2" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">${stars}</text>
   <path d="M291 118v6a3 3 0 0 0 3 3h2m-5-9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm7 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0-11v7m0-7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="none" stroke="#8b9b98" stroke-width="1.2"/>
   <text x="307" y="128" fill="#a9b6b2" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12">${forks}</text>`;
-  const responsiveStyle = expandable ? `
-  <style>
-    .compact { display: none; }
-    @media (max-width: 230px) {
-      .standard { display: none; }
-      .compact { display: inline; }
-    }
-  </style>` : "";
-  const content = expandable ? `  <g class="standard">
-${body}
-  </g>
-  <g class="compact" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-    <text x="20" y="55" fill="#2bbc8a" font-size="27" font-weight="700">${title}</text>
-    <path d="M20 76h320" stroke="#212b30"/>
-    <path d="m27 94 2.8 5.7 6.3.9-4.5 4.4 1.1 6.3-5.7-3-5.7 3 1.1-6.3-4.5-4.4 6.3-.9z" fill="none" stroke="#8b9b98" stroke-width="1.8" stroke-linejoin="round"/>
-    <text x="45" y="112" fill="#a9b6b2" font-size="24">${stars}</text>
-    <text x="315" y="112" fill="#2bbc8a" font-size="24" font-weight="700" text-anchor="end">${prLabel}</text>
-    <path d="m324 101 7 7 7-7" fill="none" stroke="#2bbc8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>` : body;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${expandable ? 300 : 360}" height="${expandable ? 125 : 150}" viewBox="0 0 360 150" role="img" aria-label="${label}">
-  <title>${label}</title>${responsiveStyle}
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="${label}">
+  <title>${label}</title>
   <rect x=".5" y=".5" width="359" height="149" rx="7" fill="#0d1117" stroke="#30363d"/>
-${content}
+${body}
 </svg>\n`;
   if (theme === "dark") return svg;
   if (theme !== "light") throw new Error(`Unknown project card theme: ${theme}`);

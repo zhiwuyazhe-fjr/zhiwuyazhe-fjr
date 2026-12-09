@@ -51,11 +51,24 @@
 
 <!-- CONTRIBUTION_PROJECTS:start -->
 
-<table role="presentation">
-<tr>
-<td width="50%" valign="top">
+<p align="left">
+    <a href="#user-content-cc-switch-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/cc-switch-light.svg" alt="CC Switch: view 6 merged PRs" /></a><a href="#user-content-cc-switch-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/cc-switch.svg" alt="CC Switch: view 6 merged PRs" /></a>
+    <a href="#user-content-rtk-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/rtk-light.svg" alt="RTK: view 2 merged PRs" /></a><a href="#user-content-rtk-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/rtk.svg" alt="RTK: view 2 merged PRs" /></a>
+    <a href="#user-content-cli-anything-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/cli-anything-light.svg" alt="CLI-Anything: view 1 merged PR" /></a><a href="#user-content-cli-anything-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/cli-anything.svg" alt="CLI-Anything: view 1 merged PR" /></a>
+    <a href="#user-content-cherry-studio-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/cherry-studio-light.svg" alt="Cherry Studio: view 7 merged PRs" /></a><a href="#user-content-cherry-studio-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/cherry-studio.svg" alt="Cherry Studio: view 7 merged PRs" /></a>
+    <a href="#user-content-vibe-trading-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/vibe-trading-light.svg" alt="Vibe-Trading: view 3 merged PRs" /></a><a href="#user-content-vibe-trading-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/vibe-trading.svg" alt="Vibe-Trading: view 3 merged PRs" /></a>
+    <a href="#user-content-super-productivity-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/super-productivity-light.svg" alt="Super Productivity: view 6 merged PRs" /></a><a href="#user-content-super-productivity-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/super-productivity.svg" alt="Super Productivity: view 6 merged PRs" /></a>
+    <a href="#user-content-misterdownloadmanager-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/misterdownloadmanager-light.svg" alt="Mister Download Manager: view 4 merged PRs" /></a><a href="#user-content-misterdownloadmanager-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/misterdownloadmanager.svg" alt="Mister Download Manager: view 4 merged PRs" /></a>
+    <a href="#user-content-kiri-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/kiri-light.svg" alt="Kiri: view 5 merged PRs" /></a><a href="#user-content-kiri-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/kiri.svg" alt="Kiri: view 5 merged PRs" /></a>
+    <a href="#user-content-soduwork-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/soduwork-light.svg" alt="SoduWork: view 17 merged PRs" /></a><a href="#user-content-soduwork-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/soduwork.svg" alt="SoduWork: view 17 merged PRs" /></a>
+    <a href="#user-content-haidian-merged-prs#gh-light-mode-only"><img width="278" src="./assets/project-cards/haidian-light.svg" alt="OpenCity / Haidian: view 5 merged PRs" /></a><a href="#user-content-haidian-merged-prs#gh-dark-mode-only"><img width="278" src="./assets/project-cards/haidian.svg" alt="OpenCity / Haidian: view 5 merged PRs" /></a>
+</p>
+
 <details>
-  <summary><a href="#user-content-cc-switch-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/cc-switch-light.svg" alt="CC Switch: view 6 merged PRs" /></a><a href="#user-content-cc-switch-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/cc-switch.svg" alt="CC Switch: view 6 merged PRs" /></a></summary>
+  <summary><sub>Merged pull requests</sub></summary>
+
+<details>
+  <summary><strong>CC Switch</strong> <sub>· 6 merged PRs</sub></summary>
   <p><span id="cc-switch-merged-prs#gh-light-mode-only"></span><span id="cc-switch-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/farion1231/cc-switch">farion1231/cc-switch</a></sub></p>
   <ul>
     <li><a href="https://github.com/farion1231/cc-switch/pull/10190">Filter Codex history by archive status</a> <sub>#10190</sub></li>
@@ -70,31 +83,26 @@
   </ul>
   </details>
 </details>
-</td>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-rtk-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/rtk-light.svg" alt="RTK: view 2 merged PRs" /></a><a href="#user-content-rtk-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/rtk.svg" alt="RTK: view 2 merged PRs" /></a></summary>
+  <summary><strong>RTK</strong> <sub>· 2 merged PRs</sub></summary>
   <p><span id="rtk-merged-prs#gh-light-mode-only"></span><span id="rtk-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/rtk-ai/rtk">rtk-ai/rtk</a></sub></p>
   <ul>
     <li><a href="https://github.com/rtk-ai/rtk/pull/5287">Count and sample lines without a severity</a> <sub>#5287</sub></li>
     <li><a href="https://github.com/rtk-ai/rtk/pull/5186">Suppress ANSI on Windows consoles without VT support</a> <sub>#5186</sub></li>
   </ul>
 </details>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-cli-anything-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/cli-anything-light.svg" alt="CLI-Anything: view 1 merged PR" /></a><a href="#user-content-cli-anything-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/cli-anything.svg" alt="CLI-Anything: view 1 merged PR" /></a></summary>
+  <summary><strong>CLI-Anything</strong> <sub>· 1 merged PR</sub></summary>
   <p><span id="cli-anything-merged-prs#gh-light-mode-only"></span><span id="cli-anything-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></sub></p>
   <ul>
     <li><a href="https://github.com/HKUDS/CLI-Anything/pull/153">Add a CLI-Anything harness for Zotero desktop</a> <sub>#153</sub></li>
   </ul>
 </details>
-</td>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-cherry-studio-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/cherry-studio-light.svg" alt="Cherry Studio: view 7 merged PRs" /></a><a href="#user-content-cherry-studio-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/cherry-studio.svg" alt="Cherry Studio: view 7 merged PRs" /></a></summary>
+  <summary><strong>Cherry Studio</strong> <sub>· 7 merged PRs</sub></summary>
   <p><span id="cherry-studio-merged-prs#gh-light-mode-only"></span><span id="cherry-studio-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/CherryHQ/cherry-studio">CherryHQ/cherry-studio</a></sub></p>
   <ul>
     <li><a href="https://github.com/CherryHQ/cherry-studio/pull/26129">Exercise short Chinese queries in the recall panel</a> <sub>#26129</sub></li>
@@ -110,12 +118,9 @@
   </ul>
   </details>
 </details>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-vibe-trading-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/vibe-trading-light.svg" alt="Vibe-Trading: view 3 merged PRs" /></a><a href="#user-content-vibe-trading-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/vibe-trading.svg" alt="Vibe-Trading: view 3 merged PRs" /></a></summary>
+  <summary><strong>Vibe-Trading</strong> <sub>· 3 merged PRs</sub></summary>
   <p><span id="vibe-trading-merged-prs#gh-light-mode-only"></span><span id="vibe-trading-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a></sub></p>
   <ul>
     <li><a href="https://github.com/HKUDS/Vibe-Trading/pull/2406">Read cited excerpts from an EDGAR primary document</a> <sub>#2406</sub></li>
@@ -123,10 +128,9 @@
     <li><a href="https://github.com/HKUDS/Vibe-Trading/pull/1054">Explain Docker Codex OAuth EOF</a> <sub>#1054</sub></li>
   </ul>
 </details>
-</td>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-super-productivity-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/super-productivity-light.svg" alt="Super Productivity: view 6 merged PRs" /></a><a href="#user-content-super-productivity-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/super-productivity.svg" alt="Super Productivity: view 6 merged PRs" /></a></summary>
+  <summary><strong>Super Productivity</strong> <sub>· 6 merged PRs</sub></summary>
   <p><span id="super-productivity-merged-prs#gh-light-mode-only"></span><span id="super-productivity-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/super-productivity/super-productivity">super-productivity/super-productivity</a></sub></p>
   <ul>
     <li><a href="https://github.com/super-productivity/super-productivity/pull/12168">Support project backlog placement on task writes</a> <sub>#12168</sub></li>
@@ -141,12 +145,9 @@
   </ul>
   </details>
 </details>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-misterdownloadmanager-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/misterdownloadmanager-light.svg" alt="Mister Download Manager: view 4 merged PRs" /></a><a href="#user-content-misterdownloadmanager-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/misterdownloadmanager.svg" alt="Mister Download Manager: view 4 merged PRs" /></a></summary>
+  <summary><strong>Mister Download Manager</strong> <sub>· 4 merged PRs</sub></summary>
   <p><span id="misterdownloadmanager-merged-prs#gh-light-mode-only"></span><span id="misterdownloadmanager-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a></sub></p>
   <ul>
     <li><a href="https://github.com/anefzaoui/misterdownloadmanager/pull/2336">Keep Google Drive PDF print previews open in the browser</a> <sub>#2336</sub></li>
@@ -159,10 +160,9 @@
   </ul>
   </details>
 </details>
-</td>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-kiri-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/kiri-light.svg" alt="Kiri: view 5 merged PRs" /></a><a href="#user-content-kiri-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/kiri.svg" alt="Kiri: view 5 merged PRs" /></a></summary>
+  <summary><strong>Kiri</strong> <sub>· 5 merged PRs</sub></summary>
   <p><span id="kiri-merged-prs#gh-light-mode-only"></span><span id="kiri-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/libracoder/kiri">libracoder/kiri</a></sub></p>
   <ul>
     <li><a href="https://github.com/libracoder/kiri/pull/1165">WSL: resolve Windows Compose drive paths for bind mounts</a> <sub>#1165</sub></li>
@@ -176,12 +176,9 @@
   </ul>
   </details>
 </details>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-soduwork-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/soduwork-light.svg" alt="SoduWork: view 17 merged PRs" /></a><a href="#user-content-soduwork-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/soduwork.svg" alt="SoduWork: view 17 merged PRs" /></a></summary>
+  <summary><strong>SoduWork</strong> <sub>· 17 merged PRs</sub></summary>
   <p><span id="soduwork-merged-prs#gh-light-mode-only"></span><span id="soduwork-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/mdiri-ai/SoduWork">mdiri-ai/SoduWork</a></sub></p>
   <ul>
     <li><a href="https://github.com/mdiri-ai/SoduWork/pull/1683">Show Electron mirror HTTP failures in the source launcher</a> <sub>#1683</sub></li>
@@ -207,10 +204,9 @@
   </ul>
   </details>
 </details>
-</td>
-<td width="50%" valign="top">
+
 <details>
-  <summary><a href="#user-content-haidian-merged-prs#gh-light-mode-only"><img width="88%" align="middle" src="./assets/project-cards/haidian-light.svg" alt="OpenCity / Haidian: view 5 merged PRs" /></a><a href="#user-content-haidian-merged-prs#gh-dark-mode-only"><img width="88%" align="middle" src="./assets/project-cards/haidian.svg" alt="OpenCity / Haidian: view 5 merged PRs" /></a></summary>
+  <summary><strong>OpenCity / Haidian</strong> <sub>· 5 merged PRs</sub></summary>
   <p><span id="haidian-merged-prs#gh-light-mode-only"></span><span id="haidian-merged-prs#gh-dark-mode-only"></span><sub><a href="https://github.com/open-city-ai/haidian">open-city-ai/haidian</a></sub></p>
   <ul>
     <li><a href="https://github.com/open-city-ai/haidian/pull/3832">同步最新用地代码</a> <sub>#3832</sub></li>
@@ -224,9 +220,7 @@
   </ul>
   </details>
 </details>
-</td>
-</tr>
-</table>
+</details>
 
 <!-- CONTRIBUTION_PROJECTS:end -->
 </details>

@@ -1,6 +1,12 @@
 const palettes = {
-  light: { bg: "#fcfefd", border: "#cedbd3", text: "#14281f", muted: "#435b50", rule: "#dde8e0", front: "#16825e", side: "#0d5b43", top: "#6dc5a1", accent: "#086448" },
-  dark: { bg: "#101b17", border: "#2e473b", text: "#e6f2e9", muted: "#a9c4b6", rule: "#2b4237", front: "#36aa7d", side: "#1a7354", top: "#97debb", accent: "#8ee1b5" },
+  light: { bg: "#fcfefd", border: "#cedbd3", text: "#14281f", muted: "#435b50", rule: "#dde8e0", front: "#16825e", accent: "#086448", faces: [43, 31, 67] },
+  dark: { bg: "#101b17", border: "#2e473b", text: "#e6f2e9", muted: "#a9c4b6", rule: "#2b4237", front: "#36aa7d", accent: "#8ee1b5", faces: [55, 38, 72] },
+};
+
+const monthHues = [220, 272, 325, 154, 189, 247, 355, 44, 120, 292, 23, 202];
+const monthColors = (date, colors) => {
+  const hue = monthHues[Number(date.slice(5, 7)) - 1];
+  return colors.faces.map((lightness) => `hsl(${hue}, 65%, ${lightness}%)`);
 };
 
 const formatter = new Intl.NumberFormat("en-US");
@@ -32,11 +38,12 @@ function prism(x, y, tileWidth, tileDepth, height, count, date, colors) {
   if (!count) {
     return `    <g ${mark}>${title}<path class="commit-cap" d="${cap}" fill="${colors.rule}"/></g>`;
   }
+  const [front, side, top] = monthColors(date, colors);
   return `    <g ${mark}>
       ${title}
-      <path d="M-${tileWidth} 0 0 ${tileDepth}v-${height}L-${tileWidth} -${height}Z" fill="${colors.front}"/>
-      <path d="M${tileWidth} 0 0 ${tileDepth}v-${height}L${tileWidth} -${height}Z" fill="${colors.side}"/>
-      <path class="commit-cap" d="${cap}" transform="translate(0 -${height})" fill="${colors.top}"/>
+      <path d="M-${tileWidth} 0 0 ${tileDepth}v-${height}L-${tileWidth} -${height}Z" fill="${front}"/>
+      <path d="M${tileWidth} 0 0 ${tileDepth}v-${height}L${tileWidth} -${height}Z" fill="${side}"/>
+      <path class="commit-cap" d="${cap}" transform="translate(0 -${height})" fill="${top}"/>
     </g>`;
 }
 
@@ -61,7 +68,10 @@ function calendarPanel(days, width, top, scale, colors) {
     const nextMonth = date.slice(0, 7);
     if (nextMonth === month || week - labeledWeek < 2) continue;
     const label = shortDate(date).split(" ")[0];
-    marks.push(`    <text x="${x(week, 6).toFixed(2)}" y="${(y(week, 6) + rise + 15).toFixed(2)}" text-anchor="middle" font-size="11" fill="${colors.muted}">${label}</text>`);
+    const labelX = x(week, 6);
+    const labelY = y(week, 6) + rise + 15;
+    const [swatch] = monthColors(date, colors);
+    marks.push(`    <circle cx="${(labelX - 13).toFixed(2)}" cy="${(labelY - 4).toFixed(2)}" r="2.2" fill="${swatch}"/><text x="${(labelX + 3).toFixed(2)}" y="${labelY.toFixed(2)}" text-anchor="middle" font-size="11" fill="${colors.muted}">${label}</text>`);
     month = nextMonth;
     labeledWeek = week;
   }
@@ -89,7 +99,7 @@ export function createCommitChart(days, theme, compact = false) {
   }
   const subtitle = `${shortDate(days[0].date)}, ${days[0].date.slice(0, 4)} – ${shortDate(days.at(-1).date)}, ${days.at(-1).date.slice(0, 4)}`;
   return frame(width, Math.ceil(top), colors, "Commit activity over the past year",
-    `${total} commits in public repositories from ${subtitle}. Each tile represents one day.`,
+    `${total} commits in public repositories from ${subtitle}. Each tile represents one day, with column colors grouped by month.`,
     `    <rect x="18" y="19" width="5" height="33" rx="2.5" fill="${colors.front}"/>
     <text x="33" y="35" font-size="21" font-weight="700">Commit activity</text>
     <text x="33" y="55" fill="${colors.muted}" font-size="12">${subtitle}</text>

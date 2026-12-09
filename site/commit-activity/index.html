@@ -14,7 +14,6 @@
       --accent: #086448;
       --tooltip: #123629;
       --tooltip-ink: #f5fff9;
-      --highlight: #0c7652;
       --backdrop: #dcece3;
     }
     @media (prefers-color-scheme: dark) {
@@ -25,7 +24,6 @@
         --accent: #8ee1b5;
         --tooltip: #d6f3e3;
         --tooltip-ink: #102b21;
-        --highlight: #9be9c2;
         --backdrop: #203b2e;
       }
     }
@@ -41,7 +39,7 @@
     .commit-mark { cursor: pointer; }
     .commit-mark path { transition: filter 140ms ease; }
     .commit-mark.is-active path { filter: brightness(1.25) saturate(1.12); }
-    .commit-mark.is-active .commit-cap { stroke: var(--highlight); stroke-width: 1.3; }
+    .commit-mark.is-active .commit-cap { stroke: var(--ink); stroke-width: 1.3; }
     .commit-mark[data-count="0"].is-active .commit-cap { fill: var(--backdrop); }
     .commit-mark:focus-visible { outline: none; }
     .tooltip {

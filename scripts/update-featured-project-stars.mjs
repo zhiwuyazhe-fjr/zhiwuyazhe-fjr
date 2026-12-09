@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import {
   createProjectCard,
   featuredProjects,
+  renderContributionCard,
   renderOwnedProject,
   renderProjectDetails,
 } from "./project-cards.mjs";
@@ -145,16 +146,21 @@ function replaceProjectSection(section, content) {
 const ownedCards = featuredProjects.filter(owned).sort(byStars).map(renderOwnedProject);
 replaceProjectSection("OWNED_PROJECTS", ['  <p align="left">', ...ownedCards, "  </p>"].join("\n"));
 
-const contributionCards = featuredProjects.filter((project) => !owned(project)).sort(byStars)
-  .map((project) => renderProjectDetails(project, pullRequests.get(project.repo.toLowerCase())));
-const rows = [];
-for (let index = 0; index < contributionCards.length; index += 2) {
-  const cells = contributionCards.slice(index, index + 2)
-    .map((card) => `<td width="50%" valign="top">\n${card}\n</td>`);
-  if (cells.length === 1) cells.push('<td width="50%"></td>');
-  rows.push(`<tr>\n${cells.join("\n")}\n</tr>`);
-}
-replaceProjectSection("CONTRIBUTION_PROJECTS", ['<table role="presentation">', ...rows, "</table>"].join("\n"));
+const contributions = featuredProjects.filter((project) => !owned(project)).sort(byStars)
+  .map((project) => ({ project, prs: pullRequests.get(project.repo.toLowerCase()) }));
+const contributionCards = contributions.map(({ project, prs }) => renderContributionCard(project, prs.length));
+const contributionDetails = contributions.map(({ project, prs }) => renderProjectDetails(project, prs));
+replaceProjectSection("CONTRIBUTION_PROJECTS", [
+  '<p align="left">',
+  ...contributionCards,
+  "</p>",
+  "",
+  "<details>",
+  "  <summary><sub>Merged pull requests</sub></summary>",
+  "",
+  contributionDetails.join("\n\n"),
+  "</details>",
+].join("\n"));
 
 await mkdir("assets/project-cards", { recursive: true });
 for (const project of featuredProjects) {

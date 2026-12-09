@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="710" height="449" viewBox="0 0 710 449" role="img" aria-labelledby="title desc">
   <title id="title">Commit activity over the past year</title>
-  <desc id="desc">417 commits in public repositories from Dec 10, 2025 – Dec 9, 2026. Each tile represents one day.</desc>
+  <desc id="desc">417 commits in public repositories from Dec 10, 2025 – Dec 9, 2026. Each tile represents one day, with column colors grouped by month.</desc>
   <rect x=".5" y=".5" width="709" height="448" rx="12" fill="#fcfefd" stroke="#cedbd3"/>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#14281f">
     <rect x="18" y="19" width="5" height="33" rx="2.5" fill="#16825e"/>
@@ -14,9 +14,9 @@
     <g class="commit-mark" data-date="2025-12-21" data-count="0" transform="translate(124.00 103.00)"><title>Dec 21: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2025-12-10" data-count="1" transform="translate(69.00 108.50)">
       <title>Dec 10: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2025-12-16" data-count="0" transform="translate(91.00 108.50)"><title>Dec 16: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2025-12-22" data-count="0" transform="translate(113.00 108.50)"><title>Dec 22: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -24,23 +24,23 @@
     <g class="commit-mark" data-date="2025-12-11" data-count="0" transform="translate(58.00 114.00)"><title>Dec 11: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2025-12-17" data-count="1" transform="translate(80.00 114.00)">
       <title>Dec 17: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2025-12-23" data-count="0" transform="translate(102.00 114.00)"><title>Dec 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2025-12-29" data-count="0" transform="translate(124.00 114.00)"><title>Dec 29: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-04" data-count="2" transform="translate(146.00 114.00)">
       <title>Jan 4: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2025-12-12" data-count="1" transform="translate(47.00 119.50)">
       <title>Dec 12: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2025-12-18" data-count="0" transform="translate(69.00 119.50)"><title>Dec 18: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2025-12-24" data-count="0" transform="translate(91.00 119.50)"><title>Dec 24: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -48,9 +48,9 @@
     <g class="commit-mark" data-date="2026-01-05" data-count="0" transform="translate(135.00 119.50)"><title>Jan 5: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-11" data-count="1" transform="translate(157.00 119.50)">
       <title>Jan 11: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2025-12-13" data-count="0" transform="translate(36.00 125.00)"><title>Dec 13: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2025-12-19" data-count="0" transform="translate(58.00 125.00)"><title>Dec 19: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -64,9 +64,9 @@
     <g class="commit-mark" data-date="2026-01-01" data-count="0" transform="translate(91.00 130.50)"><title>Jan 1: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-07" data-count="1" transform="translate(113.00 130.50)">
       <title>Jan 7: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-01-13" data-count="0" transform="translate(135.00 130.50)"><title>Jan 13: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-19" data-count="0" transform="translate(157.00 130.50)"><title>Jan 19: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -76,9 +76,9 @@
     <g class="commit-mark" data-date="2026-01-08" data-count="0" transform="translate(102.00 136.00)"><title>Jan 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-14" data-count="1" transform="translate(124.00 136.00)">
       <title>Jan 14: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-01-20" data-count="0" transform="translate(146.00 136.00)"><title>Jan 20: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-26" data-count="0" transform="translate(168.00 136.00)"><title>Jan 26: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -86,15 +86,15 @@
     <g class="commit-mark" data-date="2026-01-03" data-count="0" transform="translate(69.00 141.50)"><title>Jan 3: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-09" data-count="2" transform="translate(91.00 141.50)">
       <title>Jan 9: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-01-15" data-count="1" transform="translate(113.00 141.50)">
       <title>Jan 15: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-01-21" data-count="0" transform="translate(135.00 141.50)"><title>Jan 21: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-27" data-count="0" transform="translate(157.00 141.50)"><title>Jan 27: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -103,24 +103,24 @@
     <g class="commit-mark" data-date="2026-01-10" data-count="0" transform="translate(80.00 147.00)"><title>Jan 10: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-16" data-count="1" transform="translate(102.00 147.00)">
       <title>Jan 16: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-01-22" data-count="0" transform="translate(124.00 147.00)"><title>Jan 22: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-28" data-count="7" transform="translate(146.00 147.00)">
       <title>Jan 28: 7 commits</title>
-      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-03" data-count="0" transform="translate(168.00 147.00)"><title>Feb 3: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-02-09" data-count="0" transform="translate(190.00 147.00)"><title>Feb 9: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-02-15" data-count="1" transform="translate(212.00 147.00)">
       <title>Feb 15: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(272, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(272, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(272, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-01-17" data-count="0" transform="translate(91.00 152.50)"><title>Jan 17: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-23" data-count="0" transform="translate(113.00 152.50)"><title>Jan 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -128,44 +128,44 @@
     <g class="commit-mark" data-date="2026-02-04" data-count="0" transform="translate(157.00 152.50)"><title>Feb 4: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-02-10" data-count="7" transform="translate(179.00 152.50)">
       <title>Feb 10: 7 commits</title>
-      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="hsl(272, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="hsl(272, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="hsl(272, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-16" data-count="3" transform="translate(201.00 152.50)">
       <title>Feb 16: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(272, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(272, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(272, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-22" data-count="0" transform="translate(223.00 152.50)"><title>Feb 22: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-24" data-count="0" transform="translate(102.00 158.00)"><title>Jan 24: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-30" data-count="4" transform="translate(124.00 158.00)">
       <title>Jan 30: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-05" data-count="0" transform="translate(146.00 158.00)"><title>Feb 5: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-02-11" data-count="3" transform="translate(168.00 158.00)">
       <title>Feb 11: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(272, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(272, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(272, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-17" data-count="7" transform="translate(190.00 158.00)">
       <title>Feb 17: 7 commits</title>
-      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="hsl(272, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="hsl(272, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="hsl(272, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-23" data-count="0" transform="translate(212.00 158.00)"><title>Feb 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-01" data-count="0" transform="translate(234.00 158.00)"><title>Mar 1: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-01-31" data-count="4" transform="translate(113.00 163.50)">
       <title>Jan 31: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(220, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(220, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(220, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-06" data-count="0" transform="translate(135.00 163.50)"><title>Feb 6: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-02-12" data-count="0" transform="translate(157.00 163.50)"><title>Feb 12: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -174,9 +174,9 @@
     <g class="commit-mark" data-date="2026-03-02" data-count="0" transform="translate(223.00 163.50)"><title>Mar 2: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-08" data-count="5" transform="translate(245.00 163.50)">
       <title>Mar 8: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-07" data-count="0" transform="translate(124.00 169.00)"><title>Feb 7: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-02-13" data-count="0" transform="translate(146.00 169.00)"><title>Feb 13: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -185,15 +185,15 @@
     <g class="commit-mark" data-date="2026-03-03" data-count="0" transform="translate(212.00 169.00)"><title>Mar 3: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-09" data-count="1" transform="translate(234.00 169.00)">
       <title>Mar 9: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-15" data-count="2" transform="translate(256.00 169.00)">
       <title>Mar 15: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-14" data-count="0" transform="translate(135.00 174.50)"><title>Feb 14: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-02-20" data-count="0" transform="translate(157.00 174.50)"><title>Feb 20: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -201,9 +201,9 @@
     <g class="commit-mark" data-date="2026-03-04" data-count="0" transform="translate(201.00 174.50)"><title>Mar 4: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-10" data-count="2" transform="translate(223.00 174.50)">
       <title>Mar 10: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-16" data-count="0" transform="translate(245.00 174.50)"><title>Mar 16: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-22" data-count="0" transform="translate(267.00 174.50)"><title>Mar 22: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -215,9 +215,9 @@
     <g class="commit-mark" data-date="2026-03-23" data-count="0" transform="translate(256.00 180.00)"><title>Mar 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-29" data-count="4" transform="translate(278.00 180.00)">
       <title>Mar 29: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-02-28" data-count="0" transform="translate(157.00 185.50)"><title>Feb 28: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-06" data-count="0" transform="translate(179.00 185.50)"><title>Mar 6: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -226,210 +226,210 @@
     <g class="commit-mark" data-date="2026-03-24" data-count="0" transform="translate(245.00 185.50)"><title>Mar 24: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-30" data-count="1" transform="translate(267.00 185.50)">
       <title>Mar 30: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-05" data-count="3" transform="translate(289.00 185.50)">
       <title>Apr 5: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-07" data-count="1" transform="translate(168.00 191.00)">
       <title>Mar 7: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-13" data-count="3" transform="translate(190.00 191.00)">
       <title>Mar 13: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-19" data-count="0" transform="translate(212.00 191.00)"><title>Mar 19: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-25" data-count="0" transform="translate(234.00 191.00)"><title>Mar 25: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-31" data-count="0" transform="translate(256.00 191.00)"><title>Mar 31: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-06" data-count="1" transform="translate(278.00 191.00)">
       <title>Apr 6: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-12" data-count="5" transform="translate(300.00 191.00)">
       <title>Apr 12: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-14" data-count="4" transform="translate(179.00 196.50)">
       <title>Mar 14: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-20" data-count="6" transform="translate(201.00 196.50)">
       <title>Mar 20: 6 commits</title>
-      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-26" data-count="1" transform="translate(223.00 196.50)">
       <title>Mar 26: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-01" data-count="0" transform="translate(245.00 196.50)"><title>Apr 1: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-07" data-count="1" transform="translate(267.00 196.50)">
       <title>Apr 7: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-13" data-count="4" transform="translate(289.00 196.50)">
       <title>Apr 13: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-19" data-count="2" transform="translate(311.00 196.50)">
       <title>Apr 19: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-21" data-count="0" transform="translate(190.00 202.00)"><title>Mar 21: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-03-27" data-count="4" transform="translate(212.00 202.00)">
       <title>Mar 27: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-02" data-count="0" transform="translate(234.00 202.00)"><title>Apr 2: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-08" data-count="0" transform="translate(256.00 202.00)"><title>Apr 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-14" data-count="0" transform="translate(278.00 202.00)"><title>Apr 14: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-20" data-count="3" transform="translate(300.00 202.00)">
       <title>Apr 20: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-26" data-count="2" transform="translate(322.00 202.00)">
       <title>Apr 26: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-03-28" data-count="5" transform="translate(201.00 207.50)">
       <title>Mar 28: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(325, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(325, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(325, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-03" data-count="1" transform="translate(223.00 207.50)">
       <title>Apr 3: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-09" data-count="5" transform="translate(245.00 207.50)">
       <title>Apr 9: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-15" data-count="1" transform="translate(267.00 207.50)">
       <title>Apr 15: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-21" data-count="1" transform="translate(289.00 207.50)">
       <title>Apr 21: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-27" data-count="0" transform="translate(311.00 207.50)"><title>Apr 27: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-03" data-count="0" transform="translate(333.00 207.50)"><title>May 3: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-04" data-count="5" transform="translate(212.00 213.00)">
       <title>Apr 4: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-10" data-count="0" transform="translate(234.00 213.00)"><title>Apr 10: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-16" data-count="0" transform="translate(256.00 213.00)"><title>Apr 16: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-22" data-count="5" transform="translate(278.00 213.00)">
       <title>Apr 22: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-28" data-count="0" transform="translate(300.00 213.00)"><title>Apr 28: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-04" data-count="5" transform="translate(322.00 213.00)">
       <title>May 4: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(189, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(189, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(189, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-05-10" data-count="0" transform="translate(344.00 213.00)"><title>May 10: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-11" data-count="1" transform="translate(223.00 218.50)">
       <title>Apr 11: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-17" data-count="2" transform="translate(245.00 218.50)">
       <title>Apr 17: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-23" data-count="0" transform="translate(267.00 218.50)"><title>Apr 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-29" data-count="2" transform="translate(289.00 218.50)">
       <title>Apr 29: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-05-05" data-count="0" transform="translate(311.00 218.50)"><title>May 5: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-11" data-count="0" transform="translate(333.00 218.50)"><title>May 11: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-17" data-count="8" transform="translate(355.00 218.50)">
       <title>May 17: 8 commits</title>
-      <path d="M-9.46 0 0 4.73v-22.9L-9.46 -22.9Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-22.9L9.46 -22.9Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -22.9)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-22.9L-9.46 -22.9Z" fill="hsl(189, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-22.9L9.46 -22.9Z" fill="hsl(189, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -22.9)" fill="hsl(189, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-18" data-count="9" transform="translate(234.00 224.00)">
       <title>Apr 18: 9 commits</title>
-      <path d="M-9.46 0 0 4.73v-25.76L-9.46 -25.76Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-25.76L9.46 -25.76Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -25.76)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-25.76L-9.46 -25.76Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-25.76L9.46 -25.76Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -25.76)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-24" data-count="3" transform="translate(256.00 224.00)">
       <title>Apr 24: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-04-30" data-count="0" transform="translate(278.00 224.00)"><title>Apr 30: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-06" data-count="0" transform="translate(300.00 224.00)"><title>May 6: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-12" data-count="0" transform="translate(322.00 224.00)"><title>May 12: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-18" data-count="1" transform="translate(344.00 224.00)">
       <title>May 18: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(189, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(189, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(189, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-05-24" data-count="0" transform="translate(366.00 224.00)"><title>May 24: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-04-25" data-count="1" transform="translate(245.00 229.50)">
       <title>Apr 25: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(154, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(154, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(154, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-05-01" data-count="0" transform="translate(267.00 229.50)"><title>May 1: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-07" data-count="0" transform="translate(289.00 229.50)"><title>May 7: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -439,9 +439,9 @@
     <g class="commit-mark" data-date="2026-05-31" data-count="0" transform="translate(377.00 229.50)"><title>May 31: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-02" data-count="3" transform="translate(256.00 235.00)">
       <title>May 2: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(189, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(189, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(189, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-05-08" data-count="0" transform="translate(278.00 235.00)"><title>May 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-14" data-count="0" transform="translate(300.00 235.00)"><title>May 14: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -449,9 +449,9 @@
     <g class="commit-mark" data-date="2026-05-26" data-count="0" transform="translate(344.00 235.00)"><title>May 26: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-06-01" data-count="1" transform="translate(366.00 235.00)">
       <title>Jun 1: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(247, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(247, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(247, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-06-07" data-count="0" transform="translate(388.00 235.00)"><title>Jun 7: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-09" data-count="0" transform="translate(267.00 240.50)"><title>May 9: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -459,9 +459,9 @@
     <g class="commit-mark" data-date="2026-05-21" data-count="0" transform="translate(311.00 240.50)"><title>May 21: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-27" data-count="1" transform="translate(333.00 240.50)">
       <title>May 27: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(189, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(189, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(189, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-06-02" data-count="0" transform="translate(355.00 240.50)"><title>Jun 2: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-06-08" data-count="0" transform="translate(377.00 240.50)"><title>Jun 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -474,9 +474,9 @@
     <g class="commit-mark" data-date="2026-06-15" data-count="0" transform="translate(388.00 246.00)"><title>Jun 15: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-06-21" data-count="1" transform="translate(410.00 246.00)">
       <title>Jun 21: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(247, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(247, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(247, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-05-23" data-count="0" transform="translate(289.00 251.50)"><title>May 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-05-29" data-count="0" transform="translate(311.00 251.50)"><title>May 29: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -514,9 +514,9 @@
     <g class="commit-mark" data-date="2026-07-20" data-count="0" transform="translate(443.00 273.50)"><title>Jul 20: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-26" data-count="2" transform="translate(465.00 273.50)">
       <title>Jul 26: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(355, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(355, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(355, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-06-27" data-count="0" transform="translate(344.00 279.00)"><title>Jun 27: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-03" data-count="0" transform="translate(366.00 279.00)"><title>Jul 3: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -525,15 +525,15 @@
     <g class="commit-mark" data-date="2026-07-21" data-count="0" transform="translate(432.00 279.00)"><title>Jul 21: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-27" data-count="6" transform="translate(454.00 279.00)">
       <title>Jul 27: 6 commits</title>
-      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="hsl(355, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="hsl(355, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="hsl(355, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-02" data-count="5" transform="translate(476.00 279.00)">
       <title>Aug 2: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-07-04" data-count="0" transform="translate(355.00 284.50)"><title>Jul 4: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-10" data-count="0" transform="translate(377.00 284.50)"><title>Jul 10: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -542,102 +542,102 @@
     <g class="commit-mark" data-date="2026-07-28" data-count="0" transform="translate(443.00 284.50)"><title>Jul 28: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-03" data-count="3" transform="translate(465.00 284.50)">
       <title>Aug 3: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-09" data-count="0" transform="translate(487.00 284.50)"><title>Aug 9: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-11" data-count="0" transform="translate(366.00 290.00)"><title>Jul 11: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-17" data-count="0" transform="translate(388.00 290.00)"><title>Jul 17: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-23" data-count="2" transform="translate(410.00 290.00)">
       <title>Jul 23: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(355, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(355, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(355, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-07-29" data-count="0" transform="translate(432.00 290.00)"><title>Jul 29: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-04" data-count="0" transform="translate(454.00 290.00)"><title>Aug 4: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-10" data-count="3" transform="translate(476.00 290.00)">
       <title>Aug 10: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-16" data-count="0" transform="translate(498.00 290.00)"><title>Aug 16: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-18" data-count="0" transform="translate(377.00 295.50)"><title>Jul 18: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-07-24" data-count="10" transform="translate(399.00 295.50)">
       <title>Jul 24: 10 commits</title>
-      <path d="M-9.46 0 0 4.73v-28.62L-9.46 -28.62Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-28.62L9.46 -28.62Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -28.62)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-28.62L-9.46 -28.62Z" fill="hsl(355, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-28.62L9.46 -28.62Z" fill="hsl(355, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -28.62)" fill="hsl(355, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-07-30" data-count="0" transform="translate(421.00 295.50)"><title>Jul 30: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-05" data-count="12" transform="translate(443.00 295.50)">
       <title>Aug 5: 12 commits</title>
-      <path d="M-9.46 0 0 4.73v-34.34L-9.46 -34.34Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-34.34L9.46 -34.34Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -34.34)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-34.34L-9.46 -34.34Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-34.34L9.46 -34.34Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -34.34)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-11" data-count="2" transform="translate(465.00 295.50)">
       <title>Aug 11: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-17" data-count="0" transform="translate(487.00 295.50)"><title>Aug 17: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-23" data-count="2" transform="translate(509.00 295.50)">
       <title>Aug 23: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-07-25" data-count="7" transform="translate(388.00 301.00)">
       <title>Jul 25: 7 commits</title>
-      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="hsl(355, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="hsl(355, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="hsl(355, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-07-31" data-count="0" transform="translate(410.00 301.00)"><title>Jul 31: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-06" data-count="1" transform="translate(432.00 301.00)">
       <title>Aug 6: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-12" data-count="2" transform="translate(454.00 301.00)">
       <title>Aug 12: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-18" data-count="0" transform="translate(476.00 301.00)"><title>Aug 18: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-24" data-count="0" transform="translate(498.00 301.00)"><title>Aug 24: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-30" data-count="0" transform="translate(520.00 301.00)"><title>Aug 30: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-01" data-count="2" transform="translate(399.00 306.50)">
       <title>Aug 1: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-07" data-count="7" transform="translate(421.00 306.50)">
       <title>Aug 7: 7 commits</title>
-      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-13" data-count="3" transform="translate(443.00 306.50)">
       <title>Aug 13: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-19" data-count="0" transform="translate(465.00 306.50)"><title>Aug 19: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-25" data-count="0" transform="translate(487.00 306.50)"><title>Aug 25: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-31" data-count="12" transform="translate(509.00 306.50)">
       <title>Aug 31: 12 commits</title>
-      <path d="M-9.46 0 0 4.73v-34.34L-9.46 -34.34Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-34.34L9.46 -34.34Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -34.34)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-34.34L-9.46 -34.34Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-34.34L9.46 -34.34Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -34.34)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-09-06" data-count="0" transform="translate(531.00 306.50)"><title>Sep 6: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-08" data-count="0" transform="translate(410.00 312.00)"><title>Aug 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -645,22 +645,22 @@
     <g class="commit-mark" data-date="2026-08-20" data-count="0" transform="translate(454.00 312.00)"><title>Aug 20: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-26" data-count="1" transform="translate(476.00 312.00)">
       <title>Aug 26: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(44, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(44, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(44, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-09-01" data-count="10" transform="translate(498.00 312.00)">
       <title>Sep 1: 10 commits</title>
-      <path d="M-9.46 0 0 4.73v-28.62L-9.46 -28.62Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-28.62L9.46 -28.62Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -28.62)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-28.62L-9.46 -28.62Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-28.62L9.46 -28.62Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -28.62)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-09-07" data-count="0" transform="translate(520.00 312.00)"><title>Sep 7: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-13" data-count="5" transform="translate(542.00 312.00)">
       <title>Sep 13: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-15" data-count="0" transform="translate(421.00 317.50)"><title>Aug 15: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-08-21" data-count="0" transform="translate(443.00 317.50)"><title>Aug 21: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -676,15 +676,15 @@
     <g class="commit-mark" data-date="2026-09-15" data-count="0" transform="translate(520.00 323.00)"><title>Sep 15: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-21" data-count="1" transform="translate(542.00 323.00)">
       <title>Sep 21: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-09-27" data-count="1" transform="translate(564.00 323.00)">
       <title>Sep 27: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-08-29" data-count="0" transform="translate(443.00 328.50)"><title>Aug 29: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-04" data-count="0" transform="translate(465.00 328.50)"><title>Sep 4: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -696,25 +696,25 @@
     <g class="commit-mark" data-date="2026-09-05" data-count="0" transform="translate(454.00 334.00)"><title>Sep 5: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-11" data-count="1" transform="translate(476.00 334.00)">
       <title>Sep 11: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-09-17" data-count="0" transform="translate(498.00 334.00)"><title>Sep 17: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-23" data-count="0" transform="translate(520.00 334.00)"><title>Sep 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-29" data-count="0" transform="translate(542.00 334.00)"><title>Sep 29: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-05" data-count="4" transform="translate(564.00 334.00)">
       <title>Oct 5: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-11" data-count="0" transform="translate(586.00 334.00)"><title>Oct 11: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-12" data-count="6" transform="translate(465.00 339.50)">
       <title>Sep 12: 6 commits</title>
-      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-09-18" data-count="0" transform="translate(487.00 339.50)"><title>Sep 18: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-24" data-count="0" transform="translate(509.00 339.50)"><title>Sep 24: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -725,94 +725,94 @@
     <g class="commit-mark" data-date="2026-09-19" data-count="0" transform="translate(476.00 345.00)"><title>Sep 19: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-25" data-count="5" transform="translate(498.00 345.00)">
       <title>Sep 25: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-01" data-count="5" transform="translate(520.00 345.00)">
       <title>Oct 1: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-07" data-count="2" transform="translate(542.00 345.00)">
       <title>Oct 7: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-13" data-count="0" transform="translate(564.00 345.00)"><title>Oct 13: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-19" data-count="0" transform="translate(586.00 345.00)"><title>Oct 19: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-25" data-count="0" transform="translate(608.00 345.00)"><title>Oct 25: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-09-26" data-count="10" transform="translate(487.00 350.50)">
       <title>Sep 26: 10 commits</title>
-      <path d="M-9.46 0 0 4.73v-28.62L-9.46 -28.62Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-28.62L9.46 -28.62Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -28.62)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-28.62L-9.46 -28.62Z" fill="hsl(120, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-28.62L9.46 -28.62Z" fill="hsl(120, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -28.62)" fill="hsl(120, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-02" data-count="2" transform="translate(509.00 350.50)">
       <title>Oct 2: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-08" data-count="0" transform="translate(531.00 350.50)"><title>Oct 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-14" data-count="0" transform="translate(553.00 350.50)"><title>Oct 14: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-20" data-count="0" transform="translate(575.00 350.50)"><title>Oct 20: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-26" data-count="2" transform="translate(597.00 350.50)">
       <title>Oct 26: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-01" data-count="1" transform="translate(619.00 350.50)">
       <title>Nov 1: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-03" data-count="0" transform="translate(498.00 356.00)"><title>Oct 3: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-09" data-count="0" transform="translate(520.00 356.00)"><title>Oct 9: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-15" data-count="0" transform="translate(542.00 356.00)"><title>Oct 15: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-21" data-count="8" transform="translate(564.00 356.00)">
       <title>Oct 21: 8 commits</title>
-      <path d="M-9.46 0 0 4.73v-22.9L-9.46 -22.9Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-22.9L9.46 -22.9Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -22.9)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-22.9L-9.46 -22.9Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-22.9L9.46 -22.9Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -22.9)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-27" data-count="0" transform="translate(586.00 356.00)"><title>Oct 27: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-02" data-count="3" transform="translate(608.00 356.00)">
       <title>Nov 2: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-08" data-count="0" transform="translate(630.00 356.00)"><title>Nov 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-10" data-count="3" transform="translate(509.00 361.50)">
       <title>Oct 10: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-16" data-count="0" transform="translate(531.00 361.50)"><title>Oct 16: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-22" data-count="2" transform="translate(553.00 361.50)">
       <title>Oct 22: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-28" data-count="5" transform="translate(575.00 361.50)">
       <title>Oct 28: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-03" data-count="0" transform="translate(597.00 361.50)"><title>Nov 3: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-09" data-count="1" transform="translate(619.00 361.50)">
       <title>Nov 9: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-15" data-count="0" transform="translate(641.00 361.50)"><title>Nov 15: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-10-17" data-count="0" transform="translate(520.00 367.00)"><title>Oct 17: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -823,23 +823,23 @@
     <g class="commit-mark" data-date="2026-11-16" data-count="0" transform="translate(630.00 367.00)"><title>Nov 16: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-22" data-count="8" transform="translate(652.00 367.00)">
       <title>Nov 22: 8 commits</title>
-      <path d="M-9.46 0 0 4.73v-22.9L-9.46 -22.9Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-22.9L9.46 -22.9Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -22.9)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-22.9L-9.46 -22.9Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-22.9L9.46 -22.9Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -22.9)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-24" data-count="3" transform="translate(531.00 372.50)">
       <title>Oct 24: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(292, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(292, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(292, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-10-30" data-count="0" transform="translate(553.00 372.50)"><title>Oct 30: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-05" data-count="0" transform="translate(575.00 372.50)"><title>Nov 5: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-11" data-count="3" transform="translate(597.00 372.50)">
       <title>Nov 11: 3 commits</title>
-      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-8.59L-9.46 -8.59Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-8.59L9.46 -8.59Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -8.59)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-17" data-count="0" transform="translate(619.00 372.50)"><title>Nov 17: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-23" data-count="0" transform="translate(641.00 372.50)"><title>Nov 23: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
@@ -851,101 +851,101 @@
     <g class="commit-mark" data-date="2026-11-24" data-count="0" transform="translate(630.00 378.00)"><title>Nov 24: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-30" data-count="5" transform="translate(652.00 378.00)">
       <title>Nov 30: 5 commits</title>
-      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-14.31L-9.46 -14.31Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-14.31L9.46 -14.31Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -14.31)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-12-06" data-count="2" transform="translate(674.00 378.00)">
       <title>Dec 6: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-07" data-count="0" transform="translate(553.00 383.50)"><title>Nov 7: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-13" data-count="1" transform="translate(575.00 383.50)">
       <title>Nov 13: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-19" data-count="2" transform="translate(597.00 383.50)">
       <title>Nov 19: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-25" data-count="1" transform="translate(619.00 383.50)">
       <title>Nov 25: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-12-01" data-count="0" transform="translate(641.00 383.50)"><title>Dec 1: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-12-07" data-count="1" transform="translate(663.00 383.50)">
       <title>Dec 7: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-14" data-count="0" transform="translate(564.00 389.00)"><title>Nov 14: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-20" data-count="0" transform="translate(586.00 389.00)"><title>Nov 20: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-26" data-count="0" transform="translate(608.00 389.00)"><title>Nov 26: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-12-02" data-count="29" transform="translate(630.00 389.00)">
       <title>Dec 2: 29 commits</title>
-      <path d="M-9.46 0 0 4.73v-83L-9.46 -83Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-83L9.46 -83Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -83)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-83L-9.46 -83Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-83L9.46 -83Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -83)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-12-08" data-count="0" transform="translate(652.00 389.00)"><title>Dec 8: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-21" data-count="0" transform="translate(575.00 394.50)"><title>Nov 21: 0 commits</title><path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" fill="#dde8e0"/></g>
     <g class="commit-mark" data-date="2026-11-27" data-count="1" transform="translate(597.00 394.50)">
       <title>Nov 27: 1 commit</title>
-      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-2.86L-9.46 -2.86Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-2.86L9.46 -2.86Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -2.86)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-12-03" data-count="19" transform="translate(619.00 394.50)">
       <title>Dec 3: 19 commits</title>
-      <path d="M-9.46 0 0 4.73v-54.38L-9.46 -54.38Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-54.38L9.46 -54.38Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -54.38)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-54.38L-9.46 -54.38Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-54.38L9.46 -54.38Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -54.38)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-12-09" data-count="6" transform="translate(641.00 394.50)">
       <title>Dec 9: 6 commits</title>
-      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-17.17L-9.46 -17.17Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-17.17L9.46 -17.17Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -17.17)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-11-28" data-count="2" transform="translate(586.00 400.00)">
       <title>Nov 28: 2 commits</title>
-      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-5.72L-9.46 -5.72Z" fill="hsl(23, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-5.72L9.46 -5.72Z" fill="hsl(23, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -5.72)" fill="hsl(23, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-12-04" data-count="7" transform="translate(608.00 400.00)">
       <title>Dec 4: 7 commits</title>
-      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-20.03L-9.46 -20.03Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-20.03L9.46 -20.03Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -20.03)" fill="hsl(202, 65%, 67%)"/>
     </g>
     <g class="commit-mark" data-date="2026-12-05" data-count="4" transform="translate(597.00 405.50)">
       <title>Dec 5: 4 commits</title>
-      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="#16825e"/>
-      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="#0d5b43"/>
-      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="#6dc5a1"/>
+      <path d="M-9.46 0 0 4.73v-11.45L-9.46 -11.45Z" fill="hsl(202, 65%, 43%)"/>
+      <path d="M9.46 0 0 4.73v-11.45L9.46 -11.45Z" fill="hsl(202, 65%, 31%)"/>
+      <path class="commit-cap" d="M0 -4.73 9.46 0 0 4.73 -9.46 0Z" transform="translate(0 -11.45)" fill="hsl(202, 65%, 67%)"/>
     </g>
-    <text x="36.00" y="145.50" text-anchor="middle" font-size="11" fill="#435b50">Dec</text>
-    <text x="69.00" y="162.00" text-anchor="middle" font-size="11" fill="#435b50">Jan</text>
-    <text x="124.00" y="189.50" text-anchor="middle" font-size="11" fill="#435b50">Feb</text>
-    <text x="168.00" y="211.50" text-anchor="middle" font-size="11" fill="#435b50">Mar</text>
-    <text x="212.00" y="233.50" text-anchor="middle" font-size="11" fill="#435b50">Apr</text>
-    <text x="256.00" y="255.50" text-anchor="middle" font-size="11" fill="#435b50">May</text>
-    <text x="311.00" y="283.00" text-anchor="middle" font-size="11" fill="#435b50">Jun</text>
-    <text x="355.00" y="305.00" text-anchor="middle" font-size="11" fill="#435b50">Jul</text>
-    <text x="399.00" y="327.00" text-anchor="middle" font-size="11" fill="#435b50">Aug</text>
-    <text x="454.00" y="354.50" text-anchor="middle" font-size="11" fill="#435b50">Sep</text>
-    <text x="498.00" y="376.50" text-anchor="middle" font-size="11" fill="#435b50">Oct</text>
-    <text x="553.00" y="404.00" text-anchor="middle" font-size="11" fill="#435b50">Nov</text>
-    <text x="597.00" y="426.00" text-anchor="middle" font-size="11" fill="#435b50">Dec</text>
+    <circle cx="23.00" cy="141.50" r="2.2" fill="hsl(202, 65%, 43%)"/><text x="39.00" y="145.50" text-anchor="middle" font-size="11" fill="#435b50">Dec</text>
+    <circle cx="56.00" cy="158.00" r="2.2" fill="hsl(220, 65%, 43%)"/><text x="72.00" y="162.00" text-anchor="middle" font-size="11" fill="#435b50">Jan</text>
+    <circle cx="111.00" cy="185.50" r="2.2" fill="hsl(272, 65%, 43%)"/><text x="127.00" y="189.50" text-anchor="middle" font-size="11" fill="#435b50">Feb</text>
+    <circle cx="155.00" cy="207.50" r="2.2" fill="hsl(325, 65%, 43%)"/><text x="171.00" y="211.50" text-anchor="middle" font-size="11" fill="#435b50">Mar</text>
+    <circle cx="199.00" cy="229.50" r="2.2" fill="hsl(154, 65%, 43%)"/><text x="215.00" y="233.50" text-anchor="middle" font-size="11" fill="#435b50">Apr</text>
+    <circle cx="243.00" cy="251.50" r="2.2" fill="hsl(189, 65%, 43%)"/><text x="259.00" y="255.50" text-anchor="middle" font-size="11" fill="#435b50">May</text>
+    <circle cx="298.00" cy="279.00" r="2.2" fill="hsl(247, 65%, 43%)"/><text x="314.00" y="283.00" text-anchor="middle" font-size="11" fill="#435b50">Jun</text>
+    <circle cx="342.00" cy="301.00" r="2.2" fill="hsl(355, 65%, 43%)"/><text x="358.00" y="305.00" text-anchor="middle" font-size="11" fill="#435b50">Jul</text>
+    <circle cx="386.00" cy="323.00" r="2.2" fill="hsl(44, 65%, 43%)"/><text x="402.00" y="327.00" text-anchor="middle" font-size="11" fill="#435b50">Aug</text>
+    <circle cx="441.00" cy="350.50" r="2.2" fill="hsl(120, 65%, 43%)"/><text x="457.00" y="354.50" text-anchor="middle" font-size="11" fill="#435b50">Sep</text>
+    <circle cx="485.00" cy="372.50" r="2.2" fill="hsl(292, 65%, 43%)"/><text x="501.00" y="376.50" text-anchor="middle" font-size="11" fill="#435b50">Oct</text>
+    <circle cx="540.00" cy="400.00" r="2.2" fill="hsl(23, 65%, 43%)"/><text x="556.00" y="404.00" text-anchor="middle" font-size="11" fill="#435b50">Nov</text>
+    <circle cx="584.00" cy="422.00" r="2.2" fill="hsl(202, 65%, 43%)"/><text x="600.00" y="426.00" text-anchor="middle" font-size="11" fill="#435b50">Dec</text>
   </g>
 </svg>
