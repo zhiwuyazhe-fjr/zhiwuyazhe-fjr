@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="710" height="212" viewBox="0 0 710 212" role="img" aria-labelledby="title desc">
   <title id="title">Lifetime GitHub contributions</title>
-  <desc id="desc">Since Jul 18, 2025: 2181 contributions on the GitHub calendar, 439 commits, 43 issues opened, and 128 pull requests opened in public repositories. Current streak 13 days, best streak 34 days.</desc>
+  <desc id="desc">Since Jul 18, 2025: 2181 contributions on the GitHub calendar, 439 commits, 43 issues opened, and 128 pull requests opened in public repositories. Current streak 0 days, best streak 34 days.</desc>
   <style>
     .summary-compact { display: none; }
     @media (max-width: 550px) {
@@ -22,7 +22,7 @@
       <text x="362" y="137" font-size="14" fill="#435b50">Public issues opened</text>
       <text x="532" y="111" font-size="36" font-weight="700" fill="#14281f">128</text>
       <text x="532" y="137" font-size="14" fill="#435b50">Public PRs opened</text>
-      <text x="22" y="189" font-size="14" fill="#435b50">Current streak <tspan font-weight="700" fill="#14281f">13 days</tspan></text>
+      <text x="22" y="189" font-size="14" fill="#435b50">Current streak <tspan font-weight="700" fill="#14281f">0 days</tspan></text>
       <text x="361" y="189" font-size="14" fill="#435b50">Best streak <tspan font-weight="700" fill="#14281f">34 days</tspan></text>
     </g>
     <g class="summary-compact">
@@ -37,7 +37,7 @@
       <text x="24" y="174" font-size="21" fill="#435b50">Public issues opened</text>
       <text x="367" y="151" font-size="32" font-weight="700" fill="#14281f">128</text>
       <text x="367" y="174" font-size="21" fill="#435b50">Public PRs opened</text>
-      <text x="24" y="203" font-size="20" fill="#435b50">Current streak <tspan font-weight="700" fill="#14281f">13d</tspan></text>
+      <text x="24" y="203" font-size="20" fill="#435b50">Current streak <tspan font-weight="700" fill="#14281f">0d</tspan></text>
       <text x="367" y="203" font-size="20" fill="#435b50">Best streak <tspan font-weight="700" fill="#14281f">34d</tspan></text>
     </g>
   </g>
