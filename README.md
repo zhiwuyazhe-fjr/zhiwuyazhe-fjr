@@ -169,11 +169,11 @@
 
 <!--RECENT_ACTIVITY:start-->
   <ul>
+    <li><sub>Dec 11 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5409#issuecomment-7623917673">Run the project&#39;s typecheck script</a></li>
+    <li><sub>Dec 11 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5389#issuecomment-7623916403">Read pyproject requirements from TOML metadata</a></li>
+    <li><sub>Dec 11 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5379#issuecomment-7623915495">Defer rewrites when winget drops sandbox execute access</a></li>
+    <li><sub>Dec 11 · Commented · HKUDS/CLI-Anything</sub><br /><a href="https://github.com/HKUDS/CLI-Anything/pull/785#issuecomment-7623911817">Resolve linked PDFs from the active profile&#39;s attachment base</a></li>
     <li><sub>Dec 9 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5389#issuecomment-7539868929">Read pyproject requirements from TOML metadata</a></li>
-    <li><sub>Dec 9 · Commented · libracoder/kiri</sub><br /><a href="https://github.com/libracoder/kiri/pull/1166#issuecomment-7538615617">Daemon: reject a cgroup parent the engine cannot apply</a></li>
-    <li><sub>Dec 4 · Merged PR · super-productivity/super-productivity</sub><br /><a href="https://github.com/super-productivity/super-productivity/pull/12168">Support project backlog placement on task writes</a></li>
-    <li><sub>Dec 4 · Merged PR · super-productivity/super-productivity</sub><br /><a href="https://github.com/super-productivity/super-productivity/pull/12095">Honor the custom day start for timed deadlines</a></li>
-    <li><sub>Dec 4 · Merged PR · super-productivity/super-productivity</sub><br /><a href="https://github.com/super-productivity/super-productivity/pull/12166">Show only the real repeat instance across spring-forward</a></li>
   </ul>
 <!--RECENT_ACTIVITY:end-->
 </details>
