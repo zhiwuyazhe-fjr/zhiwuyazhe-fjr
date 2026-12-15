@@ -478,6 +478,78 @@
     ]
   },
   {
+    "slug": "misterdownloadmanager",
+    "name": "Mister Download Manager",
+    "repo": "anefzaoui/misterdownloadmanager",
+    "description": "A cross-platform download manager built in Rust.",
+    "pullRequests": [
+      {
+        "number": 2336,
+        "title": "Keep Google Drive PDF print previews open in the browser",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2336",
+        "date": "2026-12-03T16:28:02Z",
+        "status": "Merged",
+        "excerpt": "Drive's Print command opens a temporary PDF viewer. With PDF capture enabled, MDM could take the response, close that tab and leave a download stuck at 0%. The exception covers the doc-…-apps-viewer.googleusercontent.",
+        "relatedIssues": [
+          2322
+        ]
+      },
+      {
+        "number": 2299,
+        "title": "Distinguish different browser downloads served at one address",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2299",
+        "date": "2026-12-03T16:27:55Z",
+        "status": "Merged",
+        "excerpt": "The two MajorGeeks countdown pages linked in the report both produced the same index.php?ct=files&action=download address when I revisited them in one HTTP session. An address-only match can therefore open, resume or replace the wrong d…",
+        "relatedIssues": [
+          2244
+        ]
+      },
+      {
+        "number": 2297,
+        "title": "Remember the file choice only when deleting unfinished downloads",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2297",
+        "date": "2026-12-03T14:19:29Z",
+        "status": "Merged",
+        "excerpt": "An ordinary desktop Delete now remembers the file checkbox when every selected download is unfinished. The preference is written only after Yes . Selections containing any finished download still open unticked.",
+        "relatedIssues": [
+          2045
+        ]
+      },
+      {
+        "number": 2301,
+        "title": "Import UTF-16 link lists saved by Windows text tools",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2301",
+        "date": "2026-12-03T14:19:23Z",
+        "status": "Merged",
+        "excerpt": "Import currently passes every file through the UTF-8 decoder. Windows PowerShell's Out-File -Encoding Unicode writes a UTF-16LE byte-order mark and NUL bytes between the ASCII letters of each URL.",
+        "relatedIssues": [
+          2296
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "number": 2296,
+        "title": "Import finds no links in a UTF-16 text file saved by Windows PowerShell",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/2296",
+        "date": "2026-12-01T16:28:33Z",
+        "status": "Closed",
+        "excerpt": "On Windows, Tasks → Import → From text file reports “No web addresses were found in links.txt” for a Unicode text file containing two plain HTTP addresses. I reproduced this in an isolated desktop instance with the current transfer::rea…",
+        "relatedIssues": []
+      },
+      {
+        "number": 2295,
+        "title": "Firefox captures the fallback name when an attachment declares a Latin-1 filename*",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/2295",
+        "date": "2026-12-01T16:14:22Z",
+        "status": "Closed",
+        "excerpt": "A server can offer an ASCII fallback alongside a more precise name. With the Firefox add-on, this response makes MDM receive fallback.pdf : The engine's naming::disposition_name accepts that encoding and selects café.pdf .",
+        "relatedIssues": []
+      }
+    ]
+  },
+  {
     "slug": "super-productivity",
     "name": "Super Productivity",
     "repo": "super-productivity/super-productivity",
@@ -556,78 +628,6 @@
         "date": "2026-12-01T13:13:11Z",
         "status": "Closed",
         "excerpt": "| Picked cell at 14:25 on June 15 | Expected suggested time | Actual time saved | | --- | --- | --- | | June 15 (today) | 15:00 | 09:00 on June 15 | | June 16 (tomorrow) | 09:00 | 15:00 on June 16 | The Playwright reproduction verified…",
-        "relatedIssues": []
-      }
-    ]
-  },
-  {
-    "slug": "misterdownloadmanager",
-    "name": "Mister Download Manager",
-    "repo": "anefzaoui/misterdownloadmanager",
-    "description": "A cross-platform download manager built in Rust.",
-    "pullRequests": [
-      {
-        "number": 2336,
-        "title": "Keep Google Drive PDF print previews open in the browser",
-        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2336",
-        "date": "2026-12-03T16:28:02Z",
-        "status": "Merged",
-        "excerpt": "Drive's Print command opens a temporary PDF viewer. With PDF capture enabled, MDM could take the response, close that tab and leave a download stuck at 0%. The exception covers the doc-…-apps-viewer.googleusercontent.",
-        "relatedIssues": [
-          2322
-        ]
-      },
-      {
-        "number": 2299,
-        "title": "Distinguish different browser downloads served at one address",
-        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2299",
-        "date": "2026-12-03T16:27:55Z",
-        "status": "Merged",
-        "excerpt": "The two MajorGeeks countdown pages linked in the report both produced the same index.php?ct=files&action=download address when I revisited them in one HTTP session. An address-only match can therefore open, resume or replace the wrong d…",
-        "relatedIssues": [
-          2244
-        ]
-      },
-      {
-        "number": 2297,
-        "title": "Remember the file choice only when deleting unfinished downloads",
-        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2297",
-        "date": "2026-12-03T14:19:29Z",
-        "status": "Merged",
-        "excerpt": "An ordinary desktop Delete now remembers the file checkbox when every selected download is unfinished. The preference is written only after Yes . Selections containing any finished download still open unticked.",
-        "relatedIssues": [
-          2045
-        ]
-      },
-      {
-        "number": 2301,
-        "title": "Import UTF-16 link lists saved by Windows text tools",
-        "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/2301",
-        "date": "2026-12-03T14:19:23Z",
-        "status": "Merged",
-        "excerpt": "Import currently passes every file through the UTF-8 decoder. Windows PowerShell's Out-File -Encoding Unicode writes a UTF-16LE byte-order mark and NUL bytes between the ASCII letters of each URL.",
-        "relatedIssues": [
-          2296
-        ]
-      }
-    ],
-    "issues": [
-      {
-        "number": 2296,
-        "title": "Import finds no links in a UTF-16 text file saved by Windows PowerShell",
-        "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/2296",
-        "date": "2026-12-01T16:28:33Z",
-        "status": "Closed",
-        "excerpt": "On Windows, Tasks → Import → From text file reports “No web addresses were found in links.txt” for a Unicode text file containing two plain HTTP addresses. I reproduced this in an isolated desktop instance with the current transfer::rea…",
-        "relatedIssues": []
-      },
-      {
-        "number": 2295,
-        "title": "Firefox captures the fallback name when an attachment declares a Latin-1 filename*",
-        "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/2295",
-        "date": "2026-12-01T16:14:22Z",
-        "status": "Closed",
-        "excerpt": "A server can offer an ASCII fallback alongside a more precise name. With the Firefox add-on, this response makes MDM receive fallback.pdf : The engine's naming::disposition_name accepts that encoding and selects café.pdf .",
         "relatedIssues": []
       }
     ]
