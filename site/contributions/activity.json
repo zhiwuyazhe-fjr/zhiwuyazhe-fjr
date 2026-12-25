@@ -125,6 +125,17 @@
     "description": "A token-saving CLI proxy for everyday developer tools.",
     "pullRequests": [
       {
+        "number": 5379,
+        "title": "Defer rewrites when winget drops sandbox execute access",
+        "url": "https://github.com/rtk-ai/rtk/pull/5379",
+        "date": "2026-12-25T13:17:02Z",
+        "status": "Merged",
+        "excerpt": "After a winget install or upgrade, the package directory can still grant the elevated Codex sandbox read and execute access while the replacement rtk.exe no longer does. The interactive user's hook can start successfully and return a re…",
+        "relatedIssues": [
+          5312
+        ]
+      },
+      {
         "number": 5287,
         "title": "Count and sample lines without a severity",
         "url": "https://github.com/rtk-ai/rtk/pull/5287",
