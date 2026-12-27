@@ -2,6 +2,7 @@
 export const featuredProjects = [
   { repo: "zhiwuyazhe-fjr/GZHReader", slug: "gzhreader", name: "GZHReader", lines: ["Organize and read WeChat", "articles with ease."] },
   { repo: "zhiwuyazhe-fjr/ChatGPT-Helper", slug: "chatgpt-helper", name: "ChatGPT Helper", lines: ["A lightweight browser companion", "for ChatGPT."] },
+  { repo: "zhiwuyazhe-fjr/dual-head-multihop-rag", slug: "dual-head-multihop-rag", name: "Dual-Head Multi-Hop RAG", lines: ["Decide what to retrieve next", "and when to stop."], pinnedPosition: 3 },
   { repo: "zhiwuyazhe-fjr/Flux-Matrix", slug: "flux-matrix", name: "Flux Matrix", lines: ["Learn mathematics with an", "AI-powered problem workspace."] },
   { repo: "zhiwuyazhe-fjr/SleepBaa", slug: "sleepbaa", name: "SleepBaa", lines: ["An AI sleep assistant designed", "for dorm life."] },
   { repo: "zhiwuyazhe-fjr/CodexUseZcode", slug: "codex-use-zcode", name: "CodexUseZcode", lines: ["Connect Codex and Zcode for", "collaborative development."] },

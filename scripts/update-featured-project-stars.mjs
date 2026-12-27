@@ -146,7 +146,14 @@ function replaceProjectSection(section, content) {
   readme = readme.replace(region, () => replacement);
 }
 
-const ownedCards = featuredProjects.filter(owned).sort(byStars).map(renderOwnedProject);
+const ownedFeatured = featuredProjects.filter(owned);
+const orderedOwned = ownedFeatured.filter((project) => !project.pinnedPosition).sort(byStars);
+const pinned = ownedFeatured.filter((project) => project.pinnedPosition)
+  .sort((a, b) => a.pinnedPosition - b.pinnedPosition);
+for (const project of pinned) {
+  orderedOwned.splice(project.pinnedPosition - 1, 0, project);
+}
+const ownedCards = orderedOwned.map(renderOwnedProject);
 replaceProjectSection("OWNED_PROJECTS", ['  <p align="left">', ...ownedCards, "  </p>"].join("\n"));
 
 const contributions = featuredProjects.filter((project) => !owned(project)).sort(byStars)
