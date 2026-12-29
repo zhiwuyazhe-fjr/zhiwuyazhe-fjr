@@ -170,11 +170,11 @@
 
 <!--RECENT_ACTIVITY:start-->
   <ul>
+    <li><sub>Dec 29 · Opened PR · hemingkx/ToolSpec</sub><br /><a href="https://github.com/hemingkx/ToolSpec/pull/3">Fix shifted coordinate bound in find_candidate_pred_tokens (fixes #2 item 1)</a></li>
+    <li><sub>Dec 29 · Opened issue · hemingkx/ToolSpec</sub><br /><a href="https://github.com/hemingkx/ToolSpec/issues/2">[Bug] Shifted index bound in search_context retrieval + notes on eager mask &amp; adj_matrix (course project reproduction)</a></li>
     <li><sub>Dec 25 · Merged PR · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5379">Defer rewrites when winget drops sandbox execute access</a></li>
     <li><sub>Dec 11 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5409#issuecomment-7623917673">Run the project&#39;s typecheck script</a></li>
     <li><sub>Dec 11 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5389#issuecomment-7623916403">Read pyproject requirements from TOML metadata</a></li>
-    <li><sub>Dec 11 · Commented · rtk-ai/rtk</sub><br /><a href="https://github.com/rtk-ai/rtk/pull/5379#issuecomment-7623915495">Defer rewrites when winget drops sandbox execute access</a></li>
-    <li><sub>Dec 11 · Commented · HKUDS/CLI-Anything</sub><br /><a href="https://github.com/HKUDS/CLI-Anything/pull/785#issuecomment-7623911817">Resolve linked PDFs from the active profile&#39;s attachment base</a></li>
   </ul>
 <!--RECENT_ACTIVITY:end-->
 </details>
